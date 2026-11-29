@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-28T20:27:33.944624+00:00",
+ "updatedAt": "2026-11-29T01:31:20.995477+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,16 +8,16 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 46.5,
-    "feels": 40.0,
-    "hum": 73,
-    "wind": 8.7,
-    "code": 0
+    "t": 43.2,
+    "feels": 35.9,
+    "hum": 78,
+    "wind": 10.1,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-11-28",
-     "hi": 49.0,
+     "hi": 49.2,
      "lo": 41.2,
      "code": 3,
      "rain": 4,
@@ -27,38 +27,38 @@
     {
      "date": "2026-11-29",
      "hi": 52.1,
-     "lo": 38.3,
+     "lo": 39.7,
      "code": 3,
      "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 20.8
+     "gustMph": 24.2
     },
     {
      "date": "2026-11-30",
-     "hi": 57.6,
+     "hi": 58.4,
      "lo": 40.4,
      "code": 63,
      "rain": 100,
-     "rainMm": 19.78,
-     "gustMph": 38.9
+     "rainMm": 19.7,
+     "gustMph": 37.1
     },
     {
      "date": "2026-12-01",
-     "hi": 45.1,
-     "lo": 36.6,
+     "hi": 44.8,
+     "lo": 36.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 34.9
+     "gustMph": 32.0
     },
     {
      "date": "2026-12-02",
-     "hi": 47.6,
-     "lo": 38.1,
+     "hi": 48.4,
+     "lo": 38.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 23.9
     }
    ],
    "alert": null
@@ -69,10 +69,10 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 20.3,
-    "feels": 20.4,
-    "hum": 65,
-    "wind": 3.9,
+    "t": 18.1,
+    "feels": 17.6,
+    "hum": 67,
+    "wind": 4.4,
     "code": 0
    },
    "days": [
@@ -117,7 +117,7 @@
      "hi": 29.0,
      "lo": 19.2,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 13.6
     }
@@ -130,11 +130,11 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.5,
-    "feels": 23.7,
-    "hum": 81,
-    "wind": 3.3,
-    "code": 0
+    "t": 20.7,
+    "feels": 22.0,
+    "hum": 79,
+    "wind": 4.9,
+    "code": 1
    },
    "days": [
     {
@@ -160,7 +160,7 @@
      "hi": 32.2,
      "lo": 22.0,
      "code": 3,
-     "rain": 4,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 16.6
     },
@@ -169,7 +169,7 @@
      "hi": 32.0,
      "lo": 22.6,
      "code": 3,
-     "rain": 13,
+     "rain": 8,
      "rainMm": 0.0,
      "gustMph": 22.8
     },
@@ -189,6 +189,13 @@
  "news": {
   "andhra": [
    {
+    "headline": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
+    "summary": "The initiative enables legal scrutiny of proposed G.O.s, administrative decisions, and agreements before they are issued to prevent disputes, besides real-time monitoring of court directions, compliance, says Naidu",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-stack-to-streamline-legal-governance-litigation-management-in-andhra-pradesh-says-cm-naidu/article71754370.ece",
+    "time": "2026-11-29T00:10:33+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "NDSA team inspects safety at Polavaram project",
     "summary": "The team reviews safety measures adopted since the construction began, instrumentation installed and data collected to assess condition and performance of the structures",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/ndsa-team-inspects-safety-at-polavaram-project/article71755086.ece",
@@ -200,13 +207,6 @@
     "summary": "Proposals seeking ₹2,459 crore from State Disaster Response Fund to compensate for the losses caused to farmers by El Nino-induced drought and cyclones Arnav and Murasu, officials inform Naidu",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/input-subsidies-must-reach-farmers-affected-by-drought-and-cyclones-without-delay-says-andhra-pradesh-cm/article71754715.ece",
     "time": "2026-11-29T00:06:15+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "AI stack to streamline legal governance, litigation management in Andhra Pradesh, says CM Naidu",
-    "summary": "The initiative enables legal scrutiny of proposed G.O.s, administrative decisions, and agreements before they are issued to prevent disputes, besides real-time monitoring of court directions, compliance, says Naidu",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ai-stack-to-streamline-legal-governance-litigation-management-in-andhra-pradesh-says-cm-naidu/article71754370.ece",
-    "time": "2026-11-29T00:04:41+05:30",
     "source": "The Hindu"
    },
    {
@@ -277,89 +277,89 @@
   ],
   "india": [
    {
-    "headline": "No Muslim community member resisted lighting of Karthigai Deepam at ‘deepathoon’: SC-appointed Receiver",
-    "summary": "Both the Receivers stood over a makeshift wooden platform around the ‘deepathoon’ and witnessed its lighting in close quarters atop the hilltop",
-    "link": "https://www.thehindu.com/news/cities/Madurai/sc-appointed-receiver-says-no-member-of-muslim-community-resisted-lighting-of-lamp/article71755036.ece",
-    "time": "2026-11-29T01:29:50+05:30",
+    "headline": "Delimitation Bill Live: Rahul calls 850 seats ‘murder of democracy’, Shiv Sena UBT MPs to discuss Bill in Delhi",
+    "summary": "The Shiv Sena (UBT) has issued a whip, directing its MPs to remain present in Delhi today to discuss the delimitation bill",
+    "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-shiv-sena-mps-in-delhi-live-updates-november-29-2026/article71756744.ece",
+    "time": "2026-11-29T06:55:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "DMK’s support for delimitation, stand on Thirupparankundram issue a ‘double betrayal’: VCK Minister Vanni Arasu",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/dmks-support-for-delimitation-stand-on-thirupparankundram-issue-a-double-betrayal-vck-minister-vanni-arasu/article71754871.ece",
-    "time": "2026-11-29T00:59:13+05:30",
+    "headline": "How are people branded Mafias, Allahabad HC asks Uttar Pradesh government",
+    "summary": "The order came on November 26 from a Division Bench of Justice Abdul Moin and Justice Pramod Kumar Srivastava of Lucknow Bench of the High Court which was hearing a writ petition filed by Gabbar Singh alias Devendra…",
+    "link": "https://www.thehindu.com/news/national/uttar-pradesh/how-are-people-branded-mafias-allahabad-hc-asks-uttar-pradesh-government/article71756749.ece",
+    "time": "2026-11-29T06:39:44+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Environmental conditions could contribute to breast cancer risk: Annamalai",
-    "summary": "Survivors and volunteers of the organisation were present",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/environmental-conditions-could-contribute-to-breast-cancer-risk-annamalai/article71754163.ece",
-    "time": "2026-11-29T00:54:57+05:30",
+    "headline": "Surging prices, stagnant wages hit household budget",
+    "summary": "Over the last year, food inflation has surged, driven by steep price hikes of onion, sugar, rice, oil; rents, school fees, health costs pinch as wages stay low amid a scarcity of jobs for the educated, driving social…",
+    "link": "https://www.thehindu.com/news/national/surging-prices-stagnant-wages-hit-household-budget/article71754586.ece",
+    "time": "2026-11-29T05:20:26+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Farmers of T.N. and Karnataka should not be divided: Vasan",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-of-tn-and-karnataka-should-not-be-divided-vasan/article71754855.ece",
-    "time": "2026-11-29T00:51:32+05:30",
+    "headline": "BJP slaps ‘anti-women’ label on Rahul Gandhi, Congress",
+    "summary": "BJP MP Ravi Shankar Prasad paints Rahul Gandhi as desperate to become PM and a conscious opponent of women’s reservation; expresses confidence that Bill will be passed, given other parties’ support",
+    "link": "https://www.thehindu.com/news/national/bjp-slaps-anti-women-label-on-rahul-gandhi-congress-over-womens-reservation-bill/article71755355.ece",
+    "time": "2026-11-29T04:23:11+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Nainar Nagenthran accuses political forces of using Thirupparankundram for ‘minority votes’",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/nainar-nagenthran-accuses-political-forces-of-using-thirupparankundram-for-minority-votes/article71754067.ece",
-    "time": "2026-11-29T00:47:35+05:30",
+    "headline": "Will follow INDIA bloc on delimitation Bills: National Conference MP",
+    "summary": "MP Chowdry Mohammad Ramzan said the intention to increase the current strength of 540 seats has sparked apprehensions that “around 600 seats will go to North India and 200 to other regions”",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/will-follow-india-bloc-on-delimitation-bills-national-conference-mp/article71755178.ece",
+    "time": "2026-11-29T04:20:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bhupen Hazarika: The voice that gave philosophy a song",
-    "summary": "A hundred years after his birth, his songs remain alive not merely because of their unforgettable melodies or the extraordinary resonance of his voice, but because they continue to make us think about humanity, justice,…",
-    "link": "https://www.thehindu.com/opinion/op-ed/bhupen-hazarika-the-voice-that-gave-philosophy-a-song/article71753911.ece",
-    "time": "2026-11-29T00:42:32+05:30",
+    "headline": "J&K govt. notifies National Law University with headquarters in Budgam, campus in Jammu",
+    "summary": "Opposition leaders attacked the Omar Abdullah-led government over the move, raising questions over the location of the headquarters in one place and a campus 300 kms away",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-govt-notifies-national-law-university-with-headquarters-in-budgam-campus-in-jammu/article71755293.ece",
+    "time": "2026-11-29T04:10:57+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
+    "headline": "These musicians are making life for seniors richer one note at a time",
+    "summary": "Marisa Peñaloza met with a volunteer musician who is part of a group that performs for seniors in hospitals across the country.",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time",
+    "time": "2026-11-28T17:31:16-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66",
+    "summary": "As the real Route 66th marks its centennial, NPR visits Seligman, Ariz., the inspiration for Radiator Springs - the fictional Route 66 town in the 2006 animated film \"Cars.\"",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66",
+    "time": "2026-11-28T17:31:09-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Williamsburg interpreters embody revolutionary America in full, even the ugly parts",
+    "summary": "For 100 years, Colonial Williamsburg in Virginia has functioned like a living museum, telling the story of America's founding, including the parts that are hard to hear.",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts",
+    "time": "2026-11-28T17:31:07-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+    "summary": "After a stormy weather forecast forced city officials to delay the Thanksgiving Day parade, donors big and small stepped in to help student musicians afford to stay on and perform.",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york",
+    "time": "2026-11-28T17:30:32-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Crowds celebrate as delayed 100th Macy's Thanksgiving Day Parade marches on",
+    "summary": "Thousands of people gathered in New York City to celebrate the 100th edition of the annual Macy's Thanksgiving Day Parade.",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6054859/crowds-celebrate-as-delayed-100th-macys-thanksgiving-day-parade-marches-on",
+    "time": "2026-11-28T17:21:45-05:00",
+    "source": "NPR"
+   },
+   {
     "headline": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
     "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
     "time": "2026-11-28T12:32:26-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question",
-    "summary": "An explosion of degraded chemicals has left people in Iowa wondering how safe their air, land, and water is now. NPR's Scott Simon talks with farmer Sue Dyer.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6054072/iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left-safety-in-question",
-    "time": "2026-11-28T07:39:30-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
-    "summary": "NPR's Scott Simon speaks with Mike Farnham, a chimney sweep in Poland, Maine, about the rising demand for his work as energy prices climb.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand",
-    "time": "2026-11-28T07:39:29-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Linguist finds oldest Louisiana Creole recordings, offering hope to save the language",
-    "summary": "A linguist recently discovered the oldest known recordings of Louisiana Creole. The tapes might be the key to preserving an endangered American language.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6032641/linguist-finds-oldest-louisiana-creole-recordings-offering-hope-to-save-the-language",
-    "time": "2026-11-28T07:39:17-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "New wave of Democratic attorneys general may reshape the justice system",
-    "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
-    "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-    "time": "2026-11-28T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Thanksgiving storm batters East Coast. And, Black Friday sales to hit record levels",
-    "summary": "A powerful storm knocked out power for nearly 1 million customers and flooded streets. And, experts predict inflation will not dampen American spending for the holidays",
-    "link": "https://www.npr.org/2026/11/27/g-s1-156004/up-first-newsletter-thanksgiving-storm-black-friday-shopping-asylum-supreme-court",
-    "time": "2026-11-27T06:59:02-05:00",
     "source": "NPR"
    }
   ],
