@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T01:07:21.059930+00:00",
+ "updatedAt": "2026-11-30T10:16:32.726193+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 43.3,
-    "feels": 38.8,
-    "hum": 77,
-    "wind": 3.5,
+    "t": 48.4,
+    "feels": 43.0,
+    "hum": 90,
+    "wind": 10.1,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-11-29",
-     "hi": 56.1,
-     "lo": 40.6,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 28.0
-    },
-    {
      "date": "2026-11-30",
-     "hi": 57.8,
-     "lo": 35.8,
+     "hi": 58.5,
+     "lo": 34.9,
      "code": 61,
-     "rain": 95,
-     "rainMm": 6.27,
-     "gustMph": 38.9
+     "rain": 98,
+     "rainMm": 6.6,
+     "gustMph": 39.1
     },
     {
      "date": "2026-12-01",
-     "hi": 45.2,
-     "lo": 32.2,
+     "hi": 42.1,
+     "lo": 32.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 33.6
+     "gustMph": 29.3
     },
     {
      "date": "2026-12-02",
-     "hi": 49.2,
-     "lo": 38.1,
+     "hi": 48.8,
+     "lo": 37.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 21.0
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-03",
-     "hi": 54.1,
-     "lo": 42.1,
+     "hi": 54.2,
+     "lo": 41.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 38.5
+     "gustMph": 39.6
+    },
+    {
+     "date": "2026-12-04",
+     "hi": 53.7,
+     "lo": 44.0,
+     "code": 3,
+     "rain": 34,
+     "rainMm": 0.0,
+     "gustMph": 34.7
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 17.2,
-    "feels": 17.6,
-    "hum": 78,
-    "wind": 2.3,
+    "t": 25.7,
+    "feels": 24.8,
+    "hum": 37,
+    "wind": 3.6,
     "code": 3
    },
    "days": [
     {
      "date": "2026-11-30",
-     "hi": 25.9,
-     "lo": 17.2,
+     "hi": 26.0,
+     "lo": 16.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 10.7
+     "gustMph": 11.0
     },
     {
      "date": "2026-12-01",
-     "hi": 27.2,
-     "lo": 17.1,
+     "hi": 27.1,
+     "lo": 16.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 13.6
     },
     {
      "date": "2026-12-02",
-     "hi": 28.2,
-     "lo": 19.0,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 17.0
-    },
-    {
-     "date": "2026-12-03",
-     "hi": 29.2,
-     "lo": 21.4,
-     "code": 51,
-     "rain": 7,
-     "rainMm": 0.2,
-     "gustMph": 21.0
-    },
-    {
-     "date": "2026-12-04",
-     "hi": 29.7,
-     "lo": 20.3,
+     "hi": 28.3,
+     "lo": 18.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.6
+    },
+    {
+     "date": "2026-12-03",
+     "hi": 28.6,
+     "lo": 21.6,
+     "code": 51,
+     "rain": 14,
+     "rainMm": 0.1,
+     "gustMph": 19.5
+    },
+    {
+     "date": "2026-12-04",
+     "hi": 30.0,
+     "lo": 20.0,
+     "code": 3,
+     "rain": 4,
+     "rainMm": 0.0,
+     "gustMph": 15.7
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.0,
-    "feels": 22.9,
-    "hum": 80,
-    "wind": 2.8,
+    "t": 30.4,
+    "feels": 31.6,
+    "hum": 41,
+    "wind": 3.0,
     "code": 2
    },
    "days": [
     {
      "date": "2026-11-30",
-     "hi": 30.6,
+     "hi": 30.7,
      "lo": 20.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 13.0
     },
     {
      "date": "2026-12-01",
-     "hi": 32.0,
-     "lo": 21.9,
+     "hi": 31.7,
+     "lo": 20.8,
      "code": 3,
-     "rain": 0,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-02",
-     "hi": 30.8,
-     "lo": 23.2,
+     "hi": 30.7,
+     "lo": 23.8,
      "code": 55,
-     "rain": 55,
-     "rainMm": 2.4,
-     "gustMph": 25.1
+     "rain": 64,
+     "rainMm": 3.5,
+     "gustMph": 22.8
     },
     {
      "date": "2026-12-03",
      "hi": 31.5,
-     "lo": 22.4,
+     "lo": 22.6,
      "code": 3,
-     "rain": 4,
+     "rain": 8,
      "rainMm": 0.0,
-     "gustMph": 21.5
+     "gustMph": 20.4
     },
     {
      "date": "2026-12-04",
-     "hi": 31.2,
+     "hi": 31.7,
      "lo": 22.4,
-     "code": 3,
-     "rain": 6,
-     "rainMm": 0.0,
-     "gustMph": 16.3
+     "code": 51,
+     "rain": 14,
+     "rainMm": 0.3,
+     "gustMph": 17.2
     }
    ],
    "alert": null
@@ -188,6 +188,20 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Bus carrying voters back to Hyderabad rams lorry near Tuni; 15 injured",
+    "summary": "The passengers, daily-wage workers from Srikakulam district, had travelled home to vote in the second phase of the panchayat elections",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-15-injured/article71759762.ece",
+    "time": "2026-11-30T15:28:12+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+    "summary": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
+    "time": "2026-11-30T13:13:10+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "800 attend Vanabhojanam festival at Hare Krishna Vaikuntham",
     "summary": "",
@@ -215,111 +229,118 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
     "time": "2026-11-29T21:43:50+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Nearly 11,000 run Vizag Marathon",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nearly-11000-run-vizag-marathon/article71758059.ece",
-    "time": "2026-11-29T21:34:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Vigilance team seizes 69,838 kg of rice, books case against Instamart warehouse for violations",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vigilance-team-seizes-69838-kg-of-rice-books-case-against-instamart-warehouse-for-violations/article71757749.ece",
-    "time": "2026-11-29T21:03:12+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
+    "summary": "The main accused has been sent to judicial custody, while his brother, an accomplice in the case, has been on the run. The duo had siphoned off ₹8.55 crore in the name of their workers",
+    "link": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece",
+    "time": "2026-11-30T15:23:13+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana shivers at 9.0°C on November 29; cold temperatures may persist for two days",
+    "summary": "Dry winds, clear sky bring down mercury levels. Telangana may experience cold temperatures for two more days at least, until wind direction changes, says IMD Hyderabad’s Senior Meteorologist Srinivas Rao",
+    "link": "https://www.thehindu.com/news/national/telangana/dry-winds-clear-sky-make-telangana-shiver-at-90c-cold-temperatures-may-persist-for-two-days/article71760304.ece",
+    "time": "2026-11-30T15:12:09+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "B. Ajith Reddy takes charge as MD of Hyderabad Metro Rail Ltd.",
+    "summary": "Ajith Reddy Reddy held several key positions, including CEO of the Secunderabad Cantonment Board and Special Secretary to the Chief Minister",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/b-ajith-reddy-takes-charge-as-md-of-hyderabad-metro-rail-ltd/article71757550.ece",
+    "time": "2026-11-30T14:39:28+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana records 13.8 lakh pledges against child marriage across 6,450 villages",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-records-138-lakh-pledges-against-child-marriage-across-6450-villages/article71759943.ece",
+    "time": "2026-11-30T12:12:02+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Producer Swapna Dutt: A few big Telugu films cumulatively have a ₹5,000-crore box office potential in 2027",
+    "summary": "Producer Swapna Dutt, directors Nandini Reddy and Rahul Ravindran decode the making of blockbuster films and striking a balance between art and commerce",
+    "link": "https://www.thehindu.com/entertainment/movies/producer-swapna-dutt-a-few-big-telugu-films-cumulatively-have-a-5000-crore-box-office-potential-in-2027/article71758224.ece",
+    "time": "2026-11-30T10:40:40+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Creating more blue collared jobs a focus amid AI rise: Labour Minister Vivek Venkataswamy",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
     "time": "2026-11-30T01:03:45+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana should strive to become country’s first drug-free State, says Governor Shiv Pratap Shukla",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-should-strive-to-become-countrys-first-drug-free-state-says-governor-shiv-pratap-shukla/article71757954.ece",
-    "time": "2026-11-30T00:10:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "The Hindu Huddle explores Telangana’s growth ambitions, AI readiness and global aspirations",
-    "summary": "The discussions brought together Ministers, senior bureaucrats, industry representatives, urban experts and successful filmmakers to examine the opportunities and challenges as Telangana prepares for its next phase of…",
-    "link": "https://www.thehindu.com/news/national/telangana/the-hindu-huddle-explores-telanganas-growth-ambitions-ai-readiness-and-global-aspirations/article71758371.ece",
-    "time": "2026-11-29T22:48:48+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "The Hindu Huddle highlights: 'Experiential learning is going to be a game-changer', says Prof. V. Balakista Reddy",
-    "summary": "Congress leader N. Uttam Kumar Reddy has raised concerns over the proposed delimitation Bill, alleging that using 2011 Census data instead of updated figures would deny adequate representation to SCs, STs, OBCs and…",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-debut-edition-the-hindu-huddle-live-updates-november-29/article71756883.ece",
-    "time": "2026-11-29T22:35:16+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana to set up incubation and innovation hubs in all 33 districts: Sridhar Babu",
-    "summary": "Minister says government is focusing on safeguarding conventional jobs while creating high-value employment opportunities through AI adoption and the reskilling and upskilling of youth",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-to-set-up-incubation-and-innovation-hubs-in-all-33-districts-sridhar-babu/article71758367.ece",
-    "time": "2026-11-29T22:00:10+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Bandi Sanjay hits back at KTR, accuses BRS of betraying people during its tenure",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/bandi-sanjay-hits-back-at-ktr-accuses-brs-of-betraying-people-during-its-tenure/article71758306.ece",
-    "time": "2026-11-29T21:53:21+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "India’s economy is good; I'm a big Modi fan: Trump",
-    "summary": "His remarks come weeks ahead of PM Modi's likely visit to the U.S. for the G20 Summit, on the sidelines of which he and Mr. Trump may meet to review the broader trajectory of bilateral ties and progress on the trade pact",
-    "link": "https://www.thehindu.com/news/national/indias-economy-is-good-im-a-big-modi-fan-trump/article71758897.ece",
-    "time": "2026-11-30T05:00:30+05:30",
+    "headline": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
+    "summary": "Samajwadi Party chief says his party is not opposed to delimitation but questions the government’s intent",
+    "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
+    "time": "2026-11-30T15:36:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bengal Biennale holds its second edition across Kolkata and Shantiniketan",
-    "summary": "The art festival will bring together national and international artists across generations and showcase their art in galleries, heritage venues, and alternative spaces",
-    "link": "https://www.thehindu.com/news/national/west-bengal/bengal-biennale-holds-its-second-edition-across-kolkata-and-shantiniketan/article71757690.ece",
-    "time": "2026-11-30T03:57:16+05:30",
+    "headline": "Bus carrying voters back to Hyderabad rams lorry near Tuni; 15 injured",
+    "summary": "The passengers, daily-wage workers from Srikakulam district, had travelled home to vote in the second phase of the panchayat elections",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-15-injured/article71759762.ece",
+    "time": "2026-11-30T15:28:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
-    "summary": "In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to…",
-    "link": "https://www.thehindu.com/news/national/west-bengal/delimitation-bill-kakoli-ghosh-issues-whip-to-abhishek-banerjee-in-name-of-tmc-parliamentary-party/article71758871.ece",
-    "time": "2026-11-30T03:44:12+05:30",
+    "headline": "Retired ED officer gets 4 years RI in 2012 bribery case in Keralam",
+    "summary": "B.A. Naik, then posted at ED’s Kozhikode sub-zonal office, allegedly demanded a bribe of ₹2 lakh from a Malappuram-based man in exchange for returning ₹10 lakh seized from his house and closing a case related to alleged…",
+    "link": "https://www.thehindu.com/news/national/kerala/retired-ed-officer-gets-4-years-ri-in-2012-bribery-case-in-keralam/article71760591.ece",
+    "time": "2026-11-30T15:26:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Mandaviya launches film to mark India’s Olympic campaign",
-    "summary": "The edition was celebrated across 100 iconic locations and in every district in the country, with more than 1.5 lakh MY Bharat volunteers participating in cycling rallies across over 600 districts",
-    "link": "https://www.thehindu.com/sport/mandaviya-launches-film-to-mark-indias-olympic-campaign/article71758867.ece",
-    "time": "2026-11-30T03:33:38+05:30",
+    "headline": "Special Parliamentary session on Delimitation LIVE: BJP's goal is delimitation, not women's reservation: Akhilesh Yadav in Lok Sabha",
+    "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free…",
+    "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
+    "time": "2026-11-30T15:25:31+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP must be defeated in U.P.: Raja says after meeting Akhilesh",
-    "summary": "The two parties are learnt to have agreed to work closely ahead of the Uttar Pradesh Assembly elections, though there was no concrete discussion on seat sharing",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/cpi-general-secretary-d-raja-meets-samajwadi-party-chief-akhilesh-yadav/article71757734.ece",
-    "time": "2026-11-30T02:47:57+05:30",
+    "headline": "Calcutta High Court releases Abhishek Banerjee’s petition alleging leak of CID probe details to media",
+    "summary": "The petitioner’s lawyers told the court that information regarding Mr. Banerjee’s questioning by CID officials was being leaked to the media",
+    "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-releases-abhishek-banerjees-petition-alleging-leak-of-cid-probe-details-to-media/article71760573.ece",
+    "time": "2026-11-30T15:24:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Comedian Bhuvan Bam booked over 'obscene' conduct at Vadodara college event",
-    "summary": "According to the complaint, the incident occurred on November 25 during a comedy show titled 'Lavari', organised by a private university on its campus in Limda village of Waghodia taluka",
-    "link": "https://www.thehindu.com/news/national/gujarat/comedian-bhuvan-bam-booked-over-obscene-conduct-at-vadodara-college-event/article71758722.ece",
-    "time": "2026-11-30T02:44:50+05:30",
+    "headline": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
+    "summary": "The main accused has been sent to judicial custody, while his brother, an accomplice in the case, has been on the run. The duo had siphoned off ₹8.55 crore in the name of their workers",
+    "link": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece",
+    "time": "2026-11-30T15:23:13+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+    "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
+    "time": "2026-11-30T05:00:00-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "San Francisco officials want to make life more affordable for residents amid AI boom",
+    "summary": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
+    "time": "2026-11-30T04:38:29-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Aftershocks expected to continue following California's earthquakes, authorities say",
+    "summary": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
+    "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
+    "time": "2026-11-30T01:11:20-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Storms expected to affect travel for some as millions head home after Thanksgiving",
     "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
@@ -340,70 +361,49 @@
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
     "time": "2026-11-28T21:03:19-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "These musicians are making life for seniors richer one note at a time",
-    "summary": "Marisa Peñaloza met with a volunteer musician who is part of a group that performs for seniors in hospitals across the country.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6044077-e1/these-musicians-are-making-life-for-seniors-richer-one-note-at-a-time",
-    "time": "2026-11-28T17:31:16-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "The town that inspired the film 'Cars,' celebrates the centennial of Route 66",
-    "summary": "As the real Route 66th marks its centennial, NPR visits Seligman, Ariz., the inspiration for Radiator Springs - the fictional Route 66 town in the 2006 animated film \"Cars.\"",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6022493/the-town-that-inspired-the-film-cars-celebrates-the-centennial-of-route-66",
-    "time": "2026-11-28T17:31:09-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Williamsburg interpreters embody revolutionary America in full, even the ugly parts",
-    "summary": "For 100 years, Colonial Williamsburg in Virginia has functioned like a living museum, telling the story of America's founding, including the parts that are hard to hear.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6022298/williamsburg-interpreters-embody-revolutionary-america-in-full-even-the-ugly-parts",
-    "time": "2026-11-28T17:31:07-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-    "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o",
-    "time": "2026-11-29T21:25:49+00:00",
+    "headline": "Kim Jong Un to visit China, says state media",
+    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
+    "time": "2026-11-30T09:53:36+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Harry Styles fan injured after falling from balcony at concert",
-    "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
-    "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko",
-    "time": "2026-11-29T21:00:57+00:00",
+    "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
+    "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
+    "time": "2026-11-30T09:52:09+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-    "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-    "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo",
-    "time": "2026-11-29T17:36:28+00:00",
+    "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
+    "time": "2026-11-30T09:52:04+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-    "summary": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-    "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
-    "time": "2026-11-29T14:47:03+00:00",
+    "headline": "Will Kim Kong Un's visit to China set up Trump meeting?",
+    "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
+    "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
+    "time": "2026-11-30T09:12:54+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Switzerland votes to ease strict arms export rules",
-    "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-    "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo",
-    "time": "2026-11-29T14:09:46+00:00",
+    "headline": "Brazil legend Neymar passes 500 career goals",
+    "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo",
+    "time": "2026-11-30T08:07:46+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "The Beach Boys co-founder Mike Love dies aged 85",
-    "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-    "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
-    "time": "2026-11-29T10:50:34+00:00",
+    "headline": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
+    "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o",
+    "time": "2026-11-30T07:52:13+00:00",
     "source": "BBC News"
    }
   ]
