@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:16:32.726193+00:00",
+ "updatedAt": "2026-11-30T23:31:50.115290+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,44 +8,44 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 48.4,
-    "feels": 43.0,
-    "hum": 90,
-    "wind": 10.1,
-    "code": 3
+    "t": 45.7,
+    "feels": 36.0,
+    "hum": 73,
+    "wind": 16.1,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-11-30",
-     "hi": 58.5,
-     "lo": 34.9,
-     "code": 61,
-     "rain": 98,
-     "rainMm": 6.6,
-     "gustMph": 39.1
+     "hi": 58.3,
+     "lo": 36.1,
+     "code": 55,
+     "rain": 97,
+     "rainMm": 5.7,
+     "gustMph": 36.7
     },
     {
      "date": "2026-12-01",
-     "hi": 42.1,
+     "hi": 42.2,
      "lo": 32.0,
      "code": 3,
-     "rain": 0,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 29.3
+     "gustMph": 31.1
     },
     {
      "date": "2026-12-02",
-     "hi": 48.8,
-     "lo": 37.5,
+     "hi": 47.6,
+     "lo": 31.9,
      "code": 3,
-     "rain": 0,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-03",
-     "hi": 54.2,
-     "lo": 41.7,
+     "hi": 54.6,
+     "lo": 40.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -53,12 +53,12 @@
     },
     {
      "date": "2026-12-04",
-     "hi": 53.7,
-     "lo": 44.0,
+     "hi": 50.4,
+     "lo": 44.7,
      "code": 3,
-     "rain": 34,
+     "rain": 40,
      "rainMm": 0.0,
-     "gustMph": 34.7
+     "gustMph": 36.9
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 25.7,
-    "feels": 24.8,
-    "hum": 37,
-    "wind": 3.6,
-    "code": 3
+    "t": 17.3,
+    "feels": 16.8,
+    "hum": 65,
+    "wind": 3.0,
+    "code": 1
    },
    "days": [
     {
-     "date": "2026-11-30",
-     "hi": 26.0,
-     "lo": 16.8,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 11.0
-    },
-    {
      "date": "2026-12-01",
-     "hi": 27.1,
-     "lo": 16.5,
+     "hi": 26.6,
+     "lo": 17.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.6
+     "gustMph": 15.7
     },
     {
      "date": "2026-12-02",
-     "hi": 28.3,
-     "lo": 18.4,
+     "hi": 28.9,
+     "lo": 18.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.6
+     "gustMph": 15.7
     },
     {
      "date": "2026-12-03",
-     "hi": 28.6,
-     "lo": 21.6,
+     "hi": 26.9,
+     "lo": 20.8,
      "code": 51,
-     "rain": 14,
-     "rainMm": 0.1,
-     "gustMph": 19.5
+     "rain": 20,
+     "rainMm": 0.4,
+     "gustMph": 17.0
     },
     {
      "date": "2026-12-04",
-     "hi": 30.0,
-     "lo": 20.0,
+     "hi": 30.4,
+     "lo": 20.1,
      "code": 3,
-     "rain": 4,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 13.9
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 30.0,
+     "lo": 20.5,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.5
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 30.4,
-    "feels": 31.6,
-    "hum": 41,
-    "wind": 3.0,
+    "t": 21.5,
+    "feels": 22.2,
+    "hum": 67,
+    "wind": 3.9,
     "code": 2
    },
    "days": [
     {
-     "date": "2026-11-30",
-     "hi": 30.7,
-     "lo": 20.9,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.0
-    },
-    {
      "date": "2026-12-01",
-     "hi": 31.7,
-     "lo": 20.8,
+     "hi": 32.0,
+     "lo": 21.4,
      "code": 3,
-     "rain": 4,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-02",
-     "hi": 30.7,
-     "lo": 23.8,
-     "code": 55,
-     "rain": 64,
-     "rainMm": 3.5,
-     "gustMph": 22.8
+     "hi": 31.8,
+     "lo": 23.6,
+     "code": 53,
+     "rain": 67,
+     "rainMm": 2.0,
+     "gustMph": 24.8
     },
     {
      "date": "2026-12-03",
      "hi": 31.5,
-     "lo": 22.6,
+     "lo": 23.1,
      "code": 3,
      "rain": 8,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 21.0
     },
     {
      "date": "2026-12-04",
-     "hi": 31.7,
+     "hi": 32.1,
      "lo": 22.4,
      "code": 51,
-     "rain": 14,
-     "rainMm": 0.3,
-     "gustMph": 17.2
+     "rain": 4,
+     "rainMm": 0.9,
+     "gustMph": 16.8
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 31.9,
+     "lo": 22.7,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 13.0
     }
    ],
    "alert": null
@@ -189,139 +189,167 @@
  "news": {
   "andhra": [
    {
-    "headline": "Bus carrying voters back to Hyderabad rams lorry near Tuni; 15 injured",
-    "summary": "The passengers, daily-wage workers from Srikakulam district, had travelled home to vote in the second phase of the panchayat elections",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-15-injured/article71759762.ece",
-    "time": "2026-11-30T15:28:12+05:30",
+    "headline": "Jagan Mohan Reddy welcomes 50% uniform increase in Lok Sabha seats, seeks safeguards in delimitation",
+    "summary": "YSRCP chief Mr. Reddy said a uniform increase was significant for southern States, which could otherwise face a greater adverse impact if delimitation were based solely on population figures from the post-2026 Census",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jagan-mohan-reddy-welcomes-50-uniform-increase-in-lok-sabha-seats-seeks-safeguards-in-delimitation/article71760672.ece",
+    "time": "2026-12-01T00:11:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Naidu urges political parties to support women’s reservation, delimitation Bills",
-    "summary": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece",
-    "time": "2026-11-30T13:13:10+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "800 attend Vanabhojanam festival at Hare Krishna Vaikuntham",
+    "headline": "A.P. sees 76.96% drop in new HIV infections, says Minister",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/800-attend-vanabhojanam-festival-at-hare-krishna-vaikuntham/article71757994.ece",
-    "time": "2026-11-29T23:31:24+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-sees-7696-drop-in-new-hiv-infections-says-minister/article71762344.ece",
+    "time": "2026-12-01T00:05:03+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Eluru Collector reviews security at strong room",
+    "headline": "JSP’s Radha Rani wins Srikakulam Mayor race",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/eluru-collector-reviews-security-at-strong-room/article71758102.ece",
-    "time": "2026-11-29T22:49:04+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jsps-radha-rani-wins-srikakulam-mayor-race/article71761790.ece",
+    "time": "2026-12-01T00:00:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Cyclothon held to raise awareness about lung cancer in Vijayawada",
+    "headline": "Health Department issues show-cause notices on 490 doctors at KGH and AMC in Visakhapatnam",
+    "summary": "The action comes following directions given by Health Minister Satya Kumar Yadav against erring doctors who fail to remain present during prescribed working hours",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-department-issues-show-cause-notices-on-490-doctors-at-kgh-and-amc-in-visakhapatnam/article71762317.ece",
+    "time": "2026-11-30T23:49:46+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "CEO reviews SIR applications, 963 Form 6 cases pending in ASR district",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/cyclothon-held-to-raise-awareness-about-lung-cancer-in-vijayawada/article71758063.ece",
-    "time": "2026-11-29T22:48:15+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ceo-reviews-sir-applications-963-form-6-cases-pending-in-asr-district/article71761865.ece",
+    "time": "2026-11-30T23:48:07+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Kadapa registers 77.66% polling in second phase of gram panchayat elections",
-    "summary": "Most polling stations witnessed brisk turnout right from the start, as voters stayed in the queue lines until the end to cast votes",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/kadapa-registers-7766-polling-in-second-phase-of-gram-panchayat-elections/article71758208.ece",
-    "time": "2026-11-29T21:43:50+05:30",
+    "headline": "NDA continues its winning streak in ULB polls in A.P.",
+    "summary": "Jana Sena wins Kakinada, Srikakulam mayoral posts, and municipal chairperson seats in Bhimavaram, Tadepalligudem and Rajam; TDP wins Amadalavalasa and Tanuku chairperson posts",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nda-continues-its-winning-streak-in-ulb-polls-in-ap/article71762381.ece",
+    "time": "2026-11-30T23:37:46+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
-    "summary": "The main accused has been sent to judicial custody, while his brother, an accomplice in the case, has been on the run. The duo had siphoned off ₹8.55 crore in the name of their workers",
-    "link": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece",
-    "time": "2026-11-30T15:23:13+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana shivers at 9.0°C on November 29; cold temperatures may persist for two days",
-    "summary": "Dry winds, clear sky bring down mercury levels. Telangana may experience cold temperatures for two more days at least, until wind direction changes, says IMD Hyderabad’s Senior Meteorologist Srinivas Rao",
-    "link": "https://www.thehindu.com/news/national/telangana/dry-winds-clear-sky-make-telangana-shiver-at-90c-cold-temperatures-may-persist-for-two-days/article71760304.ece",
-    "time": "2026-11-30T15:12:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "B. Ajith Reddy takes charge as MD of Hyderabad Metro Rail Ltd.",
-    "summary": "Ajith Reddy Reddy held several key positions, including CEO of the Secunderabad Cantonment Board and Special Secretary to the Chief Minister",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/b-ajith-reddy-takes-charge-as-md-of-hyderabad-metro-rail-ltd/article71757550.ece",
-    "time": "2026-11-30T14:39:28+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana records 13.8 lakh pledges against child marriage across 6,450 villages",
+    "headline": "Telangana Governor stresses collective action on water conservation, solar energy use, drug-free India",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-records-138-lakh-pledges-against-child-marriage-across-6450-villages/article71759943.ece",
-    "time": "2026-11-30T12:12:02+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-governor-launches-signature-campaign-in-jagtial-district-for-drug-free-state/article71760250.ece",
+    "time": "2026-11-30T23:27:06+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Producer Swapna Dutt: A few big Telugu films cumulatively have a ₹5,000-crore box office potential in 2027",
-    "summary": "Producer Swapna Dutt, directors Nandini Reddy and Rahul Ravindran decode the making of blockbuster films and striking a balance between art and commerce",
-    "link": "https://www.thehindu.com/entertainment/movies/producer-swapna-dutt-a-few-big-telugu-films-cumulatively-have-a-5000-crore-box-office-potential-in-2027/article71758224.ece",
-    "time": "2026-11-30T10:40:40+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Creating more blue collared jobs a focus amid AI rise: Labour Minister Vivek Venkataswamy",
+    "headline": "TG encouraging farmers to grow different oilseed crops: Agriculture Minister",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/creating-more-blue-collared-jobs-a-focus-amid-ai-rise-labour-minister-vivek-venkataswamy/article71758459.ece",
-    "time": "2026-11-30T01:03:45+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/tg-encouraging-farmers-to-grow-different-oilseed-crops-agriculture-minister/article71762255.ece",
+    "time": "2026-11-30T23:22:56+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana seeks ₹20,046 crore drought relief as Inter-ministerial central team visits Nalgonda",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-seeks-20046-crore-drought-relief-as-inter-ministerial-central-team-visits-nalgonda/article71762331.ece",
+    "time": "2026-11-30T23:14:37+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "11 cases booked in drive against sale of tobacco products near educational institutions",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/11-cases-booked-in-drive-against-sale-of-tobacco-products-near-educational-institutions/article71762329.ece",
+    "time": "2026-11-30T23:13:27+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana High Court suspends imprisonment of Cyberabad Police Commissioner, Medchal DCP in contempt of court case",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-high-court-suspends-imprisonment-of-cyberabad-police-commissioner-medchal-dcp-in-contempt-of-court-case/article71762219.ece",
+    "time": "2026-11-30T23:11:23+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "KTR questions Rahul Gandhi over delimitation, asks whether he is fighting for South",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
+    "time": "2026-11-30T23:03:19+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "BJP using women’s quota Bill to push delimitation agenda: Akhilesh Yadav",
-    "summary": "Samajwadi Party chief says his party is not opposed to delimitation but questions the government’s intent",
-    "link": "https://www.thehindu.com/news/national/akhilesh-yadav-on-women-reservation-bill/article71760503.ece",
-    "time": "2026-11-30T15:36:01+05:30",
+    "headline": "Skeletal remains of 39 Naga ancestors buried in Kohima after decades in U.K. museum",
+    "summary": "“We made no effort to trace the lineage of 39 Naga ancestors, and we don’t intend to do it in future. This is because we collectively own them as Nagas,” said a key member of the delegation that brought the remains back…",
+    "link": "https://www.thehindu.com/news/national/nagaland/skeletal-remains-of-39-naga-ancestors-buried-in-kohima-after-decades-in-uk-museum/article71761906.ece",
+    "time": "2026-12-01T04:46:30+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bus carrying voters back to Hyderabad rams lorry near Tuni; 15 injured",
-    "summary": "The passengers, daily-wage workers from Srikakulam district, had travelled home to vote in the second phase of the panchayat elections",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-15-injured/article71759762.ece",
-    "time": "2026-11-30T15:28:12+05:30",
+    "headline": "Cong. protests over sugarcane SAP in Haryana; farmers threaten to gherao CM’s residence",
+    "summary": "Congress general secretary Randeep Singh Surjewala and the party’s Haryana in-charge Sanjay Dutt said crushing operations had come to a halt at all 14 sugar mills in the State as farmers had stopped harvesting the crop,…",
+    "link": "https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece",
+    "time": "2026-12-01T04:32:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Retired ED officer gets 4 years RI in 2012 bribery case in Keralam",
-    "summary": "B.A. Naik, then posted at ED’s Kozhikode sub-zonal office, allegedly demanded a bribe of ₹2 lakh from a Malappuram-based man in exchange for returning ₹10 lakh seized from his house and closing a case related to alleged…",
-    "link": "https://www.thehindu.com/news/national/kerala/retired-ed-officer-gets-4-years-ri-in-2012-bribery-case-in-keralam/article71760591.ece",
-    "time": "2026-11-30T15:26:47+05:30",
+    "headline": "Bhanagar blast case: NIA chargesheets former TMC MLA Saokat Molla as key conspirator",
+    "summary": "The agency arrested him on June 5 after he went absconding while the NIA went to search his property in Moukhali only a day before",
+    "link": "https://www.thehindu.com/news/national/west-bengal/bhanagar-blast-case-nia-chargesheets-former-tmc-mla-saokat-molla-as-key-conspirator/article71762218.ece",
+    "time": "2026-12-01T04:30:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Special Parliamentary session on Delimitation LIVE: BJP's goal is delimitation, not women's reservation: Akhilesh Yadav in Lok Sabha",
-    "summary": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free…",
-    "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece",
-    "time": "2026-11-30T15:25:31+05:30",
+    "headline": "Uttarakhand makes ‘Gayatri Mantra’ recitation mandatory during morning assembly in govt. schools",
+    "summary": "CM Dhami clarified that students would not be compelled to participate in the recitation",
+    "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-makes-gayatri-mantra-recitation-mandatory-during-morning-assembly-in-govt-schools/article71762365.ece",
+    "time": "2026-12-01T04:24:35+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Calcutta High Court releases Abhishek Banerjee’s petition alleging leak of CID probe details to media",
-    "summary": "The petitioner’s lawyers told the court that information regarding Mr. Banerjee’s questioning by CID officials was being leaked to the media",
-    "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-releases-abhishek-banerjees-petition-alleging-leak-of-cid-probe-details-to-media/article71760573.ece",
-    "time": "2026-11-30T15:24:50+05:30",
+    "headline": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
+    "summary": "The Odisha Appropriation Bill (No. 2), 2026 authorises the State government to spend an additional ₹24,150 crore from its consolidated funds during the 2026-27 financial year",
+    "link": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
+    "time": "2026-12-01T03:09:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "₹8.55-crore benami banking racket unearthed in Telangana’s Adilabad; accounts opened on workers’ names",
-    "summary": "The main accused has been sent to judicial custody, while his brother, an accomplice in the case, has been on the run. The duo had siphoned off ₹8.55 crore in the name of their workers",
-    "link": "https://www.thehindu.com/news/national/telangana/855-crore-benami-banking-racket-unearthed-in-telanganas-adilabad-accounts-opened-on-workers-names/article71760223.ece",
-    "time": "2026-11-30T15:23:13+05:30",
+    "headline": "Bihar scraps provision barring premature release of public servant murder convicts",
+    "summary": "The notification also cited a Supreme Court judgement of November 26, when a petition challenging the release from jail of former MP Anand Mohan, who had been awarded a life sentence for the murder of IAS officer G.…",
+    "link": "https://www.thehindu.com/news/national/bihar/bihar-scraps-provision-barring-premature-release-of-public-servant-murder-convicts/article71762747.ece",
+    "time": "2026-12-01T02:57:58+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
-    "headline": "Could today's AI data centers become tomorrow's abandoned eyesores?",
+    "headline": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
+    "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
+    "time": "2026-11-30T17:12:15-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "The Supreme Court case that could change America's gun laws",
+    "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
+    "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
+    "time": "2026-11-30T08:38:52-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+    "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
+    "time": "2026-11-30T07:29:59-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
+    "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
+    "time": "2026-11-30T06:52:42-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Who will clean up when AI data centers become obsolete?",
     "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
     "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
     "time": "2026-11-30T05:00:00-05:00",
@@ -333,34 +361,6 @@
     "link": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
     "time": "2026-11-30T04:38:29-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Aftershocks expected to continue following California's earthquakes, authorities say",
-    "summary": "Authorities warned that Southern California residents should expect ongoing but diminished aftershocks from the region's largest earthquake in more than a decade.",
-    "link": "https://www.npr.org/2026/11/30/g-s1-156156/aftershocks-california-earthquakes",
-    "time": "2026-11-30T01:11:20-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Storms expected to affect travel for some as millions head home after Thanksgiving",
-    "summary": "Stormy weather is forecast for one of the busiest periods of the year for travel, with the TSA saying it will screen three million people at U.S. airports on Sunday alone.",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057169/storms-post-thanksgiving-holiday-travel-weather",
-    "time": "2026-11-29T13:18:29-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "College Board says hackers likely used AI to access student accounts",
-    "summary": "The SAT administrator said hackers likely used AI tools to get into systems students use to open accounts and apply for financial aid, accessing names and emails of some users.",
-    "link": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts",
-    "time": "2026-11-29T11:32:50-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
-    "summary": "United Fidelity Bank is the seventh U.S. bank to fail this year, according to the FDIC.",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
-    "time": "2026-11-28T21:03:19-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
@@ -368,42 +368,42 @@
     "headline": "Kim Jong Un to visit China, says state media",
     "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "time": "2026-11-30T09:53:36+00:00",
+    "time": "2026-11-30T22:11:04+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Powerful Alaska earthquake prompts brief tsunami warning",
-    "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-    "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o",
-    "time": "2026-11-30T09:52:09+00:00",
+    "headline": "Estonia's border shutdown with Russia poses dilemma for families",
+    "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
+    "time": "2026-11-30T22:03:24+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-    "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-    "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo",
-    "time": "2026-11-30T09:52:04+00:00",
+    "headline": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+    "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+    "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo",
+    "time": "2026-11-30T20:25:07+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Will Kim Kong Un's visit to China set up Trump meeting?",
-    "summary": "China correspondent Laura Bicker looks at Kim's trip to China, and what it could mean for US-North Korean relations.",
-    "link": "https://www.bbc.co.uk/news/videos/cqy0eywzln33o",
-    "time": "2026-11-30T09:12:54+00:00",
+    "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+    "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
+    "time": "2026-11-30T19:37:09+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Brazil legend Neymar passes 500 career goals",
-    "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo",
-    "time": "2026-11-30T08:07:46+00:00",
+    "headline": "What Spain's election means for Europe",
+    "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
+    "time": "2026-11-30T19:23:04+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Flop or fly? How did rugby union's Nations Championship fare in debut year?",
-    "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o",
-    "time": "2026-11-30T07:52:13+00:00",
+    "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+    "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
+    "time": "2026-11-30T18:41:40+00:00",
     "source": "BBC News"
    }
   ]
