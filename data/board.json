@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T23:31:50.115290+00:00",
+ "updatedAt": "2026-12-01T14:30:08.235888+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 17.3,
-    "feels": 16.8,
-    "hum": 65,
-    "wind": 3.0,
-    "code": 1
+    "t": 22.3,
+    "feels": 21.8,
+    "hum": 53,
+    "wind": 4.9,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-01",
-     "hi": 26.6,
-     "lo": 17.0,
+     "hi": 26.3,
+     "lo": 16.5,
      "code": 3,
      "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.7
-    },
-    {
-     "date": "2026-12-02",
-     "hi": 28.9,
-     "lo": 18.9,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.7
-    },
-    {
-     "date": "2026-12-03",
-     "hi": 26.9,
-     "lo": 20.8,
-     "code": 51,
-     "rain": 20,
-     "rainMm": 0.4,
-     "gustMph": 17.0
-    },
-    {
-     "date": "2026-12-04",
-     "hi": 30.4,
-     "lo": 20.1,
-     "code": 3,
-     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 13.9
     },
     {
-     "date": "2026-12-05",
-     "hi": 30.0,
-     "lo": 20.5,
+     "date": "2026-12-02",
+     "hi": 27.7,
+     "lo": 18.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.5
+     "gustMph": 15.4
+    },
+    {
+     "date": "2026-12-03",
+     "hi": 27.1,
+     "lo": 21.1,
+     "code": 3,
+     "rain": 43,
+     "rainMm": 0.0,
+     "gustMph": 16.6
+    },
+    {
+     "date": "2026-12-04",
+     "hi": 30.3,
+     "lo": 20.1,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.3
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 30.5,
+     "lo": 20.1,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.0
     }
    ],
    "alert": null
@@ -189,137 +189,158 @@
  "news": {
   "andhra": [
    {
-    "headline": "Jagan Mohan Reddy welcomes 50% uniform increase in Lok Sabha seats, seeks safeguards in delimitation",
-    "summary": "YSRCP chief Mr. Reddy said a uniform increase was significant for southern States, which could otherwise face a greater adverse impact if delimitation were based solely on population figures from the post-2026 Census",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jagan-mohan-reddy-welcomes-50-uniform-increase-in-lok-sabha-seats-seeks-safeguards-in-delimitation/article71760672.ece",
-    "time": "2026-12-01T00:11:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "A.P. sees 76.96% drop in new HIV infections, says Minister",
+    "headline": "54 teams showcase quantum computing projects at IBM–Qiskit Fall Fest",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-sees-7696-drop-in-new-hiv-infections-says-minister/article71762344.ece",
-    "time": "2026-12-01T00:05:03+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/54-teams-showcase-quantum-computing-projects-at-ibmqiskit-fall-fest/article71762384.ece",
+    "time": "2026-12-01T19:42:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "JSP’s Radha Rani wins Srikakulam Mayor race",
+    "headline": "Awareness programmes mark World AIDS Day in Visakhapatnam",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jsps-radha-rani-wins-srikakulam-mayor-race/article71761790.ece",
-    "time": "2026-12-01T00:00:27+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/awareness-programmes-mark-world-aids-day-in-visakhapatnam/article71765242.ece",
+    "time": "2026-12-01T19:39:17+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Health Department issues show-cause notices on 490 doctors at KGH and AMC in Visakhapatnam",
-    "summary": "The action comes following directions given by Health Minister Satya Kumar Yadav against erring doctors who fail to remain present during prescribed working hours",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-department-issues-show-cause-notices-on-490-doctors-at-kgh-and-amc-in-visakhapatnam/article71762317.ece",
-    "time": "2026-11-30T23:49:46+05:30",
+    "headline": "Six Rayalaseema districts set for final phase of panchayat polls",
+    "summary": "The final phase covers 57 mandals across Chittoor, Annamayya, Anantapur, Sri Sathya Sai, Kurnool and Nandyal districts; Chittoor, Annamayya and Sri Sathya Sai districts receive particular attention in light of previous…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-rayalaseema-districts-set-for-final-phase-of-panchayat-polls/article71765055.ece",
+    "time": "2026-12-01T19:38:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "CEO reviews SIR applications, 963 Form 6 cases pending in ASR district",
+    "headline": "Tirumala a unique spiritual centre, says Deputy Chief Minister Pawan Kalyan",
+    "summary": "It epitomises the rich cultural and spiritual heritage of the country, he says, and lauds the virtual reality presentation of the rituals and services at the Pilgrim Experience Centre",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tirumala-a-unique-spiritual-centre-says-deputy-chief-minister-pawan-kalyan/article71764993.ece",
+    "time": "2026-12-01T19:37:07+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Pawan factor helped JSP gain ground in YSRCP dominated tribal belt: former MLC Dwarapureddi Jagadish.",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ceo-reviews-sir-applications-963-form-6-cases-pending-in-asr-district/article71761865.ece",
-    "time": "2026-11-30T23:48:07+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-factor-helped-jsp-gain-ground-in-ysrcp-dominated-tribal-belt-former-mlc-dwarapureddi-jagadish/article71765268.ece",
+    "time": "2026-12-01T19:36:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "NDA continues its winning streak in ULB polls in A.P.",
-    "summary": "Jana Sena wins Kakinada, Srikakulam mayoral posts, and municipal chairperson seats in Bhimavaram, Tadepalligudem and Rajam; TDP wins Amadalavalasa and Tanuku chairperson posts",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nda-continues-its-winning-streak-in-ulb-polls-in-ap/article71762381.ece",
-    "time": "2026-11-30T23:37:46+05:30",
+    "headline": "YSRCP cries foul as NDA-backed candidates win 184 of 235 Kadapa panchayats unanimously",
+    "summary": "Party’s State spokesperson and former Prodattur MLA alleges the official machinery went the extra mile to ensure the victory of candidates supported by the ruling alliance, accuses police of siding with the ruling…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-questions-unanimous-wins-for-nda-backed-candidates-in-184-of-235-kadapa-panchayats/article71764424.ece",
+    "time": "2026-12-01T19:31:40+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Telangana Governor stresses collective action on water conservation, solar energy use, drug-free India",
+    "headline": "One more arrested in oocyte collection racket case in Hyderabad",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-governor-launches-signature-campaign-in-jagtial-district-for-drug-free-state/article71760250.ece",
-    "time": "2026-11-30T23:27:06+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/one-more-arrested-in-oocyte-collection-racket-case-in-hyderabad/article71765654.ece",
+    "time": "2026-12-01T19:40:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "TG encouraging farmers to grow different oilseed crops: Agriculture Minister",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/tg-encouraging-farmers-to-grow-different-oilseed-crops-agriculture-minister/article71762255.ece",
-    "time": "2026-11-30T23:22:56+05:30",
+    "headline": "Telangana set to unveil new five-year GCC policy",
+    "summary": "Eyes ₹30,000 cr. investment, creation of over 2 lakh jobs during the policy term and take GCCs beyond Hyderabad to emerging locations across State",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-set-to-unveil-new-five-year-gcc-policy/article71765394.ece",
+    "time": "2026-12-01T19:20:10+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana seeks ₹20,046 crore drought relief as Inter-ministerial central team visits Nalgonda",
+    "headline": "Rahul Gandhi’s delimitation proposal detrimental to Telangana’s interests: KTR",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-seeks-20046-crore-drought-relief-as-inter-ministerial-central-team-visits-nalgonda/article71762331.ece",
-    "time": "2026-11-30T23:14:37+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/rahul-gandhis-delimitation-proposal-detrimental-to-telanganas-interests-ktr/article71765229.ece",
+    "time": "2026-12-01T19:14:28+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "11 cases booked in drive against sale of tobacco products near educational institutions",
+    "headline": "Pan-India cycling expedition arrives in Adilabad, amplifies message of a drug-free nation",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/11-cases-booked-in-drive-against-sale-of-tobacco-products-near-educational-institutions/article71762329.ece",
-    "time": "2026-11-30T23:13:27+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/pan-india-cycling-expedition-arrives-in-adilabad-amplifies-message-of-a-drug-free-nation/article71764653.ece",
+    "time": "2026-12-01T19:01:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana High Court suspends imprisonment of Cyberabad Police Commissioner, Medchal DCP in contempt of court case",
+    "headline": "Khammam MP sanctions ₹34.20 lakh from MPLADS funds for 38 hand pumps",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-high-court-suspends-imprisonment-of-cyberabad-police-commissioner-medchal-dcp-in-contempt-of-court-case/article71762219.ece",
-    "time": "2026-11-30T23:11:23+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/khammam-mp-sanctions-3420-lakh-from-mplads-funds-for-38-hand-pumps/article71765301.ece",
+    "time": "2026-12-01T19:01:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "KTR questions Rahul Gandhi over delimitation, asks whether he is fighting for South",
+    "headline": "GITAM announces admissions for 111 programmes for 2027-28 academic year",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ktr-questions-rahul-gandhi-over-delimitation-asks-whether-he-is-fighting-for-south/article71762213.ece",
-    "time": "2026-11-30T23:03:19+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/gitam-announces-admissions-for-111-programmes-for-2027-28-academic-year/article71765354.ece",
+    "time": "2026-12-01T18:57:15+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Skeletal remains of 39 Naga ancestors buried in Kohima after decades in U.K. museum",
-    "summary": "“We made no effort to trace the lineage of 39 Naga ancestors, and we don’t intend to do it in future. This is because we collectively own them as Nagas,” said a key member of the delegation that brought the remains back…",
-    "link": "https://www.thehindu.com/news/national/nagaland/skeletal-remains-of-39-naga-ancestors-buried-in-kohima-after-decades-in-uk-museum/article71761906.ece",
-    "time": "2026-12-01T04:46:30+05:30",
+    "headline": "Guntur neurologist highlights advances in stroke treatment at international conference",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-neurologist-highlights-advances-in-stroke-treatment-at-international-conference/article71764834.ece",
+    "time": "2026-12-01T19:53:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Cong. protests over sugarcane SAP in Haryana; farmers threaten to gherao CM’s residence",
-    "summary": "Congress general secretary Randeep Singh Surjewala and the party’s Haryana in-charge Sanjay Dutt said crushing operations had come to a halt at all 14 sugar mills in the State as farmers had stopped harvesting the crop,…",
-    "link": "https://www.thehindu.com/news/national/cong-protests-over-sugarcane-sap-in-haryana-farmers-threaten-to-gherao-cms-residence/article71762043.ece",
-    "time": "2026-12-01T04:32:21+05:30",
+    "headline": "Free saree, dhoti scheme: Tamil Nadu government planning to complete production by month end",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Coimbatore/free-saree-dhoti-scheme-tamil-nadu-government-planning-to-complete-production-by-month-end/article71765730.ece",
+    "time": "2026-12-01T19:51:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bhanagar blast case: NIA chargesheets former TMC MLA Saokat Molla as key conspirator",
-    "summary": "The agency arrested him on June 5 after he went absconding while the NIA went to search his property in Moukhali only a day before",
-    "link": "https://www.thehindu.com/news/national/west-bengal/bhanagar-blast-case-nia-chargesheets-former-tmc-mla-saokat-molla-as-key-conspirator/article71762218.ece",
-    "time": "2026-12-01T04:30:12+05:30",
+    "headline": "Special Parliament session on delimitation LIVE: Delimitation Bill passed in Lok Sabha; Ayes 363, Noes 166",
+    "summary": "Om Birla announces that the Bill has been passed since more than two-thirds of those present voted in favour; Opposition amendments rejected by the Lok Sabha",
+    "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+    "time": "2026-12-01T19:51:08+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Uttarakhand makes ‘Gayatri Mantra’ recitation mandatory during morning assembly in govt. schools",
-    "summary": "CM Dhami clarified that students would not be compelled to participate in the recitation",
-    "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-makes-gayatri-mantra-recitation-mandatory-during-morning-assembly-in-govt-schools/article71762365.ece",
-    "time": "2026-12-01T04:24:35+05:30",
+    "headline": "Escapee life convict arrested in Koppal, two jail staff suspended",
+    "summary": "Following a tip-off, convict Yallappa was apprehended by the Karatagi Police when he visited his sister’s house in Somanal village",
+    "link": "https://www.thehindu.com/news/national/karnataka/escapee-life-convict-arrested-in-koppal-two-jail-staff-suspended/article71765025.ece",
+    "time": "2026-12-01T19:50:49+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Odisha Assembly adjourned sine die 24 days ahead of schedule after passage of Appropriation Bill",
-    "summary": "The Odisha Appropriation Bill (No. 2), 2026 authorises the State government to spend an additional ₹24,150 crore from its consolidated funds during the 2026-27 financial year",
-    "link": "https://www.thehindu.com/news/national/odisha/odisha-assembly-adjourned-sine-die-24-days-ahead-of-schedule-after-passage-of-appropriation-bill/article71762749.ece",
-    "time": "2026-12-01T03:09:50+05:30",
+    "headline": "Ahmedabad plane crash probe: Pilots’ federation FIP seeks review of aircraft's tech history",
+    "summary": "Air India's Boeing 787-8 or Dreamliner with registration VT-ANB en route to London Gatwick crashed soon after takeoff from Ahmedabad on June 12, 2025",
+    "link": "https://www.thehindu.com/news/national/ahmedabad-plane-crash-probe-pilots-federation-fip-seeks-review-of-aircrafts-tech-history/article71764043.ece",
+    "time": "2026-12-01T19:50:45+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bihar scraps provision barring premature release of public servant murder convicts",
-    "summary": "The notification also cited a Supreme Court judgement of November 26, when a petition challenging the release from jail of former MP Anand Mohan, who had been awarded a life sentence for the murder of IAS officer G.…",
-    "link": "https://www.thehindu.com/news/national/bihar/bihar-scraps-provision-barring-premature-release-of-public-servant-murder-convicts/article71762747.ece",
-    "time": "2026-12-01T02:57:58+05:30",
+    "headline": "Telangana likely to end up as loser after passage of Delimitation Bill?",
+    "summary": "Implementation of APRA assurance would have taken total seats past 225",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
+    "time": "2026-12-01T19:50:45+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
+    "summary": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
+    "time": "2026-12-01T05:00:00-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+    "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+    "time": "2026-12-01T05:00:00-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
+    "summary": "The man convicted of the 2009 Fort Hood shooting has gone to court in a last-minute bid to stop his execution by U.S. military firing squad later this week.",
+    "link": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
+    "time": "2026-11-30T18:47:20-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
     "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
@@ -340,70 +361,49 @@
     "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
     "time": "2026-11-30T07:29:59-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Another government shutdown would be a 'major distraction,' says Rep. Glenn Ivey",
-    "summary": "Rep. Glenn Ivey, D-Md., says another government shutdown would distract his party from addressing the cost of living as Democrats prepare to take control of Congress in January.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6055616/rep-glenn-ivey-d-md-on-whats-at-stake-for-congressional-budget-negotiations",
-    "time": "2026-11-30T06:52:42-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Who will clean up when AI data centers become obsolete?",
-    "summary": "Experts and local communities are raising concerns about who pays to decommission and tear down data center campuses if the technology moves on or developers go bankrupt.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6022346/ai-data-centers-bankrupt",
-    "time": "2026-11-30T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "San Francisco officials want to make life more affordable for residents amid AI boom",
-    "summary": "As the AI boom draws more people to San Francisco and raises the price of rent, local leaders are trying to roll out new policies that make life more affordable for families.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6019616/san-francisco-officials-want-to-make-life-more-affordable-for-residents-amid-ai-boom",
-    "time": "2026-11-30T04:38:29-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Kim Jong Un to visit China, says state media",
-    "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+    "headline": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+    "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
+    "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
+    "time": "2026-12-01T14:11:21+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
+    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
+    "time": "2026-12-01T13:46:27+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
+    "time": "2026-12-01T13:35:22+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+    "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
     "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "time": "2026-11-30T22:11:04+00:00",
+    "time": "2026-12-01T12:57:05+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Estonia's border shutdown with Russia poses dilemma for families",
-    "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-    "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo",
-    "time": "2026-11-30T22:03:24+00:00",
+    "headline": "Haiti's security forces raid notorious gang stronghold",
+    "summary": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo",
+    "time": "2026-12-01T12:30:16+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
-    "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
-    "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo",
-    "time": "2026-11-30T20:25:07+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
-    "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
-    "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo",
-    "time": "2026-11-30T19:37:09+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "What Spain's election means for Europe",
-    "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
-    "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
-    "time": "2026-11-30T19:23:04+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
-    "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
-    "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo",
-    "time": "2026-11-30T18:41:40+00:00",
+    "headline": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
+    "summary": "Some foreign nationals are accused of using fake passports and expired immigration papers to register vehicles.",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o",
+    "time": "2026-12-01T12:02:35+00:00",
     "source": "BBC News"
    }
   ]
