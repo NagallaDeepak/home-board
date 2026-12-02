@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T14:30:08.235888+00:00",
+ "updatedAt": "2026-12-02T12:37:38.552889+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 45.7,
-    "feels": 36.0,
-    "hum": 73,
-    "wind": 16.1,
-    "code": 0
+    "t": 30.2,
+    "feels": 24.4,
+    "hum": 80,
+    "wind": 2.3,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-11-30",
-     "hi": 58.3,
-     "lo": 36.1,
-     "code": 55,
-     "rain": 97,
-     "rainMm": 5.7,
-     "gustMph": 36.7
-    },
-    {
-     "date": "2026-12-01",
-     "hi": 42.2,
-     "lo": 32.0,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 31.1
-    },
-    {
      "date": "2026-12-02",
-     "hi": 47.6,
-     "lo": 31.9,
+     "hi": 42.6,
+     "lo": 27.6,
      "code": 3,
-     "rain": 1,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 17.7
+     "gustMph": 14.3
     },
     {
      "date": "2026-12-03",
-     "hi": 54.6,
-     "lo": 40.6,
+     "hi": 52.5,
+     "lo": 32.1,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 39.6
+     "gustMph": 25.3
     },
     {
      "date": "2026-12-04",
-     "hi": 50.4,
-     "lo": 44.7,
+     "hi": 51.9,
+     "lo": 46.7,
      "code": 3,
-     "rain": 40,
+     "rain": 34,
      "rainMm": 0.0,
-     "gustMph": 36.9
+     "gustMph": 32.0
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 49.4,
+     "lo": 45.3,
+     "code": 55,
+     "rain": 95,
+     "rainMm": 4.8,
+     "gustMph": 25.7
+    },
+    {
+     "date": "2026-12-06",
+     "hi": 50.7,
+     "lo": 42.7,
+     "code": 3,
+     "rain": 13,
+     "rainMm": 0.0,
+     "gustMph": 27.1
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.3,
-    "feels": 21.8,
-    "hum": 53,
-    "wind": 4.9,
-    "code": 0
+    "t": 26.1,
+    "feels": 27.2,
+    "hum": 56,
+    "wind": 5.1,
+    "code": 1
    },
    "days": [
     {
-     "date": "2026-12-01",
-     "hi": 26.3,
-     "lo": 16.5,
+     "date": "2026-12-02",
+     "hi": 27.2,
+     "lo": 18.4,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.2
+    },
+    {
+     "date": "2026-12-03",
+     "hi": 27.9,
+     "lo": 20.8,
+     "code": 3,
+     "rain": 18,
+     "rainMm": 0.0,
+     "gustMph": 19.2
+    },
+    {
+     "date": "2026-12-04",
+     "hi": 29.9,
+     "lo": 20.5,
+     "code": 51,
+     "rain": 2,
+     "rainMm": 0.1,
+     "gustMph": 16.6
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 30.4,
+     "lo": 20.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 13.9
     },
     {
-     "date": "2026-12-02",
-     "hi": 27.7,
-     "lo": 18.7,
-     "code": 3,
+     "date": "2026-12-06",
+     "hi": 30.8,
+     "lo": 20.4,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
-    },
-    {
-     "date": "2026-12-03",
-     "hi": 27.1,
-     "lo": 21.1,
-     "code": 3,
-     "rain": 43,
-     "rainMm": 0.0,
-     "gustMph": 16.6
-    },
-    {
-     "date": "2026-12-04",
-     "hi": 30.3,
-     "lo": 20.1,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 14.3
-    },
-    {
-     "date": "2026-12-05",
-     "hi": 30.5,
-     "lo": 20.1,
-     "code": 1,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.0
+     "gustMph": 18.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.5,
-    "feels": 22.2,
-    "hum": 67,
-    "wind": 3.9,
+    "t": 25.4,
+    "feels": 31.3,
+    "hum": 94,
+    "wind": 2.1,
     "code": 2
    },
    "days": [
     {
-     "date": "2026-12-01",
-     "hi": 32.0,
-     "lo": 21.4,
-     "code": 3,
-     "rain": 6,
-     "rainMm": 0.0,
-     "gustMph": 17.7
-    },
-    {
      "date": "2026-12-02",
-     "hi": 31.8,
-     "lo": 23.6,
-     "code": 53,
-     "rain": 67,
-     "rainMm": 2.0,
-     "gustMph": 24.8
+     "hi": 31.4,
+     "lo": 24.1,
+     "code": 80,
+     "rain": 76,
+     "rainMm": 4.0,
+     "gustMph": 23.3
     },
     {
      "date": "2026-12-03",
-     "hi": 31.5,
-     "lo": 23.1,
+     "hi": 31.8,
+     "lo": 23.3,
      "code": 3,
-     "rain": 8,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 21.0
+     "gustMph": 20.8
     },
     {
      "date": "2026-12-04",
-     "hi": 32.1,
-     "lo": 22.4,
+     "hi": 31.5,
+     "lo": 22.8,
      "code": 51,
-     "rain": 4,
-     "rainMm": 0.9,
-     "gustMph": 16.8
+     "rain": 10,
+     "rainMm": 0.1,
+     "gustMph": 15.4
     },
     {
      "date": "2026-12-05",
-     "hi": 31.9,
+     "hi": 31.3,
      "lo": 22.7,
      "code": 3,
-     "rain": 0,
+     "rain": 6,
      "rainMm": 0.0,
      "gustMph": 13.0
+    },
+    {
+     "date": "2026-12-06",
+     "hi": 31.7,
+     "lo": 21.4,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.4
     }
    ],
    "alert": null
@@ -189,221 +189,221 @@
  "news": {
   "andhra": [
    {
-    "headline": "54 teams showcase quantum computing projects at IBM–Qiskit Fall Fest",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/54-teams-showcase-quantum-computing-projects-at-ibmqiskit-fall-fest/article71762384.ece",
-    "time": "2026-12-01T19:42:57+05:30",
+    "headline": "What does the Delimitation Bill mean for Andhra Pradesh? | Explained",
+    "summary": "The State’s Assembly would grow from 175 to 263 seats and its Lok Sabha strength from 25 to 38 under the proposals passed by the Lok Sabha",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/what-does-the-delimitation-bill-mean-for-andhra-pradesh-explained/article71768705.ece",
+    "time": "2026-12-02T17:59:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Awareness programmes mark World AIDS Day in Visakhapatnam",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/awareness-programmes-mark-world-aids-day-in-visakhapatnam/article71765242.ece",
-    "time": "2026-12-01T19:39:17+05:30",
+    "headline": "Satyanarayana Raju’s pace helps Andhra in Mushtaq Ali Trophy",
+    "summary": "The 27-year-old pacer, who has 18 wickets in the tournament, credits his rise to the extra pace in his bowling",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/satyanarayana-rajus-pace-helps-andhra-beat-mumbai-in-mushtaq-ali-trophy/article71765940.ece",
+    "time": "2026-12-02T17:55:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Six Rayalaseema districts set for final phase of panchayat polls",
-    "summary": "The final phase covers 57 mandals across Chittoor, Annamayya, Anantapur, Sri Sathya Sai, Kurnool and Nandyal districts; Chittoor, Annamayya and Sri Sathya Sai districts receive particular attention in light of previous…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-rayalaseema-districts-set-for-final-phase-of-panchayat-polls/article71765055.ece",
-    "time": "2026-12-01T19:38:16+05:30",
+    "headline": "Naidu calls for rethink of public finance to fund Andhra Pradesh’s growth",
+    "summary": "Andhra Pradesh targets 14% to 15% growth but can aspire to 20%, says the Chief Minister, asking 500 delegates for 500 workable ideas on financing development",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-calls-for-rethink-of-public-finance-to-fund-andhra-pradeshs-growth/article71768318.ece",
+    "time": "2026-12-02T14:17:08+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Tirumala a unique spiritual centre, says Deputy Chief Minister Pawan Kalyan",
-    "summary": "It epitomises the rich cultural and spiritual heritage of the country, he says, and lauds the virtual reality presentation of the rituals and services at the Pilgrim Experience Centre",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tirumala-a-unique-spiritual-centre-says-deputy-chief-minister-pawan-kalyan/article71764993.ece",
-    "time": "2026-12-01T19:37:07+05:30",
+    "headline": "Stop privatisation, fill five lakh vacancies in Railways, says AIRF leader Shiv Gopal Mishra",
+    "summary": "Contract and outsourced staff without proper training pose a threat to passengers, alleges the federation’s general secretary",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/stop-privatisation-fill-five-lakh-vacancies-in-railways-says-airf-leader-shiv-gopal-mishra/article71767877.ece",
+    "time": "2026-12-02T13:01:29+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Pawan factor helped JSP gain ground in YSRCP dominated tribal belt: former MLC Dwarapureddi Jagadish.",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-factor-helped-jsp-gain-ground-in-ysrcp-dominated-tribal-belt-former-mlc-dwarapureddi-jagadish/article71765268.ece",
-    "time": "2026-12-01T19:36:47+05:30",
+    "headline": "Google to assemble the hardware behind its AI in Visakhapatnam, train Andhra teachers on Gemini",
+    "summary": "Besides its AI hub in Visakhapatnam, the company will fund power, education and healthcare initiatives across the State, including AI training for Andhra Pradesh teachers and doctors",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/google-to-assemble-the-hardware-behind-its-ai-in-visakhapatnam-train-andhra-teachers-on-gemini/article71768012.ece",
+    "time": "2026-12-02T12:37:26+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "YSRCP cries foul as NDA-backed candidates win 184 of 235 Kadapa panchayats unanimously",
-    "summary": "Party’s State spokesperson and former Prodattur MLA alleges the official machinery went the extra mile to ensure the victory of candidates supported by the ruling alliance, accuses police of siding with the ruling…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-questions-unanimous-wins-for-nda-backed-candidates-in-184-of-235-kadapa-panchayats/article71764424.ece",
-    "time": "2026-12-01T19:31:40+05:30",
+    "headline": "Free foot and mouth disease vaccination drive for livestock across Andhra Pradesh from December 4",
+    "summary": "A total of 45,71,100 vaccine doses are supplied to all the districts for the campaign to be undertaken under the National Animal Disease Control Programme",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/free-foot-and-mouth-disease-vaccination-drive-for-livestock-across-andhra-pradesh-from-december-4/article71765432.ece",
+    "time": "2026-12-02T11:41:07+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "One more arrested in oocyte collection racket case in Hyderabad",
+    "headline": "Hyderabad’s Saroornagar lake restoration in 1 year; Encroachments shrunk 150.8-acre FTL to 71.2 acres",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/one-more-arrested-in-oocyte-collection-racket-case-in-hyderabad/article71765654.ece",
-    "time": "2026-12-01T19:40:21+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+    "time": "2026-12-02T17:23:59+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana set to unveil new five-year GCC policy",
-    "summary": "Eyes ₹30,000 cr. investment, creation of over 2 lakh jobs during the policy term and take GCCs beyond Hyderabad to emerging locations across State",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-set-to-unveil-new-five-year-gcc-policy/article71765394.ece",
-    "time": "2026-12-01T19:20:10+05:30",
+    "headline": "Telangana SSC exams 2027 from March 18",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-ssc-exams-2027-from-march-18/article71764992.ece",
+    "time": "2026-12-02T17:10:17+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Rahul Gandhi’s delimitation proposal detrimental to Telangana’s interests: KTR",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/rahul-gandhis-delimitation-proposal-detrimental-to-telanganas-interests-ktr/article71765229.ece",
-    "time": "2026-12-01T19:14:28+05:30",
+    "headline": "NRI gives ₹3.20 crore to man; family stages dacoity to cover up cash diversion in Mansoorabad",
+    "summary": "Two men orchestrate robbery. Woman lodges complaint claiming gang broke into their home and took away the cash.",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/nri-gives-320-crore-to-man-family-stages-dacoity-to-cover-up-cash-diversion-in-mansoorabad/article71768476.ece",
+    "time": "2026-12-02T16:25:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Pan-India cycling expedition arrives in Adilabad, amplifies message of a drug-free nation",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/pan-india-cycling-expedition-arrives-in-adilabad-amplifies-message-of-a-drug-free-nation/article71764653.ece",
-    "time": "2026-12-01T19:01:53+05:30",
+    "headline": "After three days below 10°C in Telangana, cold snap begins to loosen grip on December 2",
+    "summary": "Easterly winds replaces northerly winds leading to raise in temperatures",
+    "link": "https://www.thehindu.com/news/national/telangana/after-three-days-of-below-10c-in-telangana-cold-snap-begins-to-loosen-grip-from-december-2/article71768098.ece",
+    "time": "2026-12-02T15:41:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Khammam MP sanctions ₹34.20 lakh from MPLADS funds for 38 hand pumps",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/khammam-mp-sanctions-3420-lakh-from-mplads-funds-for-38-hand-pumps/article71765301.ece",
-    "time": "2026-12-01T19:01:09+05:30",
+    "headline": "From crypto scams to benami accounts, Adilabad’s trail of financial fraud",
+    "summary": "“Such frauds are not new. They have been happening for years but many cases went unreported or undetected. Now, more victims are coming forward and investigations are bringing several such instances to light,” Adilabad…",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/from-crypto-scams-to-benami-accounts-adilabads-trail-of-financial-fraud/article71767694.ece",
+    "time": "2026-12-02T08:50:44+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "GITAM announces admissions for 111 programmes for 2027-28 academic year",
+    "headline": "HC quashes FIR against Balmoor Venkat",
     "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/gitam-announces-admissions-for-111-programmes-for-2027-28-academic-year/article71765354.ece",
-    "time": "2026-12-01T18:57:15+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/hc-quashes-fir-against-balmoor-venkat/article71766243.ece",
+    "time": "2026-12-02T00:59:20+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Guntur neurologist highlights advances in stroke treatment at international conference",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/guntur-neurologist-highlights-advances-in-stroke-treatment-at-international-conference/article71764834.ece",
-    "time": "2026-12-01T19:53:19+05:30",
+    "headline": "Special Parliament session on delimitation LIVE: Nirmala Sitharaman says women's reservation cannot happen in isolation, requires the passage of delimitation…",
+    "summary": "'BJP bringing Constitution Amendment Bill only to remain in power permanently,' said Mallikarjun Kharge; LoP's speech interrupted numerous times by Amit Shah and Kiren Rijiju",
+    "link": "https://www.thehindu.com/news/national/special-parliament-session-on-delimitation-bill-cleared-in-lok-sabha-rajya-sabha-debate-live-updates-december-2-2026/article71767649.ece",
+    "time": "2026-12-02T17:57:08+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Free saree, dhoti scheme: Tamil Nadu government planning to complete production by month end",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Coimbatore/free-saree-dhoti-scheme-tamil-nadu-government-planning-to-complete-production-by-month-end/article71765730.ece",
-    "time": "2026-12-01T19:51:47+05:30",
+    "headline": "Rohit Pawar quits NCP(SP) posts over party’s delimitation stand",
+    "summary": "NCP(SP) MLA Rohit Pawar is the grandnephew of Sharad Pawar and the nephew of NCP(SP) working president Supriya Sule",
+    "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-quits-ncpsp-posts-over-partys-delimitation-stand/article71769111.ece",
+    "time": "2026-12-02T17:56:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Special Parliament session on delimitation LIVE: Delimitation Bill passed in Lok Sabha; Ayes 363, Noes 166",
-    "summary": "Om Birla announces that the Bill has been passed since more than two-thirds of those present voted in favour; Opposition amendments rejected by the Lok Sabha",
-    "link": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-    "time": "2026-12-01T19:51:08+05:30",
+    "headline": "Satyanarayana Raju’s pace helps Andhra in Mushtaq Ali Trophy",
+    "summary": "The 27-year-old pacer, who has 18 wickets in the tournament, credits his rise to the extra pace in his bowling",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/satyanarayana-rajus-pace-helps-andhra-beat-mumbai-in-mushtaq-ali-trophy/article71765940.ece",
+    "time": "2026-12-02T17:55:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Escapee life convict arrested in Koppal, two jail staff suspended",
-    "summary": "Following a tip-off, convict Yallappa was apprehended by the Karatagi Police when he visited his sister’s house in Somanal village",
-    "link": "https://www.thehindu.com/news/national/karnataka/escapee-life-convict-arrested-in-koppal-two-jail-staff-suspended/article71765025.ece",
-    "time": "2026-12-01T19:50:49+05:30",
+    "headline": "Delimitation Bill: speculation rife over implications for Keralam",
+    "summary": "A 50% increase in seats will see the State’s Lok Sabha constituencies going up from 20 to 30 and Assembly constituencies from 140 to 210. The number of constituencies could change to 14 for north Kerala, 11 for central…",
+    "link": "https://www.thehindu.com/news/national/kerala/delimitation-bill-speculation-rife-over-implications-for-keralam/article71768992.ece",
+    "time": "2026-12-02T17:51:13+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Ahmedabad plane crash probe: Pilots’ federation FIP seeks review of aircraft's tech history",
-    "summary": "Air India's Boeing 787-8 or Dreamliner with registration VT-ANB en route to London Gatwick crashed soon after takeoff from Ahmedabad on June 12, 2025",
-    "link": "https://www.thehindu.com/news/national/ahmedabad-plane-crash-probe-pilots-federation-fip-seeks-review-of-aircrafts-tech-history/article71764043.ece",
-    "time": "2026-12-01T19:50:45+05:30",
+    "headline": "Kharge, Shah attack each other in Rajya Sabha citing religious texts' views on women's rights",
+    "summary": "Questioning Kharge's specific reference to the Manusmriti, Shah said the Congress president was overlooking other religious texts due to his political compulsions",
+    "link": "https://www.thehindu.com/news/national/kharge-shah-attack-each-other-in-rajya-sabha-citing-religious-texts-views-on-womens-rights/article71769122.ece",
+    "time": "2026-12-02T17:50:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana likely to end up as loser after passage of Delimitation Bill?",
-    "summary": "Implementation of APRA assurance would have taken total seats past 225",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-likely-to-end-up-as-loser-after-passage-of-delimitation-bill/article71765003.ece",
-    "time": "2026-12-01T19:50:45+05:30",
+    "headline": "DMK chief Stalin condemns vandalism at Kanimozhi’s Delhi residence, warns Congress of repercussions",
+    "summary": "Indian Youth Congress workers, earlier on Wednesday, wrote ‘gaddar’ (traitor) on the walls and at the entrance of Ms. Kanimozhi’s Delhi residence",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-chief-stalin-condemns-vandalism-at-kanimozhis-delhi-residence-warns-congress-of-repercussions/article71768966.ece",
+    "time": "2026-12-02T17:46:52+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
-    "headline": "How the Trump administration is using a post-9/11 counterterrorism tool at home",
-    "summary": "Twenty-five years after the Sept. 11 attacks, there's growing evidence that the nation's counterterrorism playbook is increasingly being used in a domestic context.",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6032881/trump-administration-counterterrorism-tool",
-    "time": "2026-12-01T05:00:00-05:00",
+    "headline": "A proposed rule to cut 6 million people off SNAP stems from this yearslong debate",
+    "summary": "Since his first term, President Trump has sought to restrict a policy that allows millions of people with incomes slightly above the federal eligibility limit to gain access to food benefits.",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6051338/snap-food-cuts-usda-broad-based-categorical-eligibility",
+    "time": "2026-12-02T05:00:00-05:00",
     "source": "NPR"
    },
    {
-    "headline": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-    "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-    "link": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-    "time": "2026-12-01T05:00:00-05:00",
+    "headline": "Supreme Court tackles its latest gun controversy in test of AR-15-style weapon bans",
+    "summary": "The Supreme Court hears arguments Wednesday in a major gun case that also assesses states' rights.",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6037796/supreme-court-ar-15-semi-automatic-weapon-ban",
+    "time": "2026-12-02T05:00:00-05:00",
     "source": "NPR"
    },
    {
-    "headline": "Judge allows request to postpone Fort Hood shooter Nidal Hasan's execution",
-    "summary": "The man convicted of the 2009 Fort Hood shooting has gone to court in a last-minute bid to stop his execution by U.S. military firing squad later this week.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6058085/judge-allows-request-to-postpone-fort-hood-shooter-nidal-hasans-execution",
-    "time": "2026-11-30T18:47:20-05:00",
+    "headline": "The U.S. faces likely population loss for first time in nation's history",
+    "summary": "The U.S. is expected to join countries like Japan, Italy and China that are grappling with sustained population loss. A new analysis blamed Trump's tough immigration policies for the decline.",
+    "link": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
+    "time": "2026-12-02T05:00:00-05:00",
     "source": "NPR"
    },
    {
-    "headline": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-    "summary": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-    "time": "2026-11-30T17:12:15-05:00",
+    "headline": "FAA head details causes behind November national ground stop",
+    "summary": "The head of the FAA briefed House lawmakers on the state of needed upgrades to the nation's air traffic control system. The transportation secretary will do the same today before a Senate committee.",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6060121/faa-administrator-bedford-house-committee-air-traffic-control",
+    "time": "2026-12-01T19:05:37-05:00",
     "source": "NPR"
    },
    {
-    "headline": "The Supreme Court case that could change America's gun laws",
-    "summary": "The Supreme Court this week is hearing arguments testing what — if any — power states have to make their own judgments about semi-automatic weapons.",
-    "link": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws",
-    "time": "2026-11-30T08:38:52-05:00",
+    "headline": "Bill allowing Epstein survivors to sue the Justice Department passes in the House",
+    "summary": "A year after a law compelled the release of millions of files related to Jeffrey Epstein, a second bill that aims to address problems with how those files were released is headed to the Senate.",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6060151/jeffrey-epstein-files-transparency-survivors",
+    "time": "2026-12-01T18:14:12-05:00",
     "source": "NPR"
    },
    {
-    "headline": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
-    "summary": "The Senate passed BAAJA, a sweeping permitting reform bill, with little debate. Environmental, historic preservation, public health and tribal groups are urging the House to either improve or kill it.",
-    "link": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy",
-    "time": "2026-11-30T07:29:59-05:00",
+    "headline": "Air Force major who called for Trump impeachment is released from pretrial confinement",
+    "summary": "A military judge has ordered the release of Air Force Major Jason Watson from pretrial confinement. His lawyer says he had been held in essentially solitary confinement for more than three months.",
+    "link": "https://www.npr.org/2026/12/01/nx-s1-6060213/air-force-major-who-called-for-trump-impeachment-is-released-from-pretrial-confinement",
+    "time": "2026-12-01T17:52:13-05:00",
     "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-    "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-    "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o",
-    "time": "2026-12-01T14:11:21+00:00",
+    "headline": "California officials vote to strip John Wayne's name from airport",
+    "summary": "California officials voted to strip the late star's name from an Orange County airport over past racist remarks he'd made.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo",
+    "time": "2026-12-02T12:26:33+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-    "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmn907005893o",
-    "time": "2026-12-01T13:46:27+00:00",
+    "headline": "Why a campaign for children to pray at dawn is dividing Algeria",
+    "summary": "Some preachers in Algeria have even offered prizes to children who attend dawn prayers.",
+    "link": "https://www.bbc.co.uk/news/articles/cq8j4w3xn3k2o",
+    "time": "2026-12-02T12:19:47+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo",
-    "time": "2026-12-01T13:35:22+00:00",
+    "headline": "Several injured in fire at Central African Republic facility housing US-deported migrants",
+    "summary": "Hundreds of migrants have been deported from the US to third-party African countries they have no ties to.",
+    "link": "https://www.bbc.co.uk/news/articles/cme8766k31l5o",
+    "time": "2026-12-02T11:26:40+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-    "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo",
-    "time": "2026-12-01T12:57:05+00:00",
+    "headline": "UK to sanction 'Russia's answer' to Starlink satellite system",
+    "summary": "Ed Miliband says Britain's support for Ukraine is \"unshakeable\" as he arrived to a meeting of Nato foreign secretaries.",
+    "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o",
+    "time": "2026-12-02T11:20:30+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Haiti's security forces raid notorious gang stronghold",
-    "summary": "The Grand Ravine neighbourhood is controlled by a gang infamous for kidnapping for ransom.",
-    "link": "https://www.bbc.co.uk/news/articles/cm3eg0j8v9xzo",
-    "time": "2026-12-01T12:30:16+00:00",
+    "headline": "China tested a new space-based weapon, Pentagon says",
+    "summary": "The US, which has also tested weapons in space, said China is developing weapons that threaten national security interests.",
+    "link": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do",
+    "time": "2026-12-02T11:10:28+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Ferraris and Lamborghinis linked to South African probe into fraud by foreign crime gangs",
-    "summary": "Some foreign nationals are accused of using fake passports and expired immigration papers to register vehicles.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2elevj3e5o",
-    "time": "2026-12-01T12:02:35+00:00",
+    "headline": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+    "summary": "The Nvidia CEO was questioned by lawmakers for about 12 hours over the events that caused his temporary exit from the company.",
+    "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno",
+    "time": "2026-12-02T10:51:48+00:00",
     "source": "BBC News"
    }
   ]
