@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:37:48.471204+00:00",
+ "updatedAt": "2026-12-04T08:52:36.826094+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 30.2,
-    "feels": 24.4,
-    "hum": 80,
-    "wind": 2.3,
+    "t": 43.1,
+    "feels": 37.4,
+    "hum": 78,
+    "wind": 6.5,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-02",
-     "hi": 42.6,
-     "lo": 27.6,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 14.3
-    },
-    {
-     "date": "2026-12-03",
-     "hi": 52.5,
-     "lo": 32.1,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 25.3
-    },
-    {
      "date": "2026-12-04",
-     "hi": 51.9,
-     "lo": 46.7,
+     "hi": 51.3,
+     "lo": 39.4,
      "code": 3,
-     "rain": 34,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 32.0
+     "gustMph": 19.0
     },
     {
      "date": "2026-12-05",
-     "hi": 49.4,
-     "lo": 45.3,
-     "code": 55,
-     "rain": 95,
-     "rainMm": 4.8,
-     "gustMph": 25.7
+     "hi": 60.6,
+     "lo": 41.8,
+     "code": 61,
+     "rain": 77,
+     "rainMm": 2.2,
+     "gustMph": 35.1
     },
     {
      "date": "2026-12-06",
-     "hi": 50.7,
-     "lo": 42.7,
+     "hi": 45.9,
+     "lo": 41.9,
      "code": 3,
-     "rain": 13,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 27.1
+     "gustMph": 24.6
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 62.5,
+     "lo": 42.3,
+     "code": 63,
+     "rain": 95,
+     "rainMm": 9.5,
+     "gustMph": 52.6
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 51.2,
+     "lo": 39.6,
+     "code": 3,
+     "rain": 6,
+     "rainMm": 0.0,
+     "gustMph": 18.8
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 26.1,
-    "feels": 27.2,
-    "hum": 56,
-    "wind": 5.1,
-    "code": 1
+    "t": 30.0,
+    "feels": 31.1,
+    "hum": 39,
+    "wind": 1.7,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-02",
-     "hi": 27.2,
-     "lo": 18.4,
+     "date": "2026-12-04",
+     "hi": 30.0,
+     "lo": 20.3,
      "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.4
+    },
+    {
+     "date": "2026-12-05",
+     "hi": 29.2,
+     "lo": 20.6,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.2
     },
     {
-     "date": "2026-12-03",
-     "hi": 27.9,
-     "lo": 20.8,
-     "code": 3,
-     "rain": 18,
-     "rainMm": 0.0,
-     "gustMph": 19.2
-    },
-    {
-     "date": "2026-12-04",
-     "hi": 29.9,
-     "lo": 20.5,
-     "code": 51,
-     "rain": 2,
-     "rainMm": 0.1,
-     "gustMph": 16.6
-    },
-    {
-     "date": "2026-12-05",
-     "hi": 30.4,
-     "lo": 20.6,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.9
-    },
-    {
      "date": "2026-12-06",
-     "hi": 30.8,
-     "lo": 20.4,
-     "code": 2,
+     "hi": 30.3,
+     "lo": 20.3,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 18.6
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 30.6,
+     "lo": 20.5,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.7
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 30.8,
+     "lo": 19.1,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.0
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 25.4,
-    "feels": 31.3,
-    "hum": 94,
+    "t": 31.1,
+    "feels": 34.1,
+    "hum": 49,
     "wind": 2.1,
-    "code": 2
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-02",
+     "date": "2026-12-04",
      "hi": 31.4,
-     "lo": 24.1,
-     "code": 80,
-     "rain": 76,
-     "rainMm": 4.0,
-     "gustMph": 23.3
-    },
-    {
-     "date": "2026-12-03",
-     "hi": 31.8,
-     "lo": 23.3,
+     "lo": 22.6,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 20.8
-    },
-    {
-     "date": "2026-12-04",
-     "hi": 31.5,
-     "lo": 22.8,
-     "code": 51,
-     "rain": 10,
-     "rainMm": 0.1,
-     "gustMph": 15.4
+     "gustMph": 14.3
     },
     {
      "date": "2026-12-05",
      "hi": 31.3,
-     "lo": 22.7,
+     "lo": 22.3,
      "code": 3,
-     "rain": 6,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 13.9
     },
     {
      "date": "2026-12-06",
-     "hi": 31.7,
-     "lo": 21.4,
+     "hi": 31.1,
+     "lo": 21.3,
      "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 11.4
+     "gustMph": 11.0
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 31.6,
+     "lo": 20.6,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 9.2
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 31.9,
+     "lo": 21.3,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.6
     }
    ],
    "alert": null
@@ -189,137 +189,144 @@
  "news": {
   "andhra": [
    {
-    "headline": "Security beefed up for PM Modi’s visit to Tirumala on December 4",
-    "summary": "Prime Minister Narendra Modi to be accorded a grand reception, ‘Nari Shakti — Harathi’, by over two lakh women; later he will address a public meeting at Daminedu on the outskirts of Tirupati before proceeding for…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/security-beefed-up-for-pm-modis-visit-to-tirumala-on-december-4/article71773326.ece",
-    "time": "2026-12-03T21:05:41+05:30",
+    "headline": "Amaravati Quantum Valley’s year: from a foundation stone to IBM’s quantum hardware",
+    "summary": "India becomes the eighth country to host a physical IBM quantum system, after the hardware arrives in Amaravati in November",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valleys-year-from-a-foundation-stone-to-ibms-quantum-hardware/article71772426.ece",
+    "time": "2026-12-04T13:01:07+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "APPSC Assistant Professor, RGUKT lecturer exams from December 20",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/appsc-assistant-professor-rgukt-lecturer-exams-from-december-20/article71773838.ece",
-    "time": "2026-12-03T21:04:39+05:30",
+    "headline": "Andhra SRTC’s outsourced workers battle odds to keep the wheels moving",
+    "summary": "Inadequate wages, delayed statutory benefits and decades of uncertainty expose the vulnerabilities of nearly 8,500 outsourced workers in Andhra Pradesh State Road Transport Corporation. Their persistent demand for job…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-srtcs-outsourced-workers-battle-odds-to-keep-the-wheels-moving/article71773625.ece",
+    "time": "2026-12-04T12:45:29+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Krishna University to host inter-university women’s kabaddi tournament from December 7",
-    "summary": "Announcing the details of the tournament, university Vice-Chancellor says that organising one of the major women’s university sporting events in South India was a matter of pride for the institution",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/krishna-university-to-host-inter-university-womens-kabaddi-tournament-from-december-7/article71773660.ece",
-    "time": "2026-12-03T21:01:27+05:30",
+    "headline": "Andhra to look beyond overdrafts to blended finance, green bonds, Naidu tells public finance summit",
+    "summary": "The State government signs seven MoUs with institutions including NIIF, NSE and TERI at the concluding session",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-to-look-beyond-overdrafts-to-blended-finance-green-bonds-naidu-tells-public-finance-summit/article71774012.ece",
+    "time": "2026-12-04T12:11:40+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Experts call for responsible trekking of Seshachalam trails",
-    "summary": "Releasing the book ‘From Seshachala trails to new horizons’ authored by veteran journalist Palavali Ramachandra Reddy, SVU Vice-Chancellor recalls the steps taken to keep the premises illuminated at night and free of…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/experts-call-for-responsible-trekking-of-seshachalam-trails/article71773383.ece",
-    "time": "2026-12-03T20:53:32+05:30",
+    "headline": "Andhra issues disability certificates to nearly one lakh people this year through SADAREM",
+    "summary": "Of the 2.11 lakh people who booked slots for medical examination, 63,862 did not turn up",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-issues-disability-certificates-to-nearly-one-lakh-people-this-year-through-sadarem/article71773609.ece",
+    "time": "2026-12-04T12:08:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Inter district bike thief arrested in Bapatla; 35 bikes worth ₹21 lakh recovered",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/inter-district-bike-thief-arrested-in-bapatla-35-bikes-worth-21-lakh-recovered/article71773664.ece",
-    "time": "2026-12-03T20:50:52+05:30",
+    "headline": "Neurological recovery possible despite loss of monitoring signals during surgery, finds study",
+    "summary": "The study by Guntur-based neurosurgeon highlights that the disappearance of monitoring signals during surgery does not always mean permanent damage to the nervous system",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/neurological-recovery-possible-despite-complete-loss-of-monitoring-signals-during-surgery-finds-study/article71772663.ece",
+    "time": "2026-12-04T10:25:14+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Traffic diversions announced across Chittoor district ahead of Modi’s Tirupati visit on December 4",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/traffic-diversions-announced-across-chittoor-district-ahead-of-modis-tirupati-visit-on-december-4/article71773146.ece",
-    "time": "2026-12-03T20:47:53+05:30",
+    "headline": "Modi to begin three-day Tirupati visit on Dec. 4, longest for a PM",
+    "summary": "Prime Minister Narendra Modi will have darshan at Lord Venkateswara Temple at Tirumala on his arrival on Dec. 4, and take part in All India Conference of Directors-General of Police and Inspectors-General of Police on…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-to-stay-for-three-days-in-tirupati-from-dec-4-first-by-a-pm/article71773605.ece",
+    "time": "2026-12-04T01:27:02+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Separate department, dedicated cadre for disability welfare on the cards in Telangana: Laxman Kumar",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/separate-department-dedicated-cadre-for-disability-welfare-on-the-cards-in-telangana-laxman-kumar/article71773655.ece",
-    "time": "2026-12-03T21:00:12+05:30",
+    "headline": "Telangana eyes ₹6.3 lakh crore investments, 11 lakh jobs with new, updated policies",
+    "summary": "Firm on taking the fight to peers such as Gujarat, Maharashtra, TN, the State ready with an elaborate strategy to attract firms across traditional to new age sectors, from aerospace, textiles, leather to semiconductors,…",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-eyes-63-lakh-crore-investments-11-lakh-jobs-with-new-updated-policies/article71774181.ece",
+    "time": "2026-12-04T13:39:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Surya Kiran, Sarang teams to stage aerial displays at Raksha Expo in Future City",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/surya-kiran-sarang-teams-to-stage-aerial-displays-at-raksha-expo-in-future-city/article71773595.ece",
-    "time": "2026-12-03T20:58:57+05:30",
+    "headline": "When human eggs become big business",
+    "summary": "The desire to have a child has fuelled a lucrative market in human eggs, with a raid in Hyderabad exposing an alleged oocyte racket that drew women from different States with promises of work or money. Naveen Kumar…",
+    "link": "https://www.thehindu.com/news/national/telangana/when-human-eggs-become-big-business/article71774626.ece",
+    "time": "2026-12-04T13:11:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Two held for selling marijuana and drug-laced chocolates to workers",
+    "headline": "Telangana Women’s Commission issues notices to eight ART centres in illegal oocyte racket case",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/two-held-for-selling-marijuana-and-drug-laced-chocolates-to-workers/article71773820.ece",
-    "time": "2026-12-03T20:54:32+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-womens-commission-issues-notices-to-eight-art-centres-in-illegal-oocyte-racket-case/article71698872.ece",
+    "time": "2026-12-04T12:55:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Revanth reviews arrangements for Invest Telangana Global Summit",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/revanth-reviews-arrangements-for-invest-telangana-global-summit/article71773719.ece",
-    "time": "2026-12-03T20:46:50+05:30",
+    "headline": "Oocyte racket: Two senior Oasis Fertility executives held, ₹487 crore transactions under scanner",
+    "summary": "Police investigation alleged recruitment of women from multiple States, unauthorised medical procedures and financial transactions worth ₹487.82 crore in company bank account over eight months.",
+    "link": "https://www.thehindu.com/news/national/telangana/oocyte-racket-two-senior-oasis-fertility-executives-held-487-crore-transactions-under-scanner/article71753824.ece",
+    "time": "2026-12-04T12:54:49+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Ravibabu assumes charge as director general of ni-msme",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ravibabu-assumes-charge-as-director-general-of-ni-msme/article71773665.ece",
-    "time": "2026-12-03T20:44:51+05:30",
+    "headline": "Telangana | NSUI, Youth Congress activists write slogans against BRS for supporting Delimitation, Women’s Reservation Bills",
+    "summary": "BRS leaders sought to know from Rahul Gandhi whether it was part of his ‘mohabbat ki dukaan’",
+    "link": "https://www.thehindu.com/news/national/telangana/youth-congress-nsui-activists-barge-into-brs-hq-write-slogans-against-party-for-supporting-bills/article71775880.ece",
+    "time": "2026-12-04T12:43:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Jupally lays foundation stone for Haimendorf memorial and development works",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/jupally-lays-foundation-stone-for-haimendorf-memorial-and-development-works/article71773455.ece",
-    "time": "2026-12-03T20:42:56+05:30",
+    "headline": "220 medical shops face action across Telangana over sale of habit-forming drugs, antibiotics",
+    "summary": "The drugs wing issued 153 suspension orders until further notice, suspended the licences of 48 establishments for a definite period and issued warnings to 19 others.",
+    "link": "https://www.thehindu.com/news/national/telangana/220-medical-shops-face-action-across-telangana-over-sale-of-habit-forming-drugs-antibiotics/article71772541.ece",
+    "time": "2026-12-04T10:25:26+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "No AIIMS for Keralam for now, Centre tells High Court",
-    "summary": "The proposal to set up AIIMS in the State has not been included in any Budget announcement, court told. CPI(M) Thrissur unit accuses Union Minister of State Suresh Gopi of misleading people over AIIMS, says Centre’s…",
-    "link": "https://www.thehindu.com/news/national/kerala/no-aiims-for-kerala-for-now-centre-tells-kerala-high-court/article71773952.ece",
-    "time": "2026-12-03T21:03:30+05:30",
+    "headline": "Rohit Pawar meets Kharge, says no plan yet to join any party",
+    "summary": "The MLA said he has not sought time from either Rahul Gandhi or Sonia Gandhi to meet them",
+    "link": "https://www.thehindu.com/news/national/maharashtra/rohit-pawar-meets-kharge-says-no-plan-yet-to-join-any-party/article71776362.ece",
+    "time": "2026-12-04T14:17:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Structural changes cannot subvert people’s mandate: CPI leader",
-    "summary": "Prakash Babu alleges that the BJP is using delimitation and women’s reservation as a cover to redraw constituencies along religious lines; demands return to ballot papers",
-    "link": "https://www.thehindu.com/news/national/kerala/structural-changes-cannot-subvert-peoples-mandate-cpi-leader/article71773774.ece",
-    "time": "2026-12-03T21:01:34+05:30",
+    "headline": "Former Punjab CM Captain Amarinder Singh quits BJP, returns to Congress",
+    "summary": "Asserting that he shall not be contesting in the upcoming Punjab Assembly election due in early 2027, Captain Amarinder said he would be working to ensure the party’s win the polls",
+    "link": "https://www.thehindu.com/news/national/former-punjab-cm-captain-amarinder-singh-quits-bjp-returns-to-congress/article71776150.ece",
+    "time": "2026-12-04T14:13:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Krishna University to host inter-university women’s kabaddi tournament from December 7",
-    "summary": "Announcing the details of the tournament, university Vice-Chancellor says that organising one of the major women’s university sporting events in South India was a matter of pride for the institution",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/krishna-university-to-host-inter-university-womens-kabaddi-tournament-from-december-7/article71773660.ece",
-    "time": "2026-12-03T21:01:27+05:30",
+    "headline": "Ritabrata Banerjee re-appointed as LoP in Bengal Assembly, Akhruzzaman as Opposition Chief Whip",
+    "summary": "MLAs led by Ritabarta Banerjee had on Thursday, December 3, submitted signature of more than 50 MLAs while those supporting Sobhandeb Chattopadhyay’s claim had said that the Speaker should decide on the resolution of…",
+    "link": "https://www.thehindu.com/news/national/west-bengal/ritabrata-banerjee-re-appointed-as-lop-in-bengal-assembly-akhruzzaman-as-opposition-chief-whip/article71776330.ece",
+    "time": "2026-12-04T14:08:29+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Months ahead of two Delimitation Bills in the same year, Centre told Supreme Court it would wait for post-2026 Census data",
-    "summary": "SC judgment records the Union govt. as quoting the Constitution to reject a plea for delimitation in the bifurcated States of Andhra and Telangana based on the available Census data; the introduction of the Bills months…",
-    "link": "https://www.thehindu.com/news/national/months-ahead-of-two-delimitation-bills-in-the-same-year-centre-told-supreme-court-it-would-wait-for-post-2026-census-data/article71772894.ece",
-    "time": "2026-12-03T21:01:25+05:30",
+    "headline": "Madan Mitra, TMC MLA and former West Bengal Minister, passes away in Kolkata",
+    "summary": "The Kamarhati MLA, who celebrated his 72nd birthday on Thursday (December 3, 2026), was rushed to the hospital after he complained of severe uneasiness in the chest",
+    "link": "https://www.thehindu.com/news/national/west-bengal/madan-mitra-tmc-mla-ritabrata-banerjee-passes-away/article71776319.ece",
+    "time": "2026-12-04T14:01:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "SC ruling on December 9 will decide voter list for ZP, TP polls: Minister",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/karnataka/sc-ruling-on-december-9-will-decide-voter-list-for-zp-tp-polls-minister/article71773896.ece",
-    "time": "2026-12-03T21:01:14+05:30",
+    "headline": "Sanskrit varsity students’ protest: Keralam govt ready for talks to resolve issue, says Higher Education Minister",
+    "summary": "Govt will take necessary steps to facilitate talks and resolve the issue if the students come forward seeking such an intervention, says Roji M. John",
+    "link": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-students-protest-keralam-govt-ready-for-talks-to-resolve-issue-says-higher-education-minister/article71776286.ece",
+    "time": "2026-12-04T14:00:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Peringottukurissi gold heist: car found in Madurai",
-    "summary": "The car was found at an isolated spot near a main road during an investigation based on CCTV footage",
-    "link": "https://www.thehindu.com/news/national/kerala/peringottukurissi-gold-heist-car-found-in-madurai/article71773941.ece",
-    "time": "2026-12-03T21:00:37+05:30",
+    "headline": "Keralam Assembly: Opposition flags concerns about quality of medicines sold through Jan Aushadhi outlets",
+    "summary": "Health Minister K. Muraleedharan admits that some of the medicines sold through the outlets were found to be of low quality in checks conducted by Drugs Control department",
+    "link": "https://www.thehindu.com/news/national/kerala/keralam-assembly-opposition-flags-concerns-about-quality-of-medicines-sold-through-jan-aushadhi-outlets/article71776259.ece",
+    "time": "2026-12-04T13:46:37+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Under scrutiny, Smithsonian announces new director of African American museum",
+    "summary": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+    "time": "2026-12-03T12:48:17-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Immigration advocates are turning to an obscure law to try to sue the Trump administration",
     "summary": "People who say they were harmed by President Trump's immigration crackdown are increasingly turning to an obscure law from the 1940s in hopes of eventually suing the federal government.",
@@ -347,63 +354,49 @@
     "link": "https://www.npr.org/2026/12/02/nx-s1-6043186/the-el-nino-storms-battering-californias-coast-are-a-window-into-its-climate-future",
     "time": "2026-12-02T17:04:13-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-    "summary": "The second Epstein transparency bill, which will allow survivors to sue the DOJ, has now passed both chambers of Congress. Now, its future is uncertain as it heads to the president's desk.",
-    "link": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
-    "time": "2026-12-02T14:11:42-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "The U.S. faces likely population loss for first time in nation's history",
-    "summary": "The U.S. is expected to join countries like Japan, Italy and China that are grappling with sustained population loss. A new analysis blamed Trump's tough immigration policies for the decline.",
-    "link": "https://www.npr.org/2026/12/02/nx-s1-6060320/report-trump-immigration-policies-shrink-us-population",
-    "time": "2026-12-02T05:00:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Norway ousts Nobel Peace Prize chair in rare move",
-    "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-    "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo",
-    "time": "2026-12-03T15:17:53+00:00",
+    "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo",
+    "time": "2026-12-04T07:16:32+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo",
-    "time": "2026-12-03T15:10:27+00:00",
+    "headline": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
+    "time": "2026-12-04T07:12:22+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Tech companies issue urgent call for advanced security over AI threat",
-    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no",
-    "time": "2026-12-03T14:55:41+00:00",
+    "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+    "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+    "link": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo",
+    "time": "2026-12-04T05:10:30+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-    "summary": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-    "link": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo",
-    "time": "2026-12-03T14:20:47+00:00",
+    "headline": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+    "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+    "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro",
+    "time": "2026-12-04T04:38:48+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Botswana investigates deaths of over 40 elephants after water pump failure",
-    "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-    "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo",
-    "time": "2026-12-03T13:56:25+00:00",
+    "headline": "Exiled opposition leader Edmundo González returns to Venezuela",
+    "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+    "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o",
+    "time": "2026-12-04T04:22:31+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Race to form new Israeli governing coalition hit by ultimatum",
-    "summary": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-    "link": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro",
-    "time": "2026-12-03T13:51:18+00:00",
+    "headline": "Number of billionaires hits record high, banking giant says",
+    "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o",
+    "time": "2026-12-04T01:51:56+00:00",
     "source": "BBC News"
    }
   ]
