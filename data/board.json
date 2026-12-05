@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T17:45:57.174956+00:00",
+ "updatedAt": "2026-12-05T23:51:15.453610+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -233,6 +233,13 @@
   ],
   "telangana": [
    {
+    "headline": "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/rahul-revanth-attend-reception-of-ys-sharmilas-daughter/article71781930.ece",
+    "time": "2026-12-05T23:20:51+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Narcotics worth ₹3.32 crore seized in 50 cases disposed of in Yadadri Bhuvanagiri district",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/narcotics-worth-332-crore-seized-in-50-cases-disposed-of-in-yadadri-bhuvanagiri-district/article71781663.ece",
@@ -266,60 +273,74 @@
     "link": "https://www.thehindu.com/news/cities/Hyderabad/attracting-projects-job-creation-is-focus-of-invest-telangana-it-minister/article71781655.ece",
     "time": "2026-12-05T21:37:09+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "EAGLE Force uncovers Goa-Bengaluru-Hyderabad drug network, six held",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/eagle-force-uncovers-goa-bengaluru-hyderabad-drug-network-six-held/article71781370.ece",
-    "time": "2026-12-05T21:23:25+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "High voter turnout in Ladakh hill council elections an expression of anger: Sonam Wangchuk",
-    "summary": "He alleged that the elections to ‘disempowered’ hill councils saw ‘blatant gerrymandering in the delimitation of constituencies’",
-    "link": "https://www.thehindu.com/news/national/ladakh/high-voter-turnout-in-ladakh-hill-council-elections-an-expression-of-anger-sonam-wangchuk/article71781789.ece",
-    "time": "2026-12-05T23:01:28+05:30",
+    "headline": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
+    "summary": "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the…",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
+    "time": "2026-12-06T03:09:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Restoration of J&K Statehood under consideration, says Union Minister",
-    "summary": "Minister of State for Social Justice and Empowerment, speaking to the media in Jammu, recalls assurance given in Parliament by Amit Shah, accuses Opposition bloc of misleading people over the proposed delimitation…",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/restoration-of-jk-statehood-under-consideration-says-union-minister/article71781398.ece",
-    "time": "2026-12-05T22:54:32+05:30",
+    "headline": "64 rescued from bonded labour like condition in Bengal over past six months",
+    "summary": "These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal.",
+    "link": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
+    "time": "2026-12-06T01:13:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Supreme Court asks Centre to consider plea to keep children safe in schools",
-    "summary": "The petition requests written policies on child-on-child abuse, staff allegations, and cyberbullying, spurred by two violent assaults on girls in classrooms within three days in late October",
-    "link": "https://www.thehindu.com/news/national/supreme-court-asks-centre-to-consider-plea-to-keep-children-safe-in-schools/article71781770.ece",
-    "time": "2026-12-05T22:48:21+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "VIT-A.P. organises blood donation camp to mark founder-Chancellor’s birthday celebrations",
-    "summary": "Initiative receives encouraging response, with approximately 700 students, faculty members and staff volunteering to donate blood",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vit-ap-organises-blood-donation-camp-to-mark-founder-chancellors-birthday-celebrations/article71781576.ece",
-    "time": "2026-12-05T22:47:21+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Bangladesh emerging as new epicentre of terrorism, says West Bengal CM",
-    "summary": "CM Suvendu Adhikari made the remarks days after a threat was allegedly issued to him through an email. Preliminary investigation has indicated that the source of the mail could be from Bangladesh",
-    "link": "https://www.thehindu.com/news/national/west-bengal/bangladesh-emerging-as-new-epicentre-of-terrorism-says-west-bengal-cm/article71781715.ece",
-    "time": "2026-12-05T22:45:33+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "No discussion on joining Congress, focus is on tractor march over agrarian distress: Rohit Pawar",
+    "headline": "Activists urge CM to opt for mechanical elephants in temples",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/maharashtra/no-discussion-on-joining-congress-focus-is-on-tractor-march-over-agrarian-distress-rohit-pawar/article71781839.ece",
-    "time": "2026-12-05T22:40:02+05:30",
+    "link": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
+    "time": "2026-12-06T00:52:40+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
+    "summary": "K.S. Kandasamy and K. Vijayakarthikeyan urge the court to restrain DVAC from filing a charge sheet against them without furnishing the copies of the documents sought by them",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
+    "time": "2026-12-06T00:49:18+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
+    "time": "2026-12-06T00:45:32+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Chennai Mayor launches projects for children",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
+    "time": "2026-12-06T00:35:15+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
+    "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
+    "time": "2026-12-05T17:42:54-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+    "summary": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+    "time": "2026-12-05T14:27:13-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
+    "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+    "time": "2026-12-05T13:25:34-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
     "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
@@ -340,27 +361,6 @@
     "link": "https://www.npr.org/2026/12/05/nx-s1-6063910/trump-visits-chipmaking-site-after-jensen-huang-faces-bipartisan-scrutiny",
     "time": "2026-12-05T07:40:00-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
-    "summary": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
-    "time": "2026-12-05T07:39:58-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Parkland survivor Jaclyn Corin on the weapons ban case before the Supreme Court",
-    "summary": "NPR's Eyder Peralta speaks to Jaclyn Corin, survivor of the 2018 mass shooting at Marjory Stoneman Douglas High School in Parkland, Fla, about the weapons ban case currently before the Supreme Court.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6063636/parkland-survivor-jaclyn-corin-on-the-weapons-ban-case-before-the-supreme-court",
-    "time": "2026-12-05T07:39:57-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Want to cut your own Christmas tree? Brothers Will and Jim Pattiz help you do it",
-    "summary": "Want to chop down your own Christmas tree? There's a public land permit for that. NPR's Eyder Peralta speaks with Will and Jim Pattiz, brothers who created a Christmas Tree Finder tool.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6062433/want-to-cut-your-own-christmas-tree-brothers-will-and-jim-pattiz-help-you-do-it",
-    "time": "2026-12-05T07:39:51-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
@@ -368,42 +368,42 @@
     "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "time": "2026-12-05T17:18:22+00:00",
+    "time": "2026-12-05T23:09:51+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Trump renames California forest after John Wayne",
-    "summary": "Trump's announcement that the San Bernardino National Forest will now be John Wayne National Forest comes after the actor's name was stripped from an airport.",
-    "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo",
-    "time": "2026-12-05T16:59:38+00:00",
+    "headline": "Watch: What we know about attack on Pakistan mine",
+    "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+    "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
+    "time": "2026-12-05T22:59:01+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
-    "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o",
-    "time": "2026-12-05T15:55:50+00:00",
+    "headline": "US military executes Fort Hood attacker by firing squad",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
+    "time": "2026-12-05T21:48:29+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-    "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-    "time": "2026-12-05T15:11:37+00:00",
+    "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
+    "time": "2026-12-05T20:46:13+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Greece tax site temporarily taken offline over cyber-attack",
+    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
+    "time": "2026-12-05T20:16:36+00:00",
     "source": "BBC News"
    },
    {
     "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
     "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
     "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-    "time": "2026-12-05T12:28:39+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
-    "time": "2026-12-05T10:59:40+00:00",
+    "time": "2026-12-05T19:04:15+00:00",
     "source": "BBC News"
    }
   ]
