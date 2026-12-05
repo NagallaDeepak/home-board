@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T00:39:55.472361+00:00",
+ "updatedAt": "2026-12-05T08:48:07.711518+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 43.9,
-    "feels": 37.8,
-    "hum": 73,
-    "wind": 6.7,
-    "code": 3
+    "t": 45.8,
+    "feels": 40.8,
+    "hum": 94,
+    "wind": 8.5,
+    "code": 55
    },
    "days": [
     {
-     "date": "2026-12-04",
-     "hi": 53.9,
-     "lo": 39.4,
-     "code": 3,
-     "rain": 7,
-     "rainMm": 0.0,
-     "gustMph": 21.7
-    },
-    {
      "date": "2026-12-05",
-     "hi": 60.9,
-     "lo": 39.4,
-     "code": 63,
-     "rain": 88,
-     "rainMm": 8.2,
+     "hi": 61.7,
+     "lo": 39.8,
+     "code": 61,
+     "rain": 91,
+     "rainMm": 4.2,
      "gustMph": 35.6
     },
     {
      "date": "2026-12-06",
-     "hi": 46.2,
-     "lo": 35.6,
+     "hi": 44.6,
+     "lo": 34.5,
      "code": 3,
      "rain": 12,
      "rainMm": 0.0,
-     "gustMph": 28.0
+     "gustMph": 25.5
     },
     {
      "date": "2026-12-07",
-     "hi": 62.3,
-     "lo": 41.5,
-     "code": 63,
-     "rain": 99,
-     "rainMm": 11.4,
-     "gustMph": 48.5
+     "hi": 60.8,
+     "lo": 40.3,
+     "code": 61,
+     "rain": 98,
+     "rainMm": 9.75,
+     "gustMph": 50.3
     },
     {
      "date": "2026-12-08",
-     "hi": 48.0,
-     "lo": 37.7,
-     "code": 3,
+     "hi": 46.9,
+     "lo": 37.3,
+     "code": 2,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 20.8
+     "gustMph": 21.0
+    },
+    {
+     "date": "2026-12-09",
+     "hi": 50.1,
+     "lo": 38.6,
+     "code": 3,
+     "rain": 3,
+     "rainMm": 0.0,
+     "gustMph": 23.0
     }
    ],
-   "alert": null
+   "alert": "Mon: wind gusts up to 50 mph"
   },
   {
    "id": "hyderabad",
@@ -69,26 +69,26 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 20.6,
-    "feels": 22.2,
-    "hum": 79,
-    "wind": 3.6,
-    "code": 0
+    "t": 29.1,
+    "feels": 30.0,
+    "hum": 40,
+    "wind": 3.4,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-05",
-     "hi": 29.1,
+     "hi": 29.2,
      "lo": 20.6,
-     "code": 1,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.2
+     "gustMph": 15.0
     },
     {
      "date": "2026-12-06",
      "hi": 30.3,
-     "lo": 20.1,
+     "lo": 20.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -96,30 +96,30 @@
     },
     {
      "date": "2026-12-07",
-     "hi": 30.5,
-     "lo": 20.6,
+     "hi": 30.7,
+     "lo": 21.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-08",
-     "hi": 30.8,
-     "lo": 19.4,
-     "code": 1,
+     "hi": 30.9,
+     "lo": 19.3,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 14.8
     },
     {
      "date": "2026-12-09",
-     "hi": 30.9,
-     "lo": 20.0,
+     "hi": 31.2,
+     "lo": 19.8,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.2
+     "gustMph": 15.9
     }
    ],
    "alert": null
@@ -130,17 +130,17 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 22.4,
-    "feels": 26.2,
-    "hum": 95,
-    "wind": 3.7,
-    "code": 1
+    "t": 31.5,
+    "feels": 34.0,
+    "hum": 42,
+    "wind": 1.2,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-05",
-     "hi": 31.2,
-     "lo": 22.3,
+     "hi": 31.6,
+     "lo": 22.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -148,39 +148,39 @@
     },
     {
      "date": "2026-12-06",
-     "hi": 31.0,
-     "lo": 21.3,
-     "code": 3,
+     "hi": 30.7,
+     "lo": 21.4,
+     "code": 45,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 9.4
     },
     {
      "date": "2026-12-07",
-     "hi": 32.0,
+     "hi": 31.9,
      "lo": 20.9,
-     "code": 45,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.0
-    },
-    {
-     "date": "2026-12-08",
-     "hi": 32.2,
-     "lo": 20.7,
-     "code": 45,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.5
-    },
-    {
-     "date": "2026-12-09",
-     "hi": 32.1,
-     "lo": 20.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.5
+     "gustMph": 10.3
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 32.0,
+     "lo": 21.2,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.2
+    },
+    {
+     "date": "2026-12-09",
+     "hi": 32.4,
+     "lo": 20.7,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.8
     }
    ],
    "alert": null
@@ -188,6 +188,34 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Transport authorities urged to resolve glitches in HSRP booking portal",
+    "summary": "In a representation submitted to the State Transport Commissioner, Manish Kumar Sinha, the association’s office-bearers have sought urgent intervention to resolve the issue by coordinating with the SIAM and Rosmerta,…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/transport-authorities-urged-to-resolve-glitches-in-hsrp-booking-portal/article71780151.ece",
+    "time": "2026-12-05T13:00:17+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Jagga Reddy accuses Chandrababu of resorting to political vendetta over Amanchi’s arrest",
+    "summary": "T. Jagga Reddy alleged State was witnessing “politics of cases and arrests” instead of democratic political engagement. He said the Constitution could not be replaced by the ‘Red Book’ to pursue political interests",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jagga-reddy-accuses-chandrababu-of-resorting-to-political-vendetta-over-amanchis-arrest/article71780069.ece",
+    "time": "2026-12-05T12:41:42+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "PM Modi attends DGPs conference in Tirupati",
+    "summary": "Union Home Minister Amit Shah inaugurated the three-day 61st All India Conference of the Directors General of Police (DGPs) and Inspectors General of Police (IGPs), themed 'Atmanirbhar Bharat: Strength, Security and…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/prime-minister-narendra-modi-in-tirupati-on-december-5-2026/article71780035.ece",
+    "time": "2026-12-05T11:49:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Delimitation Bills unmasked the real face of Congress: PM Modi",
+    "summary": "Attributing the successful passing of the delimitation Bills to the blessings of Lord Venkateswara and Goddess Padmavati, PM Modi also thanked the MPs from Andhra Pradesh for extending overwhelming support to the Bills",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/womens-bill-unmasked-the-real-face-of-congress-says-pm-modi/article71777241.ece",
+    "time": "2026-12-05T01:15:29+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "The Hindu scribe wins Ramnath Goenka Award for Excellence in Journalism",
     "summary": "His report, ‘Uncounted lives in Andhra’s tribal heartland’, published in the ‘Spotlight’ column wins the award in the ‘Uncovering India Invisible’ category",
@@ -201,125 +229,104 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/dsc-2026-written-examinations-to-begin-on-december-26/article71778182.ece",
     "time": "2026-12-04T23:58:15+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "AU invites applications for AUCIIG 2026",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/au-invites-applications-for-auciig-2026/article71778237.ece",
-    "time": "2026-12-04T23:55:16+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Citizens’ groups urge govt. to transforming Rushikonda buildings into museum",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/citizens-groups-urge-govt-to-transforming-rushikonda-buildings-into-museum/article71778082.ece",
-    "time": "2026-12-04T23:54:16+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "AU students protest poor hostel facilities",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/au-students-protest-poor-hostel-facilities/article71778388.ece",
-    "time": "2026-12-04T23:52:17+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Left parties protest against delimitation in Visakhapatnam",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/left-parties-protest-against-delimitation-in-visakhapatnam/article71778202.ece",
-    "time": "2026-12-04T23:14:13+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
    {
+    "headline": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece",
+    "time": "2026-12-05T13:37:31+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+    "summary": "The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece",
+    "time": "2026-12-05T13:23:42+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
+    "summary": "Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty",
+    "link": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece",
+    "time": "2026-12-05T13:09:34+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
+    "summary": "“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”",
+    "link": "https://www.thehindu.com/news/national/telangana/why-did-india-bloc-partners-vote-for-delimitation-bill-asks-owaisi/article71778114.ece",
+    "time": "2026-12-05T12:24:00+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Most BLOs directing deleted voters to fill Form 6, survey finds",
     "summary": "A survey conducted by Telangana Voter Rights Forum finds that 62% of BLOs contacted were advising wrongly deleted voters to submit Form 6, instead of following the ECI-prescribed restoration procedure through…",
     "link": "https://www.thehindu.com/news/national/telangana/most-blos-directing-deleted-voters-to-fill-form-6-survey-finds/article71778378.ece",
-    "time": "2026-12-04T23:56:27+05:30",
+    "time": "2026-12-05T11:07:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Why did INDIA bloc partners vote for delimitation bill, asks Owaisi",
-    "summary": "“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”",
-    "link": "https://www.thehindu.com/news/national/telangana/why-did-india-bloc-partners-vote-for-delimitation-bill-asks-owaisi/article71778114.ece",
-    "time": "2026-12-04T23:24:44+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Utnoor to host Giri Utsav this month-end",
+    "headline": "Government ENT Hospital at Koti performs India’s first NEXA cochlear implant on two-year-old girl",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/utnoor-to-host-giri-utsav-this-month-end/article71778234.ece",
-    "time": "2026-12-04T23:15:31+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Second edition of Ramagiri Fort trek on December 6",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/second-edition-of-ramagiri-fort-trek-on-december-6/article71778389.ece",
-    "time": "2026-12-04T23:13:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "10 kg dry marijuana seized from Konark Express",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/10-kg-dry-marijuana-seized-from-passenger-in-konark-express/article71777724.ece",
-    "time": "2026-12-04T22:49:07+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "TG SAFE seizes 3.52 lakh litres of packaged drinking water, suspends licences of six units for various violations",
-    "summary": "During the inspections, officials found unclean water sumps with algae formation, dusty and rusted machinery, damaged flooring, leaking pipes and valves, and expired reagents in in-house laboratories.",
-    "link": "https://www.thehindu.com/news/national/telangana/tg-safe-seizes-352-lakh-litres-of-packaged-drinking-water-suspends-licences-of-six-units-for-various-violations/article71777890.ece",
-    "time": "2026-12-04T22:30:51+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/government-ent-hospital-at-koti-performs-indias-first-nexa-cochlear-implant-on-two-year-old-girl/article71777263.ece",
+    "time": "2026-12-05T02:12:09+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Why did INDIA bloc partners vote for Delimitation Bills, asks Owaisi",
-    "summary": "“AIMIM took an independent stand which is not a vote for BJP, expressed dissent sgainst current politics”",
-    "link": "https://www.thehindu.com/news/national/telangana/why-did-india-bloc-partners-vote-for-delimitation-bill-asks-owaisi/article71778114.ece",
-    "time": "2026-12-05T06:08:47+05:30",
+    "headline": "Opposition slams short Winter Session, says Parliament being made increasingly ‘irrelevant’",
+    "summary": "The Winter Session will be held from December 21 to 30, with Parliamentary Affairs Minister Kiren Rijiju saying that the Christmas holiday would be taken into consideration",
+    "link": "https://www.thehindu.com/news/national/opposition-slams-short-winter-session-says-parliament-being-made-increasingly-irrelevant/article71780301.ece",
+    "time": "2026-12-05T13:46:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Akhilesh alleges large-scale 'fraud’ in U.P. voter lists, says SP will form separate committee to monitor",
-    "summary": "The SP chief said the BJP and its allies are attempting to re-add fake votes, which were previously deleted during the Special Intensive Revision (SIR) of electoral rolls, by misusing Form 6",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/akhilesh-alleges-large-scale-fraud-in-up-voter-lists-says-sp-will-form-separate-committee-to-monitor/article71778042.ece",
-    "time": "2026-12-05T05:45:04+05:30",
+    "headline": "Bengal Biennale 2026 brings new attention to Shantiniketan’s art scene",
+    "summary": "From Kolkata’s galleries to Shantiniketan’s open-air spaces, art is increasingly giving people reasons to travel. We explore Banalata, the Bengal Biennale 2026, which brings contemporary artists and audiences into a…",
+    "link": "https://www.thehindu.com/life-and-style/bengal-biennale-2026-brings-new-attention-to-shantiniketans-art-scene/article71772520.ece",
+    "time": "2026-12-05T13:43:45+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "NHRC issues notice to Rajasthan govt. over lack of accessible toilets, ramps in schools; seeks report",
-    "summary": "The action came following reports which stated that around 58,781 students with disabilities are enrolled in 24,934 schools across the State while only 22.8% of them reportedly have accessible toilets",
-    "link": "https://www.thehindu.com/news/national/rajasthan/nhrc-issues-notice-to-rajasthan-govt-over-lack-of-accessible-toilets-ramps-in-schools-seeks-report/article71777279.ece",
-    "time": "2026-12-05T05:22:14+05:30",
+    "headline": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece",
+    "time": "2026-12-05T13:37:31+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "J&K highways to get traffic aid posts at 50-km gaps, 3D mapping of accident spots",
-    "summary": "According to official figures, a total of 514 people were killed in 3,562 accidents reported between January 2025 and September 2026 in Kashmir",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-highways-to-get-traffic-aid-posts-at-50-km-gaps-3d-mapping-of-accident-spots/article71778365.ece",
-    "time": "2026-12-05T04:45:02+05:30",
+    "headline": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
+    "summary": "She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess",
+    "link": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece",
+    "time": "2026-12-05T13:27:03+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Rains, snowfall end prolonged dry spell in Kashmir",
-    "summary": "District Control Rooms have been set up in all 10 districts of Kashmir to help residents in case of any eventuality",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/rains-snowfall-end-prolonged-dry-spell-in-kashmir/article71778284.ece",
-    "time": "2026-12-05T04:12:45+05:30",
+    "headline": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
+    "summary": "The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece",
+    "time": "2026-12-05T13:23:42+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Co-ordination between police, prosecution key to ensure justice for poor: Panchkula CP",
-    "summary": "Panchkula Police Commissioner Pankaj Nain addressed a Police-Prosecution Interaction programme",
-    "link": "https://www.thehindu.com/news/national/haryana/co-ordination-between-police-prosecution-key-to-ensure-justice-for-poor-panchkula-cp/article71777894.ece",
-    "time": "2026-12-05T04:08:02+05:30",
+    "headline": "Will future disqualification nullify the Delimitation Bill? | Explained",
+    "summary": "The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with…",
+    "link": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece",
+    "time": "2026-12-05T13:22:46+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+    "summary": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House…",
+    "link": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
+    "time": "2026-12-05T00:33:26-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Federal court allows Kennedy Center's main building to close for renovations",
     "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
     "time": "2026-12-04T05:00:00-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "FEMA denies New Mexico's request for recovery help after historic flash floods",
-    "summary": "Remote, often ignored communities in Northern New Mexico were hit hard by two rounds of flooding in October and November. The scale of the recovery challenge is only now becoming clear.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods",
-    "time": "2026-12-04T04:42:17-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
+    "time": "2026-12-05T08:40:39+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o",
+    "time": "2026-12-05T06:57:02+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Meet the face behind a viral AI chatbot",
+    "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+    "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o",
+    "time": "2026-12-05T06:56:25+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Highway tunnel fire in China kills 26, state media reports",
+    "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+    "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o",
+    "time": "2026-12-05T06:05:38+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo",
+    "time": "2026-12-05T05:25:10+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
     "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
     "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o",
-    "time": "2026-12-04T22:26:29+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Trump posthumously pardons jazz legend Billie Holiday",
-    "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo",
-    "time": "2026-12-04T21:55:57+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-    "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o",
-    "time": "2026-12-04T21:32:30+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o",
-    "time": "2026-12-04T21:14:42+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do",
-    "time": "2026-12-04T21:13:36+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US Supreme Court will not stop Fort Hood attacker's execution",
-    "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o",
-    "time": "2026-12-04T21:00:52+00:00",
+    "time": "2026-12-05T03:48:08+00:00",
     "source": "BBC News"
    }
   ]
