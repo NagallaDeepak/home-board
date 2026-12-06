@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T23:51:15.453610+00:00",
+ "updatedAt": "2026-12-06T05:58:36.287658+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 55.6,
-    "feels": 52.5,
-    "hum": 87,
-    "wind": 8.7,
-    "code": 1
+    "t": 38.2,
+    "feels": 31.4,
+    "hum": 82,
+    "wind": 7.4,
+    "code": 0
    },
    "days": [
     {
-     "date": "2026-12-05",
-     "hi": 58.5,
-     "lo": 39.8,
-     "code": 61,
-     "rain": 100,
-     "rainMm": 4.8,
-     "gustMph": 31.5
-    },
-    {
      "date": "2026-12-06",
-     "hi": 44.5,
-     "lo": 34.4,
+     "hi": 43.9,
+     "lo": 34.0,
      "code": 3,
-     "rain": 6,
+     "rain": 7,
      "rainMm": 0.0,
-     "gustMph": 26.2
+     "gustMph": 25.5
     },
     {
      "date": "2026-12-07",
-     "hi": 61.4,
-     "lo": 40.8,
-     "code": 63,
-     "rain": 99,
-     "rainMm": 14.45,
-     "gustMph": 46.5
+     "hi": 65.6,
+     "lo": 41.3,
+     "code": 65,
+     "rain": 100,
+     "rainMm": 19.1,
+     "gustMph": 41.6
     },
     {
      "date": "2026-12-08",
-     "hi": 48.9,
-     "lo": 38.1,
-     "code": 3,
-     "rain": 4,
+     "hi": 46.5,
+     "lo": 38.7,
+     "code": 2,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 17.9
+     "gustMph": 28.6
     },
     {
      "date": "2026-12-09",
-     "hi": 48.1,
+     "hi": 48.9,
      "lo": 38.9,
      "code": 3,
-     "rain": 3,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 24.2
+     "gustMph": 28.9
+    },
+    {
+     "date": "2026-12-10",
+     "hi": 44.8,
+     "lo": 38.2,
+     "code": 3,
+     "rain": 16,
+     "rainMm": 0.0,
+     "gustMph": 18.8
     }
    ],
-   "alert": "Mon: wind gusts up to 46 mph"
+   "alert": "Mon: wind gusts up to 42 mph"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 23.2,
-    "feels": 23.6,
-    "hum": 56,
-    "wind": 3.6,
-    "code": 0
+    "t": 28.2,
+    "feels": 28.4,
+    "hum": 35,
+    "wind": 4.8,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-05",
-     "hi": 29.2,
-     "lo": 20.6,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.2
-    },
-    {
      "date": "2026-12-06",
-     "hi": 30.2,
-     "lo": 20.4,
+     "hi": 30.0,
+     "lo": 20.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.4
     },
     {
      "date": "2026-12-07",
-     "hi": 30.9,
-     "lo": 20.8,
-     "code": 3,
+     "hi": 30.6,
+     "lo": 20.4,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.3
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-08",
-     "hi": 30.9,
+     "hi": 30.5,
      "lo": 19.2,
-     "code": 0,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.0
-    },
-    {
-     "date": "2026-12-09",
-     "hi": 31.1,
-     "lo": 20.0,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 14.8
+    },
+    {
+     "date": "2026-12-09",
+     "hi": 30.8,
+     "lo": 19.9,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.1
+    },
+    {
+     "date": "2026-12-10",
+     "hi": 30.3,
+     "lo": 19.9,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.9
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.7,
-    "feels": 27.6,
-    "hum": 86,
-    "wind": 2.5,
-    "code": 1
+    "t": 29.2,
+    "feels": 34.1,
+    "hum": 58,
+    "wind": 0.6,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-05",
-     "hi": 31.6,
-     "lo": 22.5,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.6
-    },
-    {
      "date": "2026-12-06",
      "hi": 31.4,
-     "lo": 21.2,
+     "lo": 21.9,
      "code": 45,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 11.6
-    },
-    {
-     "date": "2026-12-07",
-     "hi": 32.1,
-     "lo": 20.9,
-     "code": 2,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 10.1
-    },
-    {
-     "date": "2026-12-08",
-     "hi": 32.3,
-     "lo": 21.4,
-     "code": 45,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.0
-    },
-    {
-     "date": "2026-12-09",
-     "hi": 32.0,
-     "lo": 20.4,
-     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 11.9
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 31.7,
+     "lo": 21.3,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 10.5
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 32.1,
+     "lo": 21.5,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.1
+    },
+    {
+     "date": "2026-12-09",
+     "hi": 32.2,
+     "lo": 20.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.9
+    },
+    {
+     "date": "2026-12-10",
+     "hi": 32.2,
+     "lo": 21.2,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 13.0
     }
    ],
    "alert": null
@@ -188,6 +188,13 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Price rise disrupts family budgets in Andhra Pradesh",
+    "summary": "Vegetable and grocery costs now take an increasingly large bite out of household budgets; rising residential rents consume another huge chunk, leaving little money for education and healthcare needs",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
+    "time": "2026-12-06T09:02:44+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "VIT-A.P. organises blood donation camp to mark founder-Chancellor’s birthday celebrations",
     "summary": "Initiative receives encouraging response, with approximately 700 students, faculty members and staff volunteering to donate blood",
@@ -221,13 +228,6 @@
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/dyfi-sfi-condemn-attack-on-actor-prakash-raj-in-kothagudem/article71781521.ece",
     "time": "2026-12-05T21:30:02+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "INSA chief urges graduates to serve society, humanity",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/insa-chief-urges-graduates-to-serve-society-humanity/article71781184.ece",
-    "time": "2026-12-05T21:17:26+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,49 +277,56 @@
   ],
   "india": [
    {
-    "headline": "Opposing govt policy on merit should not be termed as anti-national: Mirwaiz Umar Farooq",
-    "summary": "“For a healthy democracy to flourish, a strong opposition is essential, and governments must provide space for differing viewpoints rather than stifle them. Opposing a government policy on merit should not invite the…",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/opposing-govt-policy-on-merit-should-not-be-termed-as-anti-national-mirwaiz-umar-farooq/article71781563.ece",
-    "time": "2026-12-06T03:09:52+05:30",
+    "headline": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
+    "summary": "The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies",
+    "link": "https://www.thehindu.com/news/national/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece",
+    "time": "2026-12-06T11:19:35+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "64 rescued from bonded labour like condition in Bengal over past six months",
-    "summary": "These rescues were carried out by the district administration from brick kilns, fish net making units, makhana plantations and cold storage and other industrial units of the State across several districts of West Bengal.",
-    "link": "https://www.thehindu.com/news/national/west-bengal/64-rescued-from-bonded-labour-like-condition-in-bengal-over-past-six-months/article71781476.ece",
-    "time": "2026-12-06T01:13:09+05:30",
+    "headline": "DMK expels former Minister Mano Thangaraj, who spoke against party’s support for Delimitation Bill",
+    "summary": "Mano Thangaraj was removed as district secretary a few days ago after he opposed the party’s stand on delimitation",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-expels-former-minister-mano-thangaraj-who-spoke-against-partys-support-for-delimitation-bill/article71783168.ece",
+    "time": "2026-12-06T11:17:51+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Activists urge CM to opt for mechanical elephants in temples",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/chennai/activists-urge-cm-to-opt-for-mechanical-elephants-in-temples/article71781650.ece",
-    "time": "2026-12-06T00:52:40+05:30",
+    "headline": "PM Modi to visit Thirupparakundram today",
+    "summary": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
+    "link": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
+    "time": "2026-12-06T11:04:54+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Two IAS officers move Madras High Court seeking documents in ₹98.25-crore Corporation tender irregularities case",
-    "summary": "K.S. Kandasamy and K. Vijayakarthikeyan urge the court to restrain DVAC from filing a charge sheet against them without furnishing the copies of the documents sought by them",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/two-ias-officers-move-madras-high-court-seeking-documents-in-9825-crore-corporation-tender-irregularities-case/article71780852.ece",
-    "time": "2026-12-06T00:49:18+05:30",
+    "headline": "Thousands throng Chaityabhoomi in Mumbai to pay tribute to Ambedkar on death anniversary",
+    "summary": "The tribute programme at Chaityabhoomi was being telecast live on large screens and on the civic body's social media platforms, officials said",
+    "link": "https://www.thehindu.com/news/national/maharashtra/thousands-throng-chaityabhoomi-in-mumbai-to-pay-tribute-to-ambedkar-on-death-anniversary/article71783114.ece",
+    "time": "2026-12-06T11:04:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Anbumani objects to Congress’ remarks against MPs who backed delimitation Bills",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/anbumani-objects-to-congress-remarks-against-mps-who-backed-delimitation-bills/article71781670.ece",
-    "time": "2026-12-06T00:45:32+05:30",
+    "headline": "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
+    "summary": "The Congress was largely isolated in its resistance to the delimitation package, but its leader Rahul Gandhi is seeking to turn this into a moment of ideological clarity and what he calls “fearless resistance”.",
+    "link": "https://www.thehindu.com/news/national/politics-is-not-management-rahul-gandhi-counters-criticism-after-bjp-scores-in-delimitation-vote/article71783087.ece",
+    "time": "2026-12-06T11:01:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Chennai Mayor launches projects for children",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-mayor-launches-projects-for-children/article71781439.ece",
-    "time": "2026-12-06T00:35:15+05:30",
+    "headline": "Two militants arrested in Manipur",
+    "summary": "The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said",
+    "link": "https://www.thehindu.com/news/national/manipur/two-militants-arrested-in-manipur/article71783103.ece",
+    "time": "2026-12-06T10:49:50+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+    "time": "2026-12-05T19:28:49-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
     "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
@@ -354,13 +361,6 @@
     "link": "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
     "time": "2026-12-05T07:40:04-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Trump visits chipmaking site after Jensen Huang faces bipartisan scrutiny",
-    "summary": "President Trump travels to a key chip-making manufacturing site after bruising bipartisan scrutiny of key chipmaker CEO Jensen Huang of Nvidia.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6063910/trump-visits-chipmaking-site-after-jensen-huang-faces-bipartisan-scrutiny",
-    "time": "2026-12-05T07:40:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
@@ -368,7 +368,14 @@
     "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
     "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
     "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "time": "2026-12-05T23:09:51+00:00",
+    "time": "2026-12-06T03:21:21+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Surfer dies in shark attack in eastern Australia",
+    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
+    "time": "2026-12-06T03:04:45+00:00",
     "source": "BBC News"
    },
    {
@@ -386,7 +393,7 @@
     "source": "BBC News"
    },
    {
-    "headline": "Luigi Mangione's lawyers ask for 25-year maximum sentence",
+    "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
     "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
     "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
     "time": "2026-12-05T20:46:13+00:00",
@@ -397,13 +404,6 @@
     "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
     "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
     "time": "2026-12-05T20:16:36+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o",
-    "time": "2026-12-05T19:04:15+00:00",
     "source": "BBC News"
    }
   ]
