@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T05:58:36.287658+00:00",
+ "updatedAt": "2026-12-06T15:31:39.523015+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 38.2,
-    "feels": 31.4,
-    "hum": 82,
-    "wind": 7.4,
-    "code": 0
+    "t": 39.7,
+    "feels": 33.4,
+    "hum": 77,
+    "wind": 6.3,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-06",
-     "hi": 43.9,
-     "lo": 34.0,
+     "hi": 41.8,
+     "lo": 31.9,
      "code": 3,
      "rain": 7,
+     "rainMm": 0.0,
+     "gustMph": 23.5
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 66.0,
+     "lo": 34.1,
+     "code": 65,
+     "rain": 100,
+     "rainMm": 28.05,
+     "gustMph": 53.0
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 46.4,
+     "lo": 32.7,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 28.4
+    },
+    {
+     "date": "2026-12-09",
+     "hi": 48.6,
+     "lo": 37.8,
+     "code": 3,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 25.5
     },
     {
-     "date": "2026-12-07",
-     "hi": 65.6,
-     "lo": 41.3,
-     "code": 65,
-     "rain": 100,
-     "rainMm": 19.1,
-     "gustMph": 41.6
-    },
-    {
-     "date": "2026-12-08",
-     "hi": 46.5,
-     "lo": 38.7,
-     "code": 2,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 28.6
-    },
-    {
-     "date": "2026-12-09",
-     "hi": 48.9,
-     "lo": 38.9,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 28.9
-    },
-    {
      "date": "2026-12-10",
-     "hi": 44.8,
-     "lo": 38.2,
-     "code": 3,
-     "rain": 16,
-     "rainMm": 0.0,
-     "gustMph": 18.8
+     "hi": 42.6,
+     "lo": 37.7,
+     "code": 51,
+     "rain": 48,
+     "rainMm": 0.6,
+     "gustMph": 11.2
     }
    ],
-   "alert": "Mon: wind gusts up to 42 mph"
+   "alert": "Mon: wind gusts up to 53 mph · Mon: rain expected, about 28 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 28.2,
-    "feels": 28.4,
-    "hum": 35,
-    "wind": 4.8,
-    "code": 3
+    "t": 24.7,
+    "feels": 25.0,
+    "hum": 50,
+    "wind": 3.7,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-06",
-     "hi": 30.0,
-     "lo": 20.1,
+     "hi": 29.8,
+     "lo": 20.0,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.7
+    },
+    {
+     "date": "2026-12-07",
+     "hi": 30.6,
+     "lo": 20.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 17.4
     },
     {
-     "date": "2026-12-07",
-     "hi": 30.6,
-     "lo": 20.4,
-     "code": 2,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.1
-    },
-    {
      "date": "2026-12-08",
-     "hi": 30.5,
-     "lo": 19.2,
+     "hi": 30.9,
+     "lo": 19.5,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 15.7
     },
     {
      "date": "2026-12-09",
-     "hi": 30.8,
+     "hi": 31.0,
      "lo": 19.9,
-     "code": 1,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 16.3
     },
     {
      "date": "2026-12-10",
-     "hi": 30.3,
-     "lo": 19.9,
+     "hi": 30.6,
+     "lo": 20.2,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 15.7
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 29.2,
-    "feels": 34.1,
-    "hum": 58,
-    "wind": 0.6,
+    "t": 25.0,
+    "feels": 27.7,
+    "hum": 72,
+    "wind": 4.0,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-06",
-     "hi": 31.4,
-     "lo": 21.9,
-     "code": 45,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 11.9
-    },
-    {
-     "date": "2026-12-07",
-     "hi": 31.7,
-     "lo": 21.3,
+     "hi": 31.6,
+     "lo": 21.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 10.5
     },
     {
-     "date": "2026-12-08",
-     "hi": 32.1,
-     "lo": 21.5,
+     "date": "2026-12-07",
+     "hi": 32.4,
+     "lo": 20.9,
      "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 13.4
+    },
+    {
+     "date": "2026-12-08",
+     "hi": 32.4,
+     "lo": 21.1,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 12.1
     },
     {
      "date": "2026-12-09",
-     "hi": 32.2,
-     "lo": 20.9,
+     "hi": 32.1,
+     "lo": 21.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 11.9
+     "gustMph": 13.0
     },
     {
      "date": "2026-12-10",
      "hi": 32.2,
-     "lo": 21.2,
+     "lo": 21.1,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 12.3
     }
    ],
    "alert": null
@@ -189,137 +189,158 @@
  "news": {
   "andhra": [
    {
-    "headline": "Price rise disrupts family budgets in Andhra Pradesh",
-    "summary": "Vegetable and grocery costs now take an increasingly large bite out of household budgets; rising residential rents consume another huge chunk, leaving little money for education and healthcare needs",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/price-rise-disrupts-family-budgets-in-andhra-pradesh/article71781242.ece",
-    "time": "2026-12-06T09:02:44+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "VIT-A.P. organises blood donation camp to mark founder-Chancellor’s birthday celebrations",
-    "summary": "Initiative receives encouraging response, with approximately 700 students, faculty members and staff volunteering to donate blood",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vit-ap-organises-blood-donation-camp-to-mark-founder-chancellors-birthday-celebrations/article71781576.ece",
-    "time": "2026-12-05T22:47:21+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Jagan alleges A.P. Police turned into TDP’s private army",
+    "headline": "135 Assistant Executive Engineers allotted to APEPDCL",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jagan-alleges-ap-police-turned-into-tdps-private-army/article71781832.ece",
-    "time": "2026-12-05T22:38:36+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/135-assistant-executive-engineers-allotted-to-apepdcl/article71784325.ece",
+    "time": "2026-12-06T20:49:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Lokesh thanks NYT for highlighting A.P.’s natural farming model",
-    "summary": "APCNF has helped over 17.70 lakh farmers reduce dependence on chemical fertilizers, with 40% giving them up altogether, says Minister",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/lokesh-thanks-nyt-for-highlighting-aps-natural-farming-model/article71781693.ece",
-    "time": "2026-12-05T21:56:27+05:30",
+    "headline": "PM Modi calls upon States to prepare 10-year road map for modern policing",
+    "summary": "The rapid growth in various sectors like infrastructure, tourism, digital economy needs an interconnected police system with stronger coordination across States, and a police force with specialised skills that could…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece",
+    "time": "2026-12-06T20:45:03+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Penchala Kishore takes charge as Srisailam temple EO",
+    "headline": "RTC buses under scrutiny for road accidents",
+    "summary": "According to National Crime Records Bureau assessments, buses—comprising both State-run RTC fleets and private carriers— rank fourth among motor vehicle categories involved in road crashes nationwide; Andhra Pradesh…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rtc-buses-role-in-road-mishap-under-scrutiny/article71784335.ece",
+    "time": "2026-12-06T20:44:56+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Srisailam to conduct three main events on last Monday of ‘Karthika Masam’",
+    "summary": "Inspecting the arrangements, temple officials say the ‘Srisaila Shikharajyothi’ will be lit atop Shikhareswaram to mark the auspicious occasion of ‘Karthika Masa Shivaratri’ as part of the ongoing Karthika Masam…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-to-conduct-three-main-events-on-last-monday-of-karthika-masam/article71784027.ece",
+    "time": "2026-12-06T20:44:27+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Probe launched into suspected food poisoning at SRM University-A.P. after 200 students fall ill",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/penchala-kishore-takes-charge-as-srisailam-temple-eo/article71781582.ece",
-    "time": "2026-12-05T21:45:50+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/probe-launched-into-suspected-food-poisoning-at-srm-university-ap-after-200-students-fall-ill/article71783852.ece",
+    "time": "2026-12-06T20:35:45+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "DYFI, SFI condemn ‘attack’ on actor Prakash Raj in Kothagudem",
+    "headline": "Head constable marks Ambedkar’s death anniversary with charitable works in Parvatipuram",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/dyfi-sfi-condemn-attack-on-actor-prakash-raj-in-kothagudem/article71781521.ece",
-    "time": "2026-12-05T21:30:02+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/head-constable-marks-ambedkars-death-anniversary-with-charitable-works-in-parvatipuram/article71783612.ece",
+    "time": "2026-12-06T20:30:00+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Rahul, Revanth attend wedding reception of YS Sharmila’s daughter",
+    "headline": "Birth anniversary of disability welfare pioneer N.V. Gopala Sastry celebrated",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/rahul-revanth-attend-reception-of-ys-sharmilas-daughter/article71781930.ece",
-    "time": "2026-12-05T23:20:51+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/birth-anniversary-of-disability-welfare-pioneer-nv-gopala-sastry-celebrated/article71784024.ece",
+    "time": "2026-12-06T20:33:14+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Narcotics worth ₹3.32 crore seized in 50 cases disposed of in Yadadri Bhuvanagiri district",
+    "headline": "St. Andrew’s Orthodox Valiyapally in Secunderabad celebrates Platinum Jubilee with Holy Trimass",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/narcotics-worth-332-crore-seized-in-50-cases-disposed-of-in-yadadri-bhuvanagiri-district/article71781663.ece",
-    "time": "2026-12-05T22:39:39+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/st-andrews-orthodox-valiyapally-in-secunderabad-celebrates-platinum-jubilee-with-holy-trimass/article71783614.ece",
+    "time": "2026-12-06T20:29:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "EAGLE Force seizes 15 kgs of marijuana in three operations across Telangana",
+    "headline": "Make Telangana famous as Seed Bowl of India, says Tummala",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/eagle-force-seizes-15-kgs-of-marijuana-in-three-operations-across-telangana/article71781364.ece",
-    "time": "2026-12-05T22:35:02+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/make-telangana-famous-as-seed-bowl-of-india-says-tummala/article71783978.ece",
+    "time": "2026-12-06T20:28:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Eggs hurled at Prakash Raj’s car in Kothagudem",
+    "headline": "Home Guards Raising Day marked with ₹26.7 lakh in welfare assistance",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/eggs-hurled-at-prakash-rajs-car-in-kothagudem/article71781725.ece",
-    "time": "2026-12-05T21:50:15+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/home-guards-raising-day-marked-with-267-lakh-in-welfare-assistance/article71783999.ece",
+    "time": "2026-12-06T20:21:43+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Centre prioritising increase in Parliamentary seats over education, healthcare and employment: Prakash Raj",
-    "summary": "Calling for greater political awareness, the actor-activist urged people to question the Central government in 2029 elections and work towards building an enlightened India for future generations",
-    "link": "https://www.thehindu.com/news/national/telangana/centre-prioritising-increase-in-parliamentary-seats-over-education-healthcare-and-employment-prakash-raj/article71781620.ece",
-    "time": "2026-12-05T21:41:33+05:30",
+    "headline": "DCC chief slams Asaduddin Owaisi for abstaining from voting on Delimitation Bill",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/dcc-chief-slams-asaduddin-owaisi-for-abstaining-from-voting-on-delimitation-bill/article71783984.ece",
+    "time": "2026-12-06T20:13:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Attracting projects, job creation is focus of Invest Telangana: IT Minister",
-    "summary": "The government is not pursuing any specific investment target from the summit, but remains upbeat on the prospects, Sridhar Babu said",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/attracting-projects-job-creation-is-focus-of-invest-telangana-it-minister/article71781655.ece",
-    "time": "2026-12-05T21:37:09+05:30",
+    "headline": "Revanth to unveil 13 new policies at Invest Telangana Global Summit",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/revanth-to-unveil-13-new-policies-at-invest-telangana-global-summit/article71783528.ece",
+    "time": "2026-12-06T20:05:21+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
-    "summary": "The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies",
-    "link": "https://www.thehindu.com/news/national/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece",
-    "time": "2026-12-06T11:19:35+05:30",
+    "headline": "135 Assistant Executive Engineers allotted to APEPDCL",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/135-assistant-executive-engineers-allotted-to-apepdcl/article71784325.ece",
+    "time": "2026-12-06T20:49:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "DMK expels former Minister Mano Thangaraj, who spoke against party’s support for Delimitation Bill",
-    "summary": "Mano Thangaraj was removed as district secretary a few days ago after he opposed the party’s stand on delimitation",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-expels-former-minister-mano-thangaraj-who-spoke-against-partys-support-for-delimitation-bill/article71783168.ece",
-    "time": "2026-12-06T11:17:51+05:30",
+    "headline": "PM Modi calls upon States to prepare 10-year road map for modern policing",
+    "summary": "The rapid growth in various sectors like infrastructure, tourism, digital economy needs an interconnected police system with stronger coordination across States, and a police force with specialised skills that could…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/pm-modi-calls-upon-states-to-prepare-10-year-road-map-for-modern-policing/article71784186.ece",
+    "time": "2026-12-06T20:45:03+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "PM Modi to visit Thirupparakundram today",
-    "summary": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
-    "link": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece",
-    "time": "2026-12-06T11:04:54+05:30",
+    "headline": "Two booked for opening fire in the air in Hubballi",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/karnataka/two-booked-for-opening-fire-in-the-air-in-hubballi/article71784291.ece",
+    "time": "2026-12-06T20:44:58+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Thousands throng Chaityabhoomi in Mumbai to pay tribute to Ambedkar on death anniversary",
-    "summary": "The tribute programme at Chaityabhoomi was being telecast live on large screens and on the civic body's social media platforms, officials said",
-    "link": "https://www.thehindu.com/news/national/maharashtra/thousands-throng-chaityabhoomi-in-mumbai-to-pay-tribute-to-ambedkar-on-death-anniversary/article71783114.ece",
-    "time": "2026-12-06T11:04:32+05:30",
+    "headline": "RTC buses under scrutiny for road accidents",
+    "summary": "According to National Crime Records Bureau assessments, buses—comprising both State-run RTC fleets and private carriers— rank fourth among motor vehicle categories involved in road crashes nationwide; Andhra Pradesh…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rtc-buses-role-in-road-mishap-under-scrutiny/article71784335.ece",
+    "time": "2026-12-06T20:44:56+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Politics is not management, Rahul Gandhi counters criticism after BJP scores in delimitation vote",
-    "summary": "The Congress was largely isolated in its resistance to the delimitation package, but its leader Rahul Gandhi is seeking to turn this into a moment of ideological clarity and what he calls “fearless resistance”.",
-    "link": "https://www.thehindu.com/news/national/politics-is-not-management-rahul-gandhi-counters-criticism-after-bjp-scores-in-delimitation-vote/article71783087.ece",
-    "time": "2026-12-06T11:01:22+05:30",
+    "headline": "Srisailam to conduct three main events on last Monday of ‘Karthika Masam’",
+    "summary": "Inspecting the arrangements, temple officials say the ‘Srisaila Shikharajyothi’ will be lit atop Shikhareswaram to mark the auspicious occasion of ‘Karthika Masa Shivaratri’ as part of the ongoing Karthika Masam…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-to-conduct-three-main-events-on-last-monday-of-karthika-masam/article71784027.ece",
+    "time": "2026-12-06T20:44:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Two militants arrested in Manipur",
-    "summary": "The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said",
-    "link": "https://www.thehindu.com/news/national/manipur/two-militants-arrested-in-manipur/article71783103.ece",
-    "time": "2026-12-06T10:49:50+05:30",
+    "headline": "Pune police launch search for Karnataka BJP MLA Prabhu Chavan in Bidar murder case",
+    "summary": "The latest development suggests that Prabhu Chavan has absconded to Lonavala",
+    "link": "https://www.thehindu.com/news/national/maharashtra/pune-police-launch-search-for-karnataka-bjp-mla-prabhu-chavan-in-bidar-murder-case/article71783485.ece",
+    "time": "2026-12-06T20:41:51+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Trump administration releases hundreds of unredacted USAID documents",
+    "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
+    "time": "2026-12-06T08:35:53-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "California could be the first state to require standards for powerful AI models",
+    "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't harm people.",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+    "time": "2026-12-06T07:38:44-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Ex-ISIS fighter rebuilds his life in the U.S. Supporters say he deserves second chance",
+    "summary": "Thirty-year old Abdelhamid Al-Madioum is back home in Minneapolis after fighting for ISIS. Gravely injured, he is now helping the U.S. and trying to start a new life.",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6060272/isis-fighter-rebuilds",
+    "time": "2026-12-06T05:00:00-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
     "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
@@ -340,70 +361,49 @@
     "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
     "time": "2026-12-05T14:27:13-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Trump pardons jazz singer Billie Holiday, dozens of others",
-    "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-    "time": "2026-12-05T13:25:34-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-    "summary": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-    "time": "2026-12-05T09:22:41-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "What to do with a 30-foot sinkhole? A Massachusetts town made it a tourist attraction",
-    "summary": "What to do when a sinkhole appears in your town? Easthampton, Mass., made their 30-foot void a tourist attraction.",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6065797/what-to-do-with-a-30-foot-sinkhole-a-massachusetts-town-made-it-a-tourist-attraction",
-    "time": "2026-12-05T07:40:04-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o",
-    "time": "2026-12-06T03:21:21+00:00",
-    "source": "BBC News"
-   },
-   {
     "headline": "Surfer dies in shark attack in eastern Australia",
-    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "summary": "Police identified the surfer as 22-year-old Phillip Davies, local media report.",
     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo",
-    "time": "2026-12-06T03:04:45+00:00",
+    "time": "2026-12-06T13:24:41+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Watch: What we know about attack on Pakistan mine",
-    "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-    "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o",
-    "time": "2026-12-05T22:59:01+00:00",
+    "headline": "One year on from Bondi Beach shooting, Australia remembers",
+    "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+    "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo",
+    "time": "2026-12-06T13:04:25+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US military executes Fort Hood attacker by firing squad",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo",
-    "time": "2026-12-05T21:48:29+00:00",
+    "headline": "Hamas military chief killed in overnight Gaza strike",
+    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo",
+    "time": "2026-12-06T12:17:02+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o",
-    "time": "2026-12-05T20:46:13+00:00",
+    "headline": "Chicago Med star Marlyne Barrett dies aged 48",
+    "summary": "The TV actress, who also appeared in The Wire, died after a \"brief illness\", a representative told People magazine.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2j2x92dno",
+    "time": "2026-12-06T12:09:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Greece tax site temporarily taken offline over cyber-attack",
-    "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-    "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko",
-    "time": "2026-12-05T20:16:36+00:00",
+    "headline": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo",
+    "time": "2026-12-06T10:51:18+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'Cutting contact with my family was devastating, but I found peace'",
+    "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o",
+    "time": "2026-12-06T08:58:29+00:00",
     "source": "BBC News"
    }
   ]
