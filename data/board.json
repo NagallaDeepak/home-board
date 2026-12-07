@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T22:38:21.497148+00:00",
+ "updatedAt": "2026-12-07T04:00:23.279377+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 39.8,
-    "feels": 33.9,
-    "hum": 80,
-    "wind": 5.8,
+    "t": 41.6,
+    "feels": 34.6,
+    "hum": 82,
+    "wind": 9.3,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-06",
-     "hi": 41.9,
+     "hi": 42.3,
      "lo": 31.9,
      "code": 3,
-     "rain": 8,
+     "rain": 9,
      "rainMm": 0.0,
-     "gustMph": 25.5
+     "gustMph": 23.5
     },
     {
      "date": "2026-12-07",
-     "hi": 64.8,
-     "lo": 34.7,
+     "hi": 65.4,
+     "lo": 34.0,
      "code": 63,
-     "rain": 99,
-     "rainMm": 12.55,
-     "gustMph": 43.4
+     "rain": 98,
+     "rainMm": 12.5,
+     "gustMph": 48.5
     },
     {
      "date": "2026-12-08",
-     "hi": 45.9,
-     "lo": 32.5,
-     "code": 2,
+     "hi": 42.7,
+     "lo": 32.3,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 28.2
+     "gustMph": 30.6
     },
     {
      "date": "2026-12-09",
-     "hi": 48.4,
-     "lo": 38.7,
+     "hi": 48.7,
+     "lo": 39.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 27.1
+     "gustMph": 25.1
     },
     {
      "date": "2026-12-10",
-     "hi": 43.9,
-     "lo": 37.2,
-     "code": 3,
-     "rain": 42,
-     "rainMm": 0.0,
-     "gustMph": 9.2
+     "hi": 45.1,
+     "lo": 37.5,
+     "code": 80,
+     "rain": 30,
+     "rainMm": 5.2,
+     "gustMph": 15.4
     }
    ],
-   "alert": "Mon: wind gusts up to 43 mph"
+   "alert": "Mon: wind gusts up to 48 mph"
   },
   {
    "id": "hyderabad",
@@ -69,35 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.3,
-    "feels": 22.3,
-    "hum": 64,
-    "wind": 1.6,
+    "t": 26.0,
+    "feels": 25.8,
+    "hum": 43,
+    "wind": 3.9,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-07",
-     "hi": 30.9,
-     "lo": 20.3,
+     "hi": 30.4,
+     "lo": 19.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-08",
-     "hi": 31.0,
-     "lo": 19.7,
-     "code": 2,
+     "hi": 30.6,
+     "lo": 19.6,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.2
     },
     {
      "date": "2026-12-09",
-     "hi": 31.3,
-     "lo": 20.1,
+     "hi": 30.9,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -105,21 +105,21 @@
     },
     {
      "date": "2026-12-10",
-     "hi": 30.9,
-     "lo": 20.6,
-     "code": 1,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.3
-    },
-    {
-     "date": "2026-12-11",
      "hi": 30.6,
      "lo": 20.2,
-     "code": 1,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.9
+    },
+    {
+     "date": "2026-12-11",
+     "hi": 30.8,
+     "lo": 19.9,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.7
     }
    ],
    "alert": null
@@ -130,26 +130,26 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.7,
-    "feels": 25.3,
-    "hum": 94,
-    "wind": 2.1,
-    "code": 3
+    "t": 26.7,
+    "feels": 30.5,
+    "hum": 71,
+    "wind": 1.9,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-07",
-     "hi": 32.6,
-     "lo": 21.0,
+     "hi": 32.2,
+     "lo": 21.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 13.4
     },
     {
      "date": "2026-12-08",
-     "hi": 32.3,
-     "lo": 21.6,
+     "hi": 32.2,
+     "lo": 21.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -157,30 +157,30 @@
     },
     {
      "date": "2026-12-09",
-     "hi": 32.4,
-     "lo": 21.4,
-     "code": 3,
+     "hi": 32.1,
+     "lo": 20.8,
+     "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.4
+     "gustMph": 11.4
     },
     {
      "date": "2026-12-10",
-     "hi": 32.2,
-     "lo": 21.4,
-     "code": 1,
+     "hi": 32.0,
+     "lo": 21.1,
+     "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 12.3
+     "gustMph": 11.2
     },
     {
      "date": "2026-12-11",
-     "hi": 32.6,
-     "lo": 21.7,
-     "code": 0,
+     "hi": 32.2,
+     "lo": 21.8,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.6
+     "gustMph": 11.6
     }
    ],
    "alert": null
@@ -233,6 +233,20 @@
   ],
   "telangana": [
    {
+    "headline": "‘Semiconductor projects hijacked to BJP-ruled States’: Telangana Minister Sridhar Babu seeks fair play in ISM 2.0",
+    "summary": "The IT and Industries Minister said efforts are on to bridge the industry-academia gap, and that new policies will decentralise industrial growth beyond Hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/semiconductor-projects-hijacked-to-bjp-ruled-states-telangana-minister-sridhar-babu-seeks-fair-play-in-ism-20/article71785637.ece",
+    "time": "2026-12-07T08:50:24+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana issues advisory against Nipah after reported cases in Jagtial district",
+    "summary": "The advisory by the Director of Public Health and Family Welfare linked consumption of infected palm toddy for the illness among the individuals",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-issues-advisory-against-nipah-after-reported-cases-in-jagtial-district/article71785635.ece",
+    "time": "2026-12-07T08:09:58+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Girl arrested for siphoning off ₹80.79 lakh from mother’s account; two others held",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/20-year-old-woman-siphons-8079-lakh-from-mothers-account-three-arrested/article71784664.ece",
@@ -259,63 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/khelo-india-torch-rally-held-in-peddapalli/article71784560.ece",
     "time": "2026-12-06T21:48:04+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana Cabinet approves 13 sectoral policies, targets 11 lakh jobs",
-    "summary": "The Minister for Information and Public Relations said a dedicated skill development policy had been formulated to equip the youth with industry-relevant skills and enhance their employment prospects",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-cabinet-approves-13-sectoral-policies-targets-11-lakh-jobs/article71784534.ece",
-    "time": "2026-12-06T21:35:42+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Kavitha slams BJP-BRS over Delimitation Bill, demands vigilance report on Manair Riverfront Project works",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/kavitha-slams-bjp-brs-over-delimitation-bill-demands-vigilance-report-on-manair-riverfront-project-works/article71784328.ece",
-    "time": "2026-12-06T21:17:45+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu",
-    "summary": "Kinjarapu Rammohan Naidu says Hyderabad and Chennai will be the next hubs for international operations after Delhi and Mumbai",
-    "link": "https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece",
-    "time": "2026-12-07T01:56:22+05:30",
+    "headline": "Mahua Moitra questions voting on Delimitation by MPs facing disqualification, contrasts it with SIR",
+    "summary": "Without naming anyone, she took to social media on December 6, 2026 to say that “reputation and public standing belong to people who stand straight, not to him who lies”",
+    "link": "https://www.thehindu.com/news/national/mahua-moitra-questions-voting-on-delimitation-by-mps-facing-disqualification-contrasts-it-with-sir/article71785702.ece",
+    "time": "2026-12-07T09:18:17+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Never about women; only delimitation",
-    "summary": "The BJP showed the whole country how its majorities are made: with corporate money, captured agencies and broken parties",
-    "link": "https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece",
-    "time": "2026-12-07T01:13:23+05:30",
+    "headline": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
+    "summary": "Division Bench of the Kerala High Court has intervened in a host of issues during the season; the run-up period to the season witnessed the Bench consisting of Justice Raja Vijayaraghavan and Justice K.V. Jayakumar…",
+    "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
+    "time": "2026-12-07T08:58:51+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Cockroach Janta Party to draft charter seeking action on youth unemployment",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece",
-    "time": "2026-12-07T00:57:21+05:30",
+    "headline": "Ladakh delivers bold message at ballot box: Only concrete steps, not cosmetics, will work in Union Territory",
+    "summary": "More than the victory of the Congress, the election results showed that the region, otherwise split along Buddhist and Muslim identities, have unified and voted in one pattern",
+    "link": "https://www.thehindu.com/news/national/ladakh/ladakh-delivers-bold-message-at-ballot-boxonly-concrete-steps-not-cosmetics-will-work-in-union-territory/article71784617.ece",
+    "time": "2026-12-07T08:50:28+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Beyond Naxalism: winning the peace",
-    "summary": "Continued investment in infrastructure, education, and industry will be essential to transform these former “red zones” into growth zones which generate employment and connect local communities to wider markets",
-    "link": "https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece",
-    "time": "2026-12-07T00:50:27+05:30",
+    "headline": "‘Semiconductor projects hijacked to BJP-ruled States’: Telangana Minister Sridhar Babu seeks fair play in ISM 2.0",
+    "summary": "The IT and Industries Minister said efforts are on to bridge the industry-academia gap, and that new policies will decentralise industrial growth beyond Hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/semiconductor-projects-hijacked-to-bjp-ruled-states-telangana-minister-sridhar-babu-seeks-fair-play-in-ism-20/article71785637.ece",
+    "time": "2026-12-07T08:50:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Three persons arrested for possession of countrymade gun in Vellore",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/three-persons-arrested-for-possession-ofcountrymade-gun-in-vellore/article71783666.ece",
-    "time": "2026-12-07T00:42:22+05:30",
+    "headline": "Meghalaya is paying farmers to keep trees standing, as the world watches",
+    "summary": "The more trees farmers chop down, the lower the quality of their soil and the less food it produces, forcing them to fell yet more trees. But these trying circumstances have made Meghalaya an ideal laboratory for…",
+    "link": "https://www.thehindu.com/sci-tech/energy-and-environment/meghalaya-is-paying-farmers-to-keep-trees-standing-as-the-world-watches/article71783218.ece",
+    "time": "2026-12-07T08:29:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Devotees injured in road accident in Vellore",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/devotees-injured-in-road-accident-in-vellore/article71783663.ece",
-    "time": "2026-12-07T00:41:52+05:30",
+    "headline": "Telangana issues advisory against Nipah after reported cases in Jagtial district",
+    "summary": "The advisory by the Director of Public Health and Family Welfare linked consumption of infected palm toddy for the illness among the individuals",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-issues-advisory-against-nipah-after-reported-cases-in-jagtial-district/article71785635.ece",
+    "time": "2026-12-07T08:09:58+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Watch: Destruction as tornadoes hit southern US states",
-    "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-    "link": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o",
-    "time": "2026-12-06T21:27:27+00:00",
+    "headline": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+    "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o",
+    "time": "2026-12-07T03:47:59+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Runner hurt in Colombia crash improving, say team",
-    "summary": "Mike Humphreys is \"battling through states of consciousness\", reports his support team.",
-    "link": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o",
-    "time": "2026-12-06T19:42:03+00:00",
+    "headline": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+    "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo",
+    "time": "2026-12-07T01:35:32+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Gambian president wins third term in tight election",
-    "summary": "Adama Barrow narrowly beats his main rival and former vice-president Ousainu Darboe, results show.",
-    "link": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo",
-    "time": "2026-12-06T18:53:33+00:00",
+    "headline": "Eisenkot says he's ready to form Israeli government",
+    "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+    "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno",
+    "time": "2026-12-07T01:32:32+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-    "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o",
-    "time": "2026-12-06T18:02:44+00:00",
+    "headline": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+    "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
+    "link": "https://www.bbc.co.uk/news/articles/cq39g790rmngo",
+    "time": "2026-12-07T01:20:04+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-    "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo",
-    "time": "2026-12-06T17:18:09+00:00",
+    "headline": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+    "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+    "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo",
+    "time": "2026-12-07T00:45:21+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Dozens killed in attacks in Nigerian plateau, local group says",
-    "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-    "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o",
-    "time": "2026-12-06T17:18:08+00:00",
+    "headline": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+    "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+    "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no",
+    "time": "2026-12-07T00:28:13+00:00",
     "source": "BBC News"
    }
   ]
