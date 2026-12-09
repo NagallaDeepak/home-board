@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:14:33.492176+00:00",
+ "updatedAt": "2026-12-09T01:59:57.340736+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,17 +8,17 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 43.4,
-    "feels": 34.9,
-    "hum": 57,
-    "wind": 10.1,
-    "code": 0
+    "t": 32.9,
+    "feels": 26.1,
+    "hum": 69,
+    "wind": 4.5,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-08",
-     "hi": 45.3,
-     "lo": 33.1,
+     "hi": 46.6,
+     "lo": 32.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -26,39 +26,39 @@
     },
     {
      "date": "2026-12-09",
-     "hi": 45.9,
-     "lo": 32.1,
+     "hi": 47.8,
+     "lo": 31.9,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 25.7
+     "gustMph": 27.1
     },
     {
      "date": "2026-12-10",
-     "hi": 45.8,
-     "lo": 31.9,
+     "hi": 45.1,
+     "lo": 31.8,
      "code": 51,
-     "rain": 15,
-     "rainMm": 0.3,
-     "gustMph": 15.7
+     "rain": 9,
+     "rainMm": 0.38,
+     "gustMph": 13.6
     },
     {
      "date": "2026-12-11",
-     "hi": 44.9,
-     "lo": 38.0,
-     "code": 55,
-     "rain": 58,
-     "rainMm": 3.9,
-     "gustMph": 27.7
+     "hi": 44.3,
+     "lo": 38.3,
+     "code": 53,
+     "rain": 41,
+     "rainMm": 3.6,
+     "gustMph": 24.4
     },
     {
      "date": "2026-12-12",
-     "hi": 44.2,
-     "lo": 37.1,
+     "hi": 44.8,
+     "lo": 36.7,
      "code": 0,
      "rain": 8,
      "rainMm": 0.0,
-     "gustMph": 31.3
+     "gustMph": 27.3
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 24.1,
-    "feels": 25.7,
-    "hum": 65,
-    "wind": 4.0,
+    "t": 19.9,
+    "feels": 22.3,
+    "hum": 87,
+    "wind": 1.8,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-08",
-     "hi": 30.0,
-     "lo": 19.3,
+     "date": "2026-12-09",
+     "hi": 30.9,
+     "lo": 19.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.0
     },
     {
-     "date": "2026-12-09",
-     "hi": 30.7,
-     "lo": 20.1,
+     "date": "2026-12-10",
+     "hi": 31.3,
+     "lo": 19.3,
      "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.5
+    },
+    {
+     "date": "2026-12-11",
+     "hi": 31.2,
+     "lo": 20.1,
+     "code": 1,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.9
     },
     {
-     "date": "2026-12-10",
-     "hi": 31.2,
-     "lo": 19.1,
+     "date": "2026-12-12",
+     "hi": 31.7,
+     "lo": 20.0,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 17.2
     },
     {
-     "date": "2026-12-11",
-     "hi": 31.5,
-     "lo": 20.2,
-     "code": 3,
+     "date": "2026-12-13",
+     "hi": 32.4,
+     "lo": 19.7,
+     "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
-    },
-    {
-     "date": "2026-12-12",
-     "hi": 32.1,
-     "lo": 20.0,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 14.5
+     "gustMph": 16.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 25.2,
-    "feels": 28.9,
-    "hum": 78,
-    "wind": 2.8,
+    "t": 21.8,
+    "feels": 25.2,
+    "hum": 92,
+    "wind": 2.9,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-08",
-     "hi": 32.1,
-     "lo": 21.8,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 13.4
-    },
-    {
      "date": "2026-12-09",
-     "hi": 32.5,
+     "hi": 32.4,
      "lo": 21.0,
-     "code": 2,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.2
-    },
-    {
-     "date": "2026-12-10",
-     "hi": 31.8,
-     "lo": 19.8,
      "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.3
-    },
-    {
-     "date": "2026-12-11",
-     "hi": 32.0,
-     "lo": 20.1,
-     "code": 45,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 14.1
     },
     {
-     "date": "2026-12-12",
-     "hi": 32.3,
-     "lo": 20.3,
+     "date": "2026-12-10",
+     "hi": 31.6,
+     "lo": 20.0,
      "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.7
+     "gustMph": 12.1
+    },
+    {
+     "date": "2026-12-11",
+     "hi": 32.0,
+     "lo": 20.8,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.3
+    },
+    {
+     "date": "2026-12-12",
+     "hi": 31.9,
+     "lo": 20.6,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.1
+    },
+    {
+     "date": "2026-12-13",
+     "hi": 31.6,
+     "lo": 20.1,
+     "code": 45,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.8
     }
    ],
    "alert": null
@@ -189,137 +189,151 @@
  "news": {
   "andhra": [
    {
-    "headline": "Amaravati set to get 120-qubit IBM quantum computer",
-    "summary": "Installation targeted for January 15; State aims to make Quantum Valley one of the world’s five leading centres by 2030",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-set-to-get-120-qubit-ibm-quantum-computer/article71791005.ece",
-    "time": "2026-12-08T21:37:50+05:30",
+    "headline": "Persons with disabilities are exceptionally talented, says official",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/persons-with-disabilities-are-exceptionally-talented-says-official/article71792592.ece",
+    "time": "2026-12-09T00:01:26+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Condolence meeting held for A.B. Subba Rao in Vizianagaram",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/condolence-meeting-held-for-ab-subba-rao-in-vizianagaram/article71791548.ece",
+    "time": "2026-12-08T22:46:59+05:30",
     "source": "The Hindu"
    },
    {
     "headline": "SRM-AP graduates urged to drive innovation, help build Viksit Bharat by 2047",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/srm-ap-graduates-urged-to-drive-innovation-help-build-viksit-bharat-by-2047/article71792136.ece",
-    "time": "2026-12-08T21:37:10+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Naidu sets July 2027 deadline for distribution of pattadar passbooks",
-    "summary": "The Chief Minister directs Revenue Department to speed up resurvey, resolve land disputes and ensure timely delivery of services to farmers",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-sets-july-2027-deadline-for-distribution-of-pattadar-passbooks/article71791361.ece",
-    "time": "2026-12-08T21:26:15+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Chittoor B.Tech student selected for national-level Viksit Bharat Young Leaders Dialogue",
-    "summary": "The Mittur resident will represent the State at the national event scheduled to be held at Bharat Mandapam in New Delhi on January 10, 11 and 12",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/chittoor-btech-student-selected-for-national-level-viksit-bharat-young-leaders-dialogue/article71791900.ece",
-    "time": "2026-12-08T21:24:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Andhra Pradesh Stone Fest-2026 to be held in Visakhapatnam from December 10 to 13",
-    "summary": "Mines Minister Kollu Ravindra says the State aims to raise APMDC revenue to ₹40,000 crore by 2030-31 through mineral exploration and promotion of value-added industries.",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-stone-fest-2026-to-be-held-in-visakhapatnam-from-december-10-to-13/article71792105.ece",
-    "time": "2026-12-08T21:21:44+05:30",
+    "time": "2026-12-08T22:37:21+05:30",
     "source": "The Hindu"
    },
    {
     "headline": "Two-day training on SoPs in medico-legal cases begins",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/two-day-training-on-sops-in-medico-legal-cases-begins/article71791922.ece",
-    "time": "2026-12-08T21:19:29+05:30",
+    "time": "2026-12-08T22:26:43+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "NTA seeks probe into regularisation of contract junior lecturers",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nta-seeks-probe-into-regularisation-of-contract-junior-lecturers/article71792288.ece",
+    "time": "2026-12-08T22:17:20+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Orientation programme for new VMC corporators held",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/orientation-programme-for-new-vmc-corporators-held/article71792164.ece",
+    "time": "2026-12-08T22:08:09+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Nearly 6.5 lakh houses registered in Hyderabad in last 7 years; only 1 lakh are below 1,000 sq. ft.",
+    "headline": "All cost and no living in Telangana",
+    "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+    "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+    "time": "2026-12-09T06:39:01+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+    "summary": "Telangana Government has established a State-level 24×7 Control Room for public health preparedness, emergency response and coordination. Citizens can call 7330733166 for information and sharing concerns.",
+    "link": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+    "time": "2026-12-09T02:57:05+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Strengthen grassroots sports to win global medals, say sporting icons at Invest Telangana summit",
+    "summary": "They call for early identification of talent, better rural sports infrastructure and qualified coaches to build a strong grassroots ecosystem; stress the need to treat sports as a viable career and provide sustained…",
+    "link": "https://www.thehindu.com/news/national/telangana/strengthen-grassroots-sports-to-win-global-medals-say-sporting-icons-at-invest-telangana-summit/article71792954.ece",
+    "time": "2026-12-08T23:33:44+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Nearly 6.5 lakh houses registered in CURE in past 7 years; only 1 lakh are below 1,000 sq. ft.",
     "summary": "There are around 60,000 families in the EWS segment, who are ready to pay ₹10 lakh to ₹15 lakh",
     "link": "https://www.thehindu.com/news/national/telangana/nearly-65-lakh-houses-registered-in-hyderabad-in-last-7-years-only-1-lakh-are-below-1000-sq-ft/article71792156.ece",
-    "time": "2026-12-08T21:37:07+05:30",
+    "time": "2026-12-08T23:08:14+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana sets up 24x7 helpline on Nipah outbreak",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-24x7-helpline-on-nipah-outbreak/article71792552.ece",
-    "time": "2026-12-08T21:28:18+05:30",
+    "headline": "Sridhar Babu accuses opposition of political jealousy over Global Summit",
+    "summary": "The government had put in considerable effort and resources to organise the three-day event and attract investments from across the country and abroad, Minister for Industries said",
+    "link": "https://www.thehindu.com/news/national/telangana/sridhar-babu-accuses-opposition-of-political-jealousy-over-global-summit/article71792873.ece",
+    "time": "2026-12-08T23:04:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "OroStar Labs proposes ₹2,000-crore investment in Telangana",
+    "headline": "Bandi Sanjay Kumar orders enhanced Nipah surveillance, strict monitoring of private hospitals in Karimnagar",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/orostar-labs-proposes-2000-crore-investment-in-telangana/article71791852.ece",
-    "time": "2026-12-08T21:26:56+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Farmers must be partners in value addition, Minister tells food processing industry at Invest Telangana summit",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/farmers-must-be-partners-in-value-addition-minister-tells-food-processing-industry-at-invest-telangana-summit/article71792323.ece",
-    "time": "2026-12-08T21:22:06+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Nipah: week-long ban on toddy collection, sale and consumption in Jagtial and Karimnagar districts",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/nipah-week-long-ban-on-toddy-collection-sale-and-consumption-in-jagtial-and-karimnagar-districts/article71792475.ece",
-    "time": "2026-12-08T21:14:39+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "TGSRTC’s Mahalakshmi scheme completes three years",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/tgsrtcs-mahalakshmi-scheme-completes-three-years/article71792044.ece",
-    "time": "2026-12-08T21:07:54+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/bandi-sanjay-kumar-orders-enhanced-nipah-surveillance-strict-monitoring-of-private-hospitals-in-karimnagar/article71792647.ece",
+    "time": "2026-12-08T22:44:48+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Amaravati set to get 120-qubit IBM quantum computer",
-    "summary": "Installation targeted for January 15; State aims to make Quantum Valley one of the world’s five leading centres by 2030",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-set-to-get-120-qubit-ibm-quantum-computer/article71791005.ece",
-    "time": "2026-12-08T21:37:50+05:30",
+    "headline": "All cost and no living in Telangana",
+    "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+    "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+    "time": "2026-12-09T06:39:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "SRM-AP graduates urged to drive innovation, help build Viksit Bharat by 2047",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srm-ap-graduates-urged-to-drive-innovation-help-build-viksit-bharat-by-2047/article71792136.ece",
-    "time": "2026-12-08T21:37:10+05:30",
+    "headline": "When a black panther was shot dead by police in Chennai",
+    "summary": "An archival report published in The Hindu on July 28, 1983, recalled how a black panther, which had been on the prowl in parts of what was then Chingleput district (now Chengalpattu), was shot dead by a special police…",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+    "time": "2026-12-09T06:37:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Nearly 6.5 lakh houses registered in Hyderabad in last 7 years; only 1 lakh are below 1,000 sq. ft.",
-    "summary": "There are around 60,000 families in the EWS segment, who are ready to pay ₹10 lakh to ₹15 lakh",
-    "link": "https://www.thehindu.com/news/national/telangana/nearly-65-lakh-houses-registered-in-hyderabad-in-last-7-years-only-1-lakh-are-below-1000-sq-ft/article71792156.ece",
-    "time": "2026-12-08T21:37:07+05:30",
+    "headline": "Centre working to ensure mine operated entirely by women, says Union Minister Kishan Reddy",
+    "summary": "Mr. Reddy, said that India has four key strengths in the mining sector: its mineral wealth, a strong domestic market, a robust policy framework and world-class engineering talent",
+    "link": "https://www.thehindu.com/news/national/centre-working-to-ensure-mine-operated-entirely-by-women-says-union-minister-kishan-reddy/article71790691.ece",
+    "time": "2026-12-09T05:03:06+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP MLC seeks Article 371(J) benefits for Vijayapura",
-    "summary": "Hanumanth Nirani cites the district’s historical, geographical and socio-economic backwardness for extending such benefits",
-    "link": "https://www.thehindu.com/news/national/karnataka/bjp-mlc-seeks-article-371j-benefits-for-vijayapura/article71792337.ece",
-    "time": "2026-12-08T21:36:46+05:30",
+    "headline": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+    "summary": "Telangana Government has established a State-level 24×7 Control Room for public health preparedness, emergency response and coordination. Citizens can call 7330733166 for information and sharing concerns.",
+    "link": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+    "time": "2026-12-09T02:57:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "INDIA bloc exploring legal challenge to Constitution Amendment Bill: Derek O’Brien",
-    "summary": "TMC leader rules out any immediate meeting of Opposition alliance; slams DMK and NCP(SP)’s decision to break ranks over delimitation legislation, identifying prior red flags in their behaviour",
-    "link": "https://www.thehindu.com/news/national/india-bloc-exploring-legal-challenge-to-constitution-amendment-bill-derek-obrien/article71792094.ece",
-    "time": "2026-12-08T21:36:31+05:30",
+    "headline": "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
+    "summary": "“I am with the Trinamool and will continue to do so till Didi (Mamata Banerjee) wants,” the veteran MP told media persons after the meeting",
+    "link": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
+    "time": "2026-12-09T02:50:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Former NCP(SP) spokesperson Anish Gawande joins CJP, announces ‘project 850",
-    "summary": "Anish Gawande had shared his resignation letter on social media on Monday, following a string of resignations from the NCP(SP) since December 1",
-    "link": "https://www.thehindu.com/news/national/former-ncpsp-spokesperson-anish-gawande-joins-cjp/article71791583.ece",
-    "time": "2026-12-08T21:36:24+05:30",
+    "headline": "Actor Imran Khan should be directed to ‘leave India’, apology not enough: BJP leader",
+    "summary": "Mr. Satam’s remarks came a day after the Bombay High Court extended interim protection to Mr. Khan against the Leave India Notice (LIN) issued by the Foreigners Regional Registration Office (FRRO)",
+    "link": "https://www.thehindu.com/news/national/maharashtra/actor-imran-khan-should-be-directed-to-leave-india-apology-not-enough-bjp-leader/article71790203.ece",
+    "time": "2026-12-09T02:33:08+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "What's next for the family of Liang Jie Cai, who was slain in the subway",
+    "summary": "NPR's Ailsa Chang talks with Jennifer Wu, an attorney for the family of Liang Jie Cai, the man who was fatally beaten in the New York City subway.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6069487/whats-next-for-the-family-of-liang-jie-cai-who-was-slain-in-the-subway",
+    "time": "2026-12-08T16:10:33-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+    "summary": "This year's Arctic Report Card finds climate change continues to warm the region faster than the rest of the planet. The scientific community rallied to finish the report after it lost federal funding.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+    "time": "2026-12-08T14:00:00-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
     "summary": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
@@ -335,13 +349,6 @@
     "source": "NPR"
    },
    {
-    "headline": "Inside one company's plans to mass-produce nuclear power",
-    "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
-    "time": "2026-12-08T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
     "headline": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
     "summary": "Most economists and demographers are warning that U.S. population declines will have severe consequences. The Trump administration is hailing it as a win.",
     "link": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline",
@@ -349,61 +356,54 @@
     "source": "NPR"
    },
    {
-    "headline": "Morning news brief",
-    "summary": "Trump administration plans to use TikTok settlement to fund D.C. arch, SCOTUS to hear case concerning voter registration lists, Paul Anka, David Foster and more celebrated at Kennedy Center Honors.",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6064815/morning-news-brief",
-    "time": "2026-12-08T04:46:02-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "With increased food costs and SNAP cuts, food banks see rise in demand",
-    "summary": "The winter holidays are the busiest time for the nation's food banks. With millions losing their federal food benefits and the cost of food going up, the demand in Montana is even greater.",
-    "link": "https://www.npr.org/2026/12/08/nx-s1-6051373/with-increased-food-costs-and-snap-cuts-food-banks-see-rise-in-demand",
-    "time": "2026-12-08T04:44:40-05:00",
+    "headline": "Inside one company's plans to mass-produce nuclear power",
+    "summary": "Austin-based Aalo Atomics hopes to begin cranking out nuclear plants in a matter of years.",
+    "link": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump",
+    "time": "2026-12-08T05:00:00-05:00",
     "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+    "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko",
+    "time": "2026-12-08T23:10:52+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Alexandria Ocasio-Cortez to run for Senate in 2028",
     "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-    "time": "2026-12-08T15:59:24+00:00",
+    "time": "2026-12-08T19:31:06+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "French right-winger Lisnard shakes up presidential race and challenges front-runners",
-    "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
-    "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go",
-    "time": "2026-12-08T15:16:32+00:00",
+    "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
+    "summary": "Best known for his acclaimed comic book series, including Sin City and 300, Miller died from a cardiovascular-related condition, his family said in a statement.",
+    "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo",
+    "time": "2026-12-08T19:15:56+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Far right takes power in German state for first time since World War Two",
-    "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-    "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o",
-    "time": "2026-12-08T15:00:06+00:00",
+    "headline": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+    "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo",
+    "time": "2026-12-08T18:58:15+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
-    "summary": "Liang, a chef and Chinese immigrant, was on his way home from work when he was attacked on the subway.",
-    "link": "https://www.bbc.co.uk/news/articles/cm36grdj5wd5o",
-    "time": "2026-12-08T12:34:08+00:00",
+    "headline": "World on borrowed time with AI safety, Microsoft warns",
+    "summary": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+    "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o",
+    "time": "2026-12-08T17:47:05+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
-    "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo",
-    "time": "2026-12-08T12:18:11+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-    "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-    "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo",
-    "time": "2026-12-08T11:35:44+00:00",
+    "headline": "Estonia questions whether Nato ready to fend off Russian threat by 2030",
+    "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po",
+    "time": "2026-12-08T17:18:43+00:00",
     "source": "BBC News"
    }
   ]
