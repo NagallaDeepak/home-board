@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T04:25:40.103803+00:00",
+ "updatedAt": "2026-12-12T19:57:32.655199+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.5,
-    "feels": 25.6,
-    "hum": 80,
-    "wind": 5.6,
+    "t": 45.5,
+    "feels": 37.8,
+    "hum": 52,
+    "wind": 8.1,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-11",
-     "hi": 44.8,
-     "lo": 31.2,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 22.1
-    },
-    {
      "date": "2026-12-12",
-     "hi": 45.5,
+     "hi": 46.9,
      "lo": 31.5,
-     "code": 1,
+     "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 22.1
+     "gustMph": 23.5
     },
     {
      "date": "2026-12-13",
-     "hi": 50.3,
+     "hi": 50.1,
      "lo": 31.2,
      "code": 3,
-     "rain": 2,
+     "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 30.9
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-14",
-     "hi": 60.2,
-     "lo": 46.9,
-     "code": 80,
+     "hi": 60.0,
+     "lo": 41.1,
+     "code": 81,
      "rain": 98,
-     "rainMm": 9.8,
-     "gustMph": 66.9
+     "rainMm": 7.8,
+     "gustMph": 63.8
     },
     {
      "date": "2026-12-15",
      "hi": 61.6,
-     "lo": 50.0,
+     "lo": 51.1,
      "code": 61,
      "rain": 98,
-     "rainMm": 3.8,
-     "gustMph": 66.2
+     "rainMm": 6.3,
+     "gustMph": 60.6
+    },
+    {
+     "date": "2026-12-16",
+     "hi": 51.1,
+     "lo": 35.5,
+     "code": 71,
+     "rain": 46,
+     "rainMm": 4.9,
+     "gustMph": 21.5
     }
    ],
-   "alert": null
+   "alert": "Mon: wind gusts up to 64 mph"
   },
   {
    "id": "hyderabad",
@@ -69,39 +69,30 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 26.3,
-    "feels": 26.4,
-    "hum": 42,
-    "wind": 2.4,
+    "t": 22.3,
+    "feels": 24.4,
+    "hum": 77,
+    "wind": 3.4,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-12",
-     "hi": 31.3,
-     "lo": 19.5,
-     "code": 1,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 14.1
-    },
-    {
      "date": "2026-12-13",
-     "hi": 32.3,
-     "lo": 19.2,
-     "code": 1,
+     "hi": 32.2,
+     "lo": 19.7,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-14",
-     "hi": 32.1,
+     "hi": 32.2,
      "lo": 20.3,
-     "code": 2,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 14.1
     },
     {
      "date": "2026-12-15",
@@ -110,16 +101,25 @@
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.7
+     "gustMph": 20.8
     },
     {
      "date": "2026-12-16",
-     "hi": 30.2,
-     "lo": 20.5,
-     "code": 1,
+     "hi": 30.3,
+     "lo": 20.3,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 19.2
+    },
+    {
+     "date": "2026-12-17",
+     "hi": 31.4,
+     "lo": 20.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 21.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 26.4,
-    "feels": 30.1,
-    "hum": 71,
-    "wind": 2.6,
+    "t": 22.8,
+    "feels": 26.9,
+    "hum": 92,
+    "wind": 1.8,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-12",
-     "hi": 31.4,
-     "lo": 21.1,
+     "date": "2026-12-13",
+     "hi": 31.7,
+     "lo": 21.0,
      "code": 45,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 17.0
     },
     {
-     "date": "2026-12-13",
-     "hi": 31.5,
-     "lo": 20.4,
-     "code": 45,
+     "date": "2026-12-14",
+     "hi": 32.4,
+     "lo": 20.6,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 14.8
     },
     {
-     "date": "2026-12-14",
-     "hi": 32.7,
-     "lo": 21.1,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.9
-    },
-    {
      "date": "2026-12-15",
-     "hi": 32.5,
-     "lo": 22.5,
-     "code": 51,
+     "hi": 32.6,
+     "lo": 22.4,
+     "code": 3,
      "rain": 2,
-     "rainMm": 0.2,
-     "gustMph": 15.4
+     "rainMm": 0.0,
+     "gustMph": 19.0
     },
     {
      "date": "2026-12-16",
-     "hi": 32.0,
-     "lo": 22.7,
-     "code": 2,
+     "hi": 32.2,
+     "lo": 22.6,
+     "code": 3,
+     "rain": 4,
+     "rainMm": 0.0,
+     "gustMph": 15.7
+    },
+    {
+     "date": "2026-12-17",
+     "hi": 32.8,
+     "lo": 22.5,
+     "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 19.9
     }
    ],
    "alert": null
@@ -189,137 +189,158 @@
  "news": {
   "andhra": [
    {
-    "headline": "A.P. govt. committed to promoting handicrafts, supporting artisans, says Minister",
-    "summary": "770 artisans will receive skill development training and modern tool kits, says Savitha, adding that Lepakshi is expanding marketing network, with an annual sales target of ₹100 crore",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-committed-to-promoting-handicrafts-supporting-artisans-says-minister/article71804898.ece",
-    "time": "2026-12-12T00:38:38+05:30",
+    "headline": "No protocol darshan at Vijayawada Kanaka Durga temple during Bhavani Deeksha relinquishment",
+    "summary": "Free darshan will be provided to all Bhavani devotees from December 30, says temple Trust Board chairman Borra Radhakrishna",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/no-protocol-darshan-at-vijayawada-kanaka-durga-temple-during-bhavani-deeksha-relinquishment/article71808492.ece",
+    "time": "2026-12-12T23:36:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Experts urge students to pursue careers in chemistry",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/experts-urge-students-to-pursue-careers-in-chemistry/article71803998.ece",
-    "time": "2026-12-11T23:41:45+05:30",
+    "headline": "Andhra Pradesh DGP distributes equipment worth ₹71.15 crore to police stations",
+    "summary": "The equipment will help strengthen surveillance at police stations, enhance staff performance, and accelerate the detection and investigation of crimes, says Harish Kumar Gupta",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dgp-distributes-equipment-worth-7115-crore-to-police-stations/article71808612.ece",
+    "time": "2026-12-12T23:36:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Foundation laid for four new IR police battalions in A.P.",
+    "headline": "Students showcase talent, entrepreneurial skills in FETE 2K26",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/foundation-laid-for-four-new-ir-police-battalions-in-ap/article71804944.ece",
-    "time": "2026-12-11T23:18:59+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/students-showcase-talent-entrepreneurial-skills-in-fete-2k26/article71808615.ece",
+    "time": "2026-12-12T23:17:33+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Goddess Padmavathi rides Sarvabhoopala Vahanam on sixth day of Karthika Brahmotsavams",
+    "headline": "2,53,933 cases settled in National Lok Adalat conducted across A.P.",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/goddess-padmavathi-rides-sarvabhoopala-vahanam-on-sixth-day-of-karthika-brahmotsavams/article71804727.ece",
-    "time": "2026-12-11T22:41:33+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/253933-cases-settled-in-national-lok-adalat-conducted-across-ap/article71808406.ece",
+    "time": "2026-12-12T23:12:51+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "RSASTF seizes 10 redsanders logs at Khajipet in Kadapa district",
+    "headline": "Leopard found dead near railway track in Markapuram district",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rsastf-seizes-10-redsanders-logs-at-khajipet-in-kadapa-district/article71804873.ece",
-    "time": "2026-12-11T22:17:56+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-found-dead-near-railway-track-in-markapuram-district/article71808710.ece",
+    "time": "2026-12-12T22:49:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Headmaster suspended over alleged inappropriate advances",
+    "headline": "Acupuncture holds distinct place in modern medical field, says TG Irrigation Minister",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/headmaster-suspended-over-alleged-inappropriate-advances/article71804872.ece",
-    "time": "2026-12-11T22:11:07+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/acupunctur-holds-distinct-place-in-modern-medical-field-says-tg-irrigation-minister/article71808408.ece",
+    "time": "2026-12-12T22:25:01+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Haryana issues advisory on Nipah virus; death of three Sirsa residents under scrutiny",
-    "summary": "According to Sirsa District Civil Surgeon Dr Pawan Kumar, three Sirsa residents and their other companions were travelling home from Kagaznagar in Telangana on the Jaipur Express; No Nipah infection has been confirmed…",
-    "link": "https://www.thehindu.com/news/national/haryana/haryana-issues-advisory-on-nipah-virus-death-of-sirsa-residents-under-scrutiny/article71805746.ece",
-    "time": "2026-12-12T07:37:13+05:30",
+    "headline": "Expedite Uppal flyover work: Telangana CM Revanth",
+    "summary": "The Chief Minister also asked officials to examine the possibility of extending the deadline for the Layout Regularisation Scheme (LRS)",
+    "link": "https://www.thehindu.com/news/national/telangana/expedite-uppal-flyover-work-cm-revanth/article71808566.ece",
+    "time": "2026-12-12T22:36:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "NLAG to stage nine Christmas dramas across its three campuses in Hyderabad",
+    "headline": "Telangana reports seventh Nipah case",
+    "summary": "The latest positive case involves an individual, who has been under institutional quarantine in Karimnagar since December 8",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-reports-seventh-nipah-case/article71808542.ece",
+    "time": "2026-12-12T21:56:16+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Renuka Chowdhury accuses BJP of resorting to political theatrics",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/nlag-to-stage-nine-christmas-dramas-across-its-three-campuses-in-hyderabad/article71805588.ece",
-    "time": "2026-12-11T23:18:23+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/renuka-chowdhury-accuses-bjp-of-resorting-to-political-theatrics/article71808386.ece",
+    "time": "2026-12-12T21:33:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Sridhar Babu counters BRS’ claims on investments, jobs",
+    "headline": "Governor calls for drug-free Telangana",
     "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/sridhar-babu-counters-brs-claims-on-investments-jobs/article71805512.ece",
-    "time": "2026-12-11T22:59:48+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/governor-calls-for-drug-free-telangana/article71808175.ece",
+    "time": "2026-12-12T21:29:31+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Khelo India kicks off",
+    "headline": "Over-speeding accounts for 88% of road accident deaths in Telangana in 2025",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/khelo-india-kicks-off/article71805166.ece",
-    "time": "2026-12-11T22:58:27+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/over-speeding-accounts-for-88-of-road-accident-deaths-in-telangana-in-2025/article71807712.ece",
+    "time": "2026-12-12T21:28:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "HC notices to Hyderabad police over Konatham Dileep writ plea",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/hc-notices-to-hyderabad-police-over-konatham-dileep-writ-plea/article71805385.ece",
-    "time": "2026-12-11T22:53:46+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "CPI(M) cautions against ‘Modimandering’ through delimitation exercise",
-    "summary": "M.A. Baby wonders how the bill was passed without change in number of members",
-    "link": "https://www.thehindu.com/news/national/telangana/cpim-cautions-against-modimandering-through-delimitation-exercise/article71805176.ece",
-    "time": "2026-12-11T22:37:15+05:30",
+    "headline": "Government effects reshuffle of IAS officers in Telangana",
+    "summary": "B. Gopi, Director, Agriculture, has been given FAC of Managing Director, Telangana Dairy Development Cooperative Federation Ltd.",
+    "link": "https://www.thehindu.com/news/national/telangana/government-effects-reshuffle-of-ias-officers/article71807618.ece",
+    "time": "2026-12-12T21:17:05+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "El Niño pushes Telangana farm workers toward rural jobs scheme",
-    "summary": "According to the State government’s data accessed by The Hindu, 6,36,995 wage-seekers were reporting for employment under VB-G RAM G as on December 10, placing Telangana third among States. Tamil Nadu topped the list…",
-    "link": "https://www.thehindu.com/news/national/telangana/el-nino-drives-farm-workers-to-rural-employment-scheme-in-telangana/article71806825.ece",
-    "time": "2026-12-12T09:53:31+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "What next after lapse of Ganga Water Treaty? | Explained",
-    "summary": "Though the agreement is no longer in force, water will not stop flowing to Bangladesh, but India will be free of its treaty commitments that it adhered to for the past three decades",
-    "link": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
-    "time": "2026-12-12T09:28:07+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "PM Modi four-nation tour LIVE: Future of India-Canada partnership 'promising', says Modi at Toronto rally",
-    "summary": "PM Mark Carney was not present, but PM Modi credited his \"visionary leadership\" for the new energy and momentum in bilateral ties",
+    "headline": "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
+    "summary": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome and memorable community programme",
     "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
-    "time": "2026-12-12T09:20:35+05:30",
+    "time": "2026-12-13T00:58:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Hurling of stones at house in Delhi's Punjabi Camp leaves several injured; one critical",
-    "summary": "The incident took place under the jurisdiction of Mahindra Park police station in the intervening night of Friday December 11 and December 12",
-    "link": "https://www.thehindu.com/news/cities/Delhi/stone-hurling-at-house-in-delhis-punjabi-camp-several-injured/article71806822.ece",
-    "time": "2026-12-12T09:16:07+05:30",
+    "headline": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece",
+    "time": "2026-12-13T00:57:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Religious prayers cannot obstruct public roads: Maharashtra Human Rights Commission",
-    "summary": "Commission recommends that police and civic authorities prevent unauthorised road blockages for religious prayers outside a mosque in Malad; says freedom of religion is subject to the fundamental rights of other citizens",
-    "link": "https://www.thehindu.com/news/national/maharashtra/religious-prayers-cannot-obstruct-public-roads-maharashtra-human-rights-commission/article71805669.ece",
-    "time": "2026-12-12T08:56:05+05:30",
+    "headline": "Journalism should leverage AI amid massive changes in news consumption patterns: Experts",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/journalism-should-leverage-ai-amid-massive-changes-in-news-consumption-patterns-experts/article71808285.ece",
+    "time": "2026-12-13T00:49:49+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "ED arrests Punjab doctor for turning rehab centres into ₹417 crore drug racket",
-    "summary": "ED has arrested Dr. Amit Bansal, a radiologist by qualification, for his alleged involvement in generating and laundering proceeds of crime through the illegal sale of Buprenorphine-Naloxone (BNX) tablets",
-    "link": "https://www.thehindu.com/news/national/ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-crore-drug-racket/article71806787.ece",
-    "time": "2026-12-12T08:26:56+05:30",
+    "headline": "Madras HC orders CB-CID probe into registration of 180 bogus sale deeds for Tamil Nadu Housing Board properties",
+    "summary": "Justice N. Anand Venkatesh expresses shock over so many fraudulent sale deeds having been registered in the names of impostors between 2005 and 2025",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus-sale-deeds-for-tamil-nadu-housing-board-properties/article71807875.ece",
+    "time": "2026-12-13T00:47:47+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Withdraw construction ban around Pallikaranai marshland, say residents",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/chennai/tn-government-must-intervene-say-sholinganallur-residents-demand-removal-of-construction-restrictions-around-pallikaranai-wetland/article71807519.ece",
+    "time": "2026-12-13T00:45:02+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Bengaluru South Police launch free CCTV monitoring service for locked houses",
+    "summary": "Bengaluru South Superintendent of Police (SP) Rohan Jagadeesh said residents can avail themselves of the service by submitting a request at their nearest police station, specifying the number of days they will be away.",
+    "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-south-police-launch-free-cctv-monitoring-service-for-locked-houses/article71808532.ece",
+    "time": "2026-12-13T00:40:51+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway",
+    "summary": "Community groups across the country will hold a 42-second moment of silence for 42-year-old Liang Jie Cai, known as Jacky. The call to action follows a nationwide outcry surrounding the Chinese immigrant's death.",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+    "time": "2026-12-12T13:21:24-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+    "summary": "A shooting at a mosque in Milwaukee, Wisconsin Friday was a targeted attack according to police. Police say the alleged shooter was killed by someone at the scene.",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+    "time": "2026-12-12T07:40:44-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Kentucky farmers face another crop shift after hemp falls short of replacing tobacco",
+    "summary": "In Kentucky, where hemp was pitched as crop to replace tobacco, farmers are faced with another change in crops.",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6070970/kentucky-farmers-face-another-crop-shift-after-hemp-falls-short-of-replacing-tobacco",
+    "time": "2026-12-12T07:40:34-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Police came to their house 55 times. No crime had been committed there.",
     "summary": "Patrick Tomlinson and his wife, Niki Robinson, were swatted — when police show up, armed, due to a fake call alleging a crime — 55 times in three years, as part of an online harassment campaign.",
@@ -340,70 +361,49 @@
     "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
     "time": "2026-12-11T12:55:20-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Hundreds of immigrants join in detention center hunger strikes",
-    "summary": "Hundreds of people in at least eight ICE detention centers across the country have participated in hunger strikes since the end of November, according to detainees' families and immigrant rights activists.",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6072151/ice-detention-hunger-strikes",
-    "time": "2026-12-11T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-    "summary": "Plus: AOC, John Wayne, a black sheep and a press secretary!",
-    "link": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-    "time": "2026-12-11T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "A federal THC ban is a buzzkill for customers and businesses",
-    "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
-    "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
-    "time": "2026-12-11T05:00:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "Serbia explosion survivors describe waking to screams and blasts rocking homes",
+    "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+    "link": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o",
+    "time": "2026-12-12T19:36:43+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Belgium's prime minister resigns after failed budget negotiations",
+    "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+    "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o",
+    "time": "2026-12-12T19:03:04+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Senate passes funding bill to avert US government shutdown",
-    "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+    "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
     "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
-    "time": "2026-12-12T03:54:14+00:00",
+    "time": "2026-12-12T18:35:31+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+    "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+    "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o",
+    "time": "2026-12-12T18:15:40+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+    "summary": "A massive blast at a Serbian explosives factory has killed 11 people and injured nearly 1,800 others, Serbia's PM says.",
+    "link": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo",
+    "time": "2026-12-12T17:59:21+00:00",
     "source": "BBC News"
    },
    {
     "headline": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
     "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
     "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-    "time": "2026-12-12T01:25:30+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
-    "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
-    "time": "2026-12-11T22:21:56+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-    "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go",
-    "time": "2026-12-11T22:08:16+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "summary": "The security researcher at the centre of the breach says he exposed flaws in six countries' immigration systems allowing him to access millions of passports and visas.",
-    "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-    "time": "2026-12-11T20:56:01+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Eritreans flee to the mountains as military call-up intensifies",
-    "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-    "link": "https://www.bbc.co.uk/news/articles/cm894225d17zo",
-    "time": "2026-12-11T18:56:18+00:00",
+    "time": "2026-12-12T14:21:38+00:00",
     "source": "BBC News"
    }
   ]
