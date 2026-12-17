@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T23:20:09.001458+00:00",
+ "updatedAt": "2026-12-17T03:25:24.972739+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 37.1,
-    "feels": 25.9,
-    "hum": 91,
+    "t": 32.3,
+    "feels": 19.7,
+    "hum": 73,
     "wind": 18.4,
-    "code": 53
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-16",
      "hi": 59.2,
-     "lo": 32.0,
+     "lo": 32.2,
      "code": 73,
      "rain": 84,
-     "rainMm": 18.3,
-     "gustMph": 43.0
+     "rainMm": 16.7,
+     "gustMph": 48.8
     },
     {
      "date": "2026-12-17",
      "hi": 40.5,
-     "lo": 31.7,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 37.8
-    },
-    {
-     "date": "2026-12-18",
-     "hi": 46.9,
-     "lo": 32.1,
-     "code": 3,
-     "rain": 9,
-     "rainMm": 0.0,
-     "gustMph": 25.7
-    },
-    {
-     "date": "2026-12-19",
-     "hi": 42.0,
-     "lo": 34.2,
+     "lo": 31.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 24.8
+     "gustMph": 38.0
     },
     {
-     "date": "2026-12-20",
-     "hi": 42.0,
-     "lo": 33.8,
+     "date": "2026-12-18",
+     "hi": 43.1,
+     "lo": 31.9,
      "code": 3,
      "rain": 9,
      "rainMm": 0.0,
-     "gustMph": 24.8
+     "gustMph": 23.9
+    },
+    {
+     "date": "2026-12-19",
+     "hi": 41.6,
+     "lo": 34.6,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 22.1
+    },
+    {
+     "date": "2026-12-20",
+     "hi": 37.7,
+     "lo": 33.6,
+     "code": 3,
+     "rain": 9,
+     "rainMm": 0.0,
+     "gustMph": 28.2
     }
    ],
-   "alert": "Wed: wind gusts up to 43 mph"
+   "alert": "Wed: wind gusts up to 49 mph"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.1,
-    "feels": 22.8,
-    "hum": 80,
-    "wind": 4.1,
+    "t": 22.7,
+    "feels": 25.2,
+    "hum": 79,
+    "wind": 3.3,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-17",
-     "hi": 31.6,
-     "lo": 20.4,
+     "hi": 31.1,
+     "lo": 20.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 17.0
     },
     {
      "date": "2026-12-18",
-     "hi": 31.8,
-     "lo": 21.2,
+     "hi": 31.7,
+     "lo": 21.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.3
+     "gustMph": 14.3
     },
     {
      "date": "2026-12-19",
-     "hi": 30.2,
-     "lo": 21.2,
+     "hi": 29.7,
+     "lo": 21.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.2
     },
     {
      "date": "2026-12-20",
-     "hi": 29.4,
-     "lo": 20.1,
+     "hi": 29.5,
+     "lo": 19.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 13.9
     },
     {
      "date": "2026-12-21",
-     "hi": 30.0,
-     "lo": 19.3,
+     "hi": 29.7,
+     "lo": 19.5,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 14.8
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.1,
-    "feels": 27.1,
-    "hum": 91,
-    "wind": 2.7,
+    "t": 25.4,
+    "feels": 28.9,
+    "hum": 80,
+    "wind": 4.8,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-17",
-     "hi": 31.9,
-     "lo": 22.5,
+     "hi": 31.7,
+     "lo": 22.2,
      "code": 51,
-     "rain": 0,
-     "rainMm": 0.5,
-     "gustMph": 21.3
+     "rain": 2,
+     "rainMm": 0.3,
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-18",
-     "hi": 31.5,
-     "lo": 21.6,
-     "code": 3,
+     "hi": 31.8,
+     "lo": 21.9,
+     "code": 51,
      "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 13.4
+     "rainMm": 0.1,
+     "gustMph": 18.8
     },
     {
      "date": "2026-12-19",
      "hi": 31.4,
-     "lo": 21.8,
+     "lo": 21.9,
      "code": 3,
-     "rain": 4,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-20",
-     "hi": 31.3,
-     "lo": 22.9,
+     "hi": 30.6,
+     "lo": 22.4,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 10.7
+     "gustMph": 11.0
     },
     {
      "date": "2026-12-21",
-     "hi": 31.2,
-     "lo": 21.6,
+     "hi": 30.7,
+     "lo": 21.8,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 12.3
+     "gustMph": 10.3
     }
    ],
    "alert": null
@@ -277,45 +277,45 @@
   ],
   "india": [
    {
-    "headline": "Expulsion of 2 inductees within 24 hours exposes discord in Haryana BJP",
-    "summary": "Showing the door to leaders welcomed by the CM raises questions over who calls the shots in the party unit; State BJP president constitutes two panels in a bid to streamline the induction process",
-    "link": "https://www.thehindu.com/news/national/haryana/expulsion-of-2-inductees-within-24-hours-exposes-discord-in-haryana-bjp/article71823480.ece",
-    "time": "2026-12-17T04:13:58+05:30",
+    "headline": "Bengal mine explosion LIVE: Mine manager Rakesh Garai arrested; PM announces ex-gratia of ₹2 lakh for kin of deceased, ₹50,000 for injured",
+    "summary": "17 bodies have been rescued so far, with the death toll reaching 18, and about 40 mine workers remain missing",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+    "time": "2026-12-17T08:28:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "India’s largest drug use survey to begin by January 2027; poll-bound States to be covered later",
-    "summary": "Union government plans to scale up addiction treatment facilities by more than five-fold over the next three years",
-    "link": "https://www.thehindu.com/news/national/indias-largest-drug-use-survey-to-begin-by-january-2027-poll-bound-states-to-be-covered-later/article71822602.ece",
-    "time": "2026-12-17T04:12:42+05:30",
+    "headline": "Four FIRs registered over violence during tribal protest, vandalism at Chhattisgarh Assembly",
+    "summary": "The police, however, have not disclosed the number or identities of those named in the four FIRs",
+    "link": "https://www.thehindu.com/news/national/chhattisgarh/four-firs-registered-over-violence-during-tribal-protest-vandalism-at-chhattisgarh-assembly/article71825466.ece",
+    "time": "2026-12-17T08:25:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "PM Modi four-nation tour HIGHLIGHTS: ‘A historic turning point’ in India-EU relations, says PM as FTA is signed",
-    "summary": "The India-EU FTA, which was described by European Commission President Ursula von der Leyen as the “mother of all deals”, will bring together about two billion people and a quarter of global GDP",
-    "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-    "time": "2026-12-17T04:09:31+05:30",
+    "headline": "Supreme Court extends deadline for Maharashtra local body elections to April 30, 2027",
+    "summary": "A three-judge Bench headed by Chief Justice of India Surya Kant said the extension would be final one even as Solicitor General Tushar Mehta, for the Maharashtra government, initially proposed a “realistic” extension…",
+    "link": "https://www.thehindu.com/news/national/supreme-court-asks-maharashtra-to-complete-local-body-polls-by-april-30-next-year/article71823384.ece",
+    "time": "2026-12-17T08:17:42+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "The Hindu Sustainability Dialogues ends with call to make education equitable and accessible",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/chennai/the-hindu-sustainability-dialogues-ends-with-call-to-make-education-equitable-and-accessible/article71822674.ece",
-    "time": "2026-12-17T04:00:51+05:30",
+    "headline": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
+    "summary": "On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava…",
+    "link": "https://www.thehindu.com/news/cities/bangalore/tunnel-roads-peripheral-ring-road-make-headway-despite-criticism/article71823827.ece",
+    "time": "2026-12-17T08:09:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Panellists stress need for practical, hands-on contextual learning with a futuristic approach",
-    "summary": "It’s high time the school education system in India is changed, they say at a The Hindu Sustainability Dialogues 2026 in Chennai",
-    "link": "https://www.thehindu.com/news/cities/chennai/panellists-stress-need-for-practical-hands-on-contextual-learning-with-a-futuristic-approach/article71822926.ece",
-    "time": "2026-12-17T03:57:37+05:30",
+    "headline": "India condemns ‘accidental’ Israeli strike on UN post in Syria; three Nepalese personnel killed",
+    "summary": "Respecting the sanctity and inviolability of UN promises and personnel is fundamental for international peace and security, the MEA's statement said without mentioning Israel",
+    "link": "https://www.thehindu.com/news/national/india-condemns-accidental-israeli-strike-on-un-post-in-syria-three-nepalese-personnel-killed/article71825420.ece",
+    "time": "2026-12-17T07:57:17+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Integration of direct instruction, review and movement needed while teaching inclusive classroom, says expert",
-    "summary": "Vasudha Prakash was speaking at a fireside chat on ‘Beyond the classroom: empowering every child, enabling every dream’, at The Hindu Sustainability Dialogues 2026",
-    "link": "https://www.thehindu.com/news/cities/chennai/integration-of-direct-instruction-review-and-movement-needed-while-teaching-inclusive-classroom-says-expert/article71822358.ece",
-    "time": "2026-12-17T03:53:16+05:30",
+    "headline": "West Bengal mine blast: PM Modi condoles loss of lives, announces ex gratia",
+    "summary": "With 17 bodies recovered from the Chinakuri Colliery No. 3, the death toll in Asansol's Chinakuri mine blast reached 18 on December 16, 2026, with about 40 mine workers remaining missing",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-mine-blast-pm-modi-condoles-loss-of-lives-announces-ex-gratia/article71825423.ece",
+    "time": "2026-12-17T07:55:49+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Latvian security guard jailed for spying for Russia",
-    "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-    "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo",
-    "time": "2026-12-16T22:15:30+00:00",
+    "headline": "Two catchy songs, one familiar tune and a $10m dispute",
+    "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
+    "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no",
+    "time": "2026-12-17T01:51:07+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US Supreme Court to review E Jean Carroll judgement against Trump",
-    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo",
-    "time": "2026-12-16T21:50:42+00:00",
+    "headline": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+    "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
+    "link": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko",
+    "time": "2026-12-17T01:42:43+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "BBC Verify breaks down CCTV footage showing moments before deadly New York subway attack",
-    "summary": "Newly released footage played in court shows the build up to the killing of Liang Jie Cai last month.",
-    "link": "https://www.bbc.co.uk/news/videos/cmze74wwx2y3o",
-    "time": "2026-12-16T21:30:21+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-    "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-    "link": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o",
-    "time": "2026-12-16T21:19:43+00:00",
+    "headline": "Young Africans hired to play video games for Chinese players",
+    "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+    "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o",
+    "time": "2026-12-17T01:28:36+00:00",
     "source": "BBC News"
    },
    {
     "headline": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
     "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
     "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
-    "time": "2026-12-16T20:46:34+00:00",
+    "time": "2026-12-17T01:00:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
-    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
-    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no",
-    "time": "2026-12-16T19:26:16+00:00",
+    "headline": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+    "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
+    "link": "https://www.bbc.co.uk/news/articles/cq98xz602kepo",
+    "time": "2026-12-17T00:59:09+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+    "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+    "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+    "time": "2026-12-17T00:30:57+00:00",
     "source": "BBC News"
    }
   ]
