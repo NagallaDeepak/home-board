@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T10:19:07.430747+00:00",
+ "updatedAt": "2026-12-17T16:47:51.745876+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,17 +8,17 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.1,
-    "feels": 23.4,
-    "hum": 72,
-    "wind": 9.0,
+    "t": 38.0,
+    "feels": 30.2,
+    "hum": 62,
+    "wind": 7.4,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-17",
-     "hi": 40.8,
-     "lo": 32.0,
+     "hi": 39.8,
+     "lo": 31.6,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
@@ -26,39 +26,39 @@
     },
     {
      "date": "2026-12-18",
-     "hi": 42.8,
-     "lo": 32.0,
+     "hi": 42.0,
+     "lo": 31.9,
      "code": 3,
-     "rain": 2,
+     "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 17.6
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-19",
-     "hi": 41.2,
-     "lo": 34.5,
+     "hi": 40.9,
+     "lo": 32.3,
      "code": 3,
-     "rain": 1,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 22.4
+     "gustMph": 26.4
     },
     {
      "date": "2026-12-20",
-     "hi": 41.1,
-     "lo": 33.6,
-     "code": 3,
-     "rain": 11,
-     "rainMm": 0.0,
-     "gustMph": 23.9
+     "hi": 41.5,
+     "lo": 32.5,
+     "code": 71,
+     "rain": 4,
+     "rainMm": 0.1,
+     "gustMph": 25.5
     },
     {
      "date": "2026-12-21",
-     "hi": 46.4,
-     "lo": 36.7,
+     "hi": 45.7,
+     "lo": 37.1,
      "code": 3,
-     "rain": 11,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 24.4
+     "gustMph": 25.3
     }
    ],
    "alert": "Thu: wind gusts up to 44 mph"
@@ -69,21 +69,21 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 30.9,
-    "feels": 31.2,
-    "hum": 33,
-    "wind": 1.9,
+    "t": 24.5,
+    "feels": 26.1,
+    "hum": 64,
+    "wind": 4.3,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-17",
-     "hi": 31.0,
+     "hi": 30.8,
      "lo": 19.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 15.2
     },
     {
      "date": "2026-12-18",
@@ -96,30 +96,30 @@
     },
     {
      "date": "2026-12-19",
-     "hi": 29.8,
-     "lo": 21.1,
+     "hi": 30.0,
+     "lo": 21.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-20",
-     "hi": 29.2,
-     "lo": 19.7,
+     "hi": 29.0,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.9
+     "gustMph": 13.6
     },
     {
      "date": "2026-12-21",
-     "hi": 30.1,
-     "lo": 19.1,
+     "hi": 29.6,
+     "lo": 19.4,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 14.1
     }
    ],
    "alert": null
@@ -130,55 +130,55 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 31.5,
-    "feels": 33.8,
-    "hum": 43,
-    "wind": 1.4,
+    "t": 24.6,
+    "feels": 28.5,
+    "hum": 83,
+    "wind": 3.2,
     "code": 2
    },
    "days": [
     {
      "date": "2026-12-17",
-     "hi": 31.8,
+     "hi": 31.7,
      "lo": 21.9,
-     "code": 51,
-     "rain": 2,
-     "rainMm": 0.3,
-     "gustMph": 22.4
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.4
     },
     {
      "date": "2026-12-18",
-     "hi": 31.6,
-     "lo": 21.5,
+     "hi": 31.7,
+     "lo": 21.6,
      "code": 45,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 18.8
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-19",
-     "hi": 30.9,
+     "hi": 31.5,
+     "lo": 22.2,
+     "code": 3,
+     "rain": 2,
+     "rainMm": 0.0,
+     "gustMph": 17.7
+    },
+    {
+     "date": "2026-12-20",
+     "hi": 31.5,
      "lo": 22.1,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 16.6
-    },
-    {
-     "date": "2026-12-20",
-     "hi": 31.3,
-     "lo": 21.9,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 12.3
+     "gustMph": 12.1
     },
     {
      "date": "2026-12-21",
-     "hi": 30.7,
-     "lo": 21.8,
+     "hi": 31.2,
+     "lo": 22.0,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 11.6
     }
@@ -189,149 +189,156 @@
  "news": {
   "andhra": [
    {
-    "headline": "Dhanur Masam observances at Tirumala to run until January 14",
-    "summary": "Priests recite one of the 30 verses of Tiruppavai each day in praise of Lord Venkateswara",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/dhanur-masam-observances-at-tirumala-to-run-until-january-14/article71824163.ece",
-    "time": "2026-12-17T12:05:22+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "ASHA workers on ₹10,000 a month seek higher pay in Andhra Pradesh",
-    "summary": "Workers who have served for 20 years are paid only ₹10,000 a month, the union says",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/asha-workers-on-10000-a-month-seek-higher-pay-in-andhra-pradesh/article71823665.ece",
-    "time": "2026-12-17T11:54:10+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Health Secretary asks Collectors to bring down 52.2% caesarean rate in Andhra Pradesh",
-    "summary": "Caesarean sections make up 52.2% of all deliveries in the State and 67% in private hospitals",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-secretary-asks-collectors-to-bring-down-522-caesarean-rate-in-andhra-pradesh/article71823478.ece",
-    "time": "2026-12-17T11:40:33+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Inquiry launched into unauthorised kidney transplant at city hospital in Visakhapatnam",
+    "headline": "Sarpanches have key role in transforming rural areas: ZP chairperson",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/inquiry-launched-into-unauthorised-kidney-transplant-at-city-hospital-in-visakhapatnam/article71824007.ece",
-    "time": "2026-12-17T00:19:40+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sarpanches-have-key-role-in-transforming-rural-areas-zp-chairperson/article71827682.ece",
+    "time": "2026-12-17T21:56:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "APSRTC outsourced employees, on-call drivers threaten strike from January 11, 2027",
-    "summary": "APSRTC Outsourcing Employees’ Union submits strike notice and memorandum to the APSRTC Joint Managing Director M. Siva Prasad, outlining the 19 demands.",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-outsourced-employees-on-call-drivers-threaten-strike-from-january-11-2027/article71824116.ece",
-    "time": "2026-12-16T23:53:13+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Andhra Pradesh govt. explores ways to increase Floor Space Index in Amaravati",
+    "headline": "Ganta pushes for better infrastructure in government schools",
     "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Vijayawada/andhra-pradesh-govt-explores-ways-to-increase-floor-space-index-in-amaravati/article71823594.ece",
-    "time": "2026-12-16T23:50:57+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ganta-pushes-for-better-infrastructure-in-government-schools/article71827709.ece",
+    "time": "2026-12-17T21:54:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Congress leader’s 65-km walk to Arasavilli temple for Rahul Gandhi",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/congress-leaders-65-km-walk-to-arasavilli-temple-for-rahul-gandhi/article71827102.ece",
+    "time": "2026-12-17T21:36:35+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Green Hydrogen Live Lab to come up at Amaravati; Green Hydrogen Centre of Excellence at Kakinada",
+    "summary": "MoUs were also signed at the Green Hydrogen Summit for promotion of renewable energy production and utilisation and setting up of a skill academy in this area",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/green-hydrogen-live-lab-to-come-up-at-amaravati-green-hydrogen-centre-of-excellence-at-kakinada/article71827482.ece",
+    "time": "2026-12-17T21:11:06+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "CII-AP welcomes India-EU Free Trade Agreement",
+    "summary": "It as a significant opportunity for the State to expand exports, attract investments and strengthen its integration with global supply chains, it says",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/cii-ap-welcomes-india-eu-free-trade-agreement/article71827612.ece",
+    "time": "2026-12-17T21:07:49+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Amaravati Quantum Valley set to export indigenous systems to U.S., Europe",
+    "summary": "Chief Minister N. Chandrababu Naidu reportedly will flag off the consignments at Quantum Leap on December 21; the event is expected to see a slew of launches related to quantum technology, including an indigenously…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/amaravati-quantum-valley-set-to-export-indigenous-systems-to-us-europe/article71827569.ece",
+    "time": "2026-12-17T21:06:29+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Telangana Ministers ask KTR to come clean on alleged links to fertility centre",
+    "headline": "Hyderabad police seize liquor, gutka and vehicles in searches across three localities",
+    "summary": "Around 250 personnel take part in operation at Rajiv Gandhi Nagar, while joint community contact drives in Noor Colony and Handicapped Colony lead to seizure of Chinese manja and detection of illegal gas refilling",
+    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-police-seize-liquor-gutka-and-vehicles-in-searches-across-three-localities/article71828041.ece",
+    "time": "2026-12-17T22:03:14+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Khelo India archery competitions begin in Khammam, 64 archers, including five from Telangana in action",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-ministers-ask-ktr-to-come-clean-on-alleged-links-to-fertility-centre/article71826552.ece",
-    "time": "2026-12-17T15:34:44+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/khelo-india-archery-competitions-begin-in-khammam-64-archers-including-five-from-telangana-in-action/article71827844.ece",
+    "time": "2026-12-17T21:40:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP demands Telangana Assembly debate on farmers’ woes, water crisis, fee refund and unemployment",
-    "summary": "Students are awaiting fee reimbursement arrears while the unemployed youth had received no fresh job notifications, and the retired employees are struggling to obtain their benefits, says Telangana BJP chief",
-    "link": "https://www.thehindu.com/news/national/telangana/bjp-demands-telangana-assembly-debate-on-farmers-woes-water-crisis-fee-refund-and-unemployment/article71826359.ece",
-    "time": "2026-12-17T15:20:14+05:30",
+    "headline": "Telangana, Maryland explore strategic partnership in key sectors",
+    "summary": "Aruna Miller meets Revanth Reddy; CM to lead high-level delegation to US soon",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-maryland-explore-strategic-partnership-in-key-sectors/article71828184.ece",
+    "time": "2026-12-17T21:29:08+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Revanth Government’s year of reform and reckoning",
-    "summary": "2026 will be remembered as a year of ambitious governance, intense political contestation and consequential policy choices for Telangana",
-    "link": "https://www.thehindu.com/news/national/telangana/revanth-governments-year-of-reform-and-reckoning/article71826451.ece",
-    "time": "2026-12-17T14:27:11+05:30",
+    "headline": "President visit: Drones, paragliders banned across 20-km radius of Secretariat on Dec. 21",
+    "summary": "Restriction imposed for a day in view of President Droupadi Murmu’s visit to Hyderabad",
+    "link": "https://www.thehindu.com/news/national/telangana/president-visit-drones-paragliders-banned-across-20-km-radius-of-secretariat-on-dec-21/article71827972.ece",
+    "time": "2026-12-17T21:25:54+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana invites suggestions from people on SSC-Intermediate merger draft policy; window open until December 31",
-    "summary": "Telangana’s draft policy on the proposed unified school education system outlines how the merger of school and Intermediate education will roll out across government and private institutions, including existing…",
-    "link": "https://www.thehindu.com/news/national/telangana/draft-policy-on-ssc-intermediate-merger-released-suggestions-to-be-accepted-till-dec-31/article71824033.ece",
-    "time": "2026-12-17T13:53:00+05:30",
+    "headline": "Fresh thinking needed for new challenges, Chief Minister tells AIS officers",
+    "summary": "A. Revanth Reddy cites T.N. Seshan’s electoral reforms as an example; asks All India Services officers to become active partners in nation-building",
+    "link": "https://www.thehindu.com/news/national/telangana/fresh-thinking-needed-for-new-challenges-chief-minister-tells-ais-officers/article71828031.ece",
+    "time": "2026-12-17T21:06:25+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Two workers from Odisha rescued from Telangana brick kiln",
-    "summary": "The workers were promises ₹350 a day wage for loading and unloading. They reported being physically assaulted and forced to work long hours without minimum wages. Medical records documented bruises on both workers",
-    "link": "https://www.thehindu.com/news/national/telangana/two-workers-from-odisha-rescued-from-telangana-brick-kiln/article71826051.ece",
-    "time": "2026-12-17T13:26:57+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana sets up charitable trust to mobilise donations for strengthening govt schools",
-    "summary": "Contributions to the trust will qualify as CSR expenditure under the provisions of the Companies Act for the promotion of education",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-charitable-trust-to-mobilise-donations-for-strengthening-govt-schools/article71822730.ece",
-    "time": "2026-12-17T13:02:37+05:30",
+    "headline": "Waqf land acquisition, spending on welfare keep dept busy",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/waqf-land-acquisition-spending-on-welfare-keep-dept-busy/article71827659.ece",
+    "time": "2026-12-17T20:44:47+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Rajinikanth opens Kolkata International Film Festival; Victor Banerjee honoured",
-    "summary": "The festival opened with the screening of Irish film, 500 Miles by Morgan Matthews; Actor Uttam Kumar will be honoured on his 100th birth anniversary; three of his films are to be screened",
-    "link": "https://www.thehindu.com/news/national/west-bengal/rajinikanth-inaugurates-kolkata-international-film-festival-victor-banerjee-honoured/article71823666.ece",
-    "time": "2026-12-17T15:35:25+05:30",
+    "headline": "Jharkhand Police detain hundreds of students heading to Ranchi for protests",
+    "summary": "Opposition BJP raises the issue on the first day of the winter session of Jharkhand Legislative Assembly; shouting anti-government slogans, BJP MLAs accused Hemant Soren government of harassing students",
+    "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-police-detain-hundreds-of-students-heading-to-ranchi-for-protests/article71827207.ece",
+    "time": "2026-12-17T22:13:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana Ministers ask KTR to come clean on alleged links to fertility centre",
+    "headline": "Welcome ceremony for PM Modi at IGI Airport cancelled due to Bengal mine tragedy",
+    "summary": "The Prime Minister will arrive at the IGI airport on December 18 after a four-nation tour during which India signed trade deals with Canada, the U.S. and EU",
+    "link": "https://www.thehindu.com/news/national/welcome-ceremony-for-pm-modi-at-igi-airport-cancelled-following-bengal-mine-tragedy/article71828348.ece",
+    "time": "2026-12-17T22:13:00+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "B-SMILE invites tenders for white-topping 158 km of roads across Bengaluru",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-ministers-ask-ktr-to-come-clean-on-alleged-links-to-fertility-centre/article71826552.ece",
-    "time": "2026-12-17T15:34:44+05:30",
+    "link": "https://www.thehindu.com/news/cities/bangalore/b-smile-invites-tenders-for-white-topping-158-km-of-roads-across-bengaluru/article71828204.ece",
+    "time": "2026-12-17T22:12:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "India-EU FTA: Why is it called the ‘mother of all deals’?",
-    "summary": "The Free Trade Agreement (FTA) will bring together about two billion people and account for a quarter of global GDP",
-    "link": "https://www.thehindu.com/news/national/india-european-union-free-trade-agreement-why-is-it-called-the-mother-of-all-deals/article71826226.ece",
-    "time": "2026-12-17T15:32:30+05:30",
+    "headline": "SRM School of Law announces 400 scholarships worth ₹3 crore",
+    "summary": "The institute’s diversity scholarships will have 140 students from outside Tamil Nadu and Puducherry",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/srm-school-of-law-announces-400-scholarships-worth-3-crore/article71827828.ece",
+    "time": "2026-12-17T22:10:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "What have environmentalists done to resolve human-animal conflicts, asks Keralam Forest Minister Shibu Baby John",
-    "summary": "In a wide-ranging interview with The Hindu, he lambasts ivory tower conservationists and says the government has a clear strategy and an integrated plan to curb human-animal conflicts. The government is attempting a…",
-    "link": "https://www.thehindu.com/news/national/kerala/what-have-environmentalists-done-to-resolve-human-animal-conflicts-asks-keralam-forest-minister-shibu-baby-john/article71823020.ece",
-    "time": "2026-12-17T15:27:56+05:30",
+    "headline": "Bengal mine explosion LIVE: Officials say three more bodies recovered, death toll rises to 36",
+    "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
+    "time": "2026-12-17T22:07:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "T.N. Forest Minister appears before Erode court in ₹5-crore cheque bounce case",
-    "summary": "Complainant said Mr. Ranjith Kumar borrowed ₹5 crore in cash from him in March to meet election expenses; after winning the polls, he issued a cheque for ₹5 crore, but it was dishonoured twice",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-forest-minister-appears-before-erode-court-in-5-crore-cheque-bounce-case/article71826516.ece",
-    "time": "2026-12-17T15:25:39+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "One held in Jaipur for firing outside Balaji Telefilms’ Mumbai office",
-    "summary": "Two men on a motorcycle opened fire outside the Balaji Telefilms office in suburban Andheri on December 15",
-    "link": "https://www.thehindu.com/news/national/maharashtra/one-held-in-jaipur-for-firing-outside-balaji-telefilms-mumbai-office/article71826456.ece",
-    "time": "2026-12-17T15:22:20+05:30",
+    "headline": "Quarrying, stone crusher operations to stop across Karnataka over OTS notices",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/bangalore/quarrying-stone-crusher-operations-to-stop-across-karnataka-over-ots-notices/article71828198.ece",
+    "time": "2026-12-17T22:04:28+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
+    "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+    "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+    "time": "2026-12-17T11:34:58-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+    "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
+    "time": "2026-12-17T11:00:00-05:00",
+    "source": "NPR"
+   },
+   {
     "headline": "'Walking soccer' keeps athletes on the field into old age",
     "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
     "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
     "time": "2026-12-17T05:06:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "How the head of the federal prison system is trying to fix a staffing crisis",
-    "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
-    "time": "2026-12-17T05:00:00-05:00",
     "source": "NPR"
    },
    {
@@ -342,68 +349,61 @@
     "source": "NPR"
    },
    {
-    "headline": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
-    "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+    "headline": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+    "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
     "time": "2026-12-17T05:00:00-05:00",
     "source": "NPR"
    },
    {
-    "headline": "Justice Department reaches settlement to improve Alabama prisons",
-    "summary": "The Department of Justice says it reached a settlement to improve Alabama prisons, but former inmates are skeptical that change will come.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6073237/justice-department-reaches-settlement-to-improve-alabama-prisons",
-    "time": "2026-12-17T04:22:27-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-    "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-    "time": "2026-12-16T17:38:59-05:00",
+    "headline": "'Due process rights trampled': U.S. deported record number of unaccompanied kids in 2026",
+    "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+    "time": "2026-12-17T05:00:00-05:00",
     "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Nigeria hit by nationwide blackout after power grid collapse",
-    "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
-    "time": "2026-12-17T09:33:39+00:00",
+    "headline": "First ever climate loss and damage funds handed to five countries",
+    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
+    "time": "2026-12-17T16:38:34+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Trump vetoes Epstein files bill minutes before deadline",
-    "summary": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
-    "time": "2026-12-17T09:31:08+00:00",
+    "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+    "time": "2026-12-17T15:55:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-    "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o",
-    "time": "2026-12-17T09:14:43+00:00",
+    "headline": "Sicily to offer €500 a month to stop young people leaving",
+    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+    "time": "2026-12-17T15:54:00+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
-    "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
-    "link": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o",
-    "time": "2026-12-17T07:58:48+00:00",
+    "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+    "time": "2026-12-17T14:55:05+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Watch: Moment Trump's Epstein files veto comes minutes before deadline",
-    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter by the president that was read out to the House of Representatives for ten minutes.",
-    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o",
-    "time": "2026-12-17T07:52:54+00:00",
+    "headline": "Seven missing after fire breaks out on tanker off Djibouti's coast",
+    "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+    "link": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o",
+    "time": "2026-12-17T14:42:20+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-    "time": "2026-12-17T06:22:05+00:00",
+    "headline": "TikTok fined €1.9bn and told to stop 'addictive features'",
+    "summary": "The social media platform said it strongly disagreed with the decision and would be appealing.",
+    "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go",
+    "time": "2026-12-17T14:03:48+00:00",
     "source": "BBC News"
    }
   ]
