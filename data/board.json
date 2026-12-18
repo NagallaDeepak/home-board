@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T00:20:34.350606+00:00",
+ "updatedAt": "2026-12-18T05:44:55.606060+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.8,
-    "feels": 27.2,
-    "hum": 67,
-    "wind": 1.3,
-    "code": 0
+    "t": 30.4,
+    "feels": 24.5,
+    "hum": 89,
+    "wind": 3.3,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-17",
-     "hi": 42.0,
-     "lo": 31.6,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 44.1
-    },
-    {
      "date": "2026-12-18",
-     "hi": 42.7,
-     "lo": 31.7,
+     "hi": 40.6,
+     "lo": 26.7,
      "code": 3,
-     "rain": 2,
+     "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-19",
-     "hi": 40.1,
-     "lo": 32.0,
+     "hi": 37.4,
+     "lo": 31.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 28.2
+     "gustMph": 24.4
     },
     {
      "date": "2026-12-20",
-     "hi": 41.5,
-     "lo": 32.1,
-     "code": 3,
-     "rain": 5,
-     "rainMm": 0.0,
-     "gustMph": 26.2
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 46.4,
-     "lo": 36.9,
+     "hi": 38.1,
+     "lo": 32.5,
      "code": 3,
      "rain": 7,
      "rainMm": 0.0,
-     "gustMph": 33.6
+     "gustMph": 26.8
+    },
+    {
+     "date": "2026-12-21",
+     "hi": 46.0,
+     "lo": 35.6,
+     "code": 3,
+     "rain": 7,
+     "rainMm": 0.0,
+     "gustMph": 32.4
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 43.0,
+     "lo": 33.6,
+     "code": 3,
+     "rain": 1,
+     "rainMm": 0.0,
+     "gustMph": 20.1
     }
    ],
-   "alert": "Thu: wind gusts up to 44 mph"
+   "alert": null
   },
   {
    "id": "hyderabad",
@@ -69,43 +69,34 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.7,
-    "feels": 23.3,
-    "hum": 73,
-    "wind": 3.1,
-    "code": 3
+    "t": 28.6,
+    "feels": 30.7,
+    "hum": 43,
+    "wind": 2.2,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-18",
-     "hi": 31.7,
-     "lo": 21.5,
+     "hi": 31.3,
+     "lo": 21.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 13.6
+     "gustMph": 14.5
     },
     {
      "date": "2026-12-19",
-     "hi": 30.0,
-     "lo": 21.4,
+     "hi": 29.9,
+     "lo": 21.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.7
     },
     {
      "date": "2026-12-20",
-     "hi": 29.5,
-     "lo": 20.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 14.3
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 29.7,
+     "hi": 28.8,
      "lo": 20.0,
      "code": 3,
      "rain": 0,
@@ -113,13 +104,22 @@
      "gustMph": 15.4
     },
     {
-     "date": "2026-12-22",
-     "hi": 27.6,
-     "lo": 19.7,
+     "date": "2026-12-21",
+     "hi": 29.4,
+     "lo": 19.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 14.5
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 28.8,
+     "lo": 19.8,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.4
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.9,
-    "feels": 26.1,
-    "hum": 100,
+    "t": 29.4,
+    "feels": 33.2,
+    "hum": 58,
     "wind": 2.9,
-    "code": 45
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-18",
      "hi": 31.5,
-     "lo": 22.0,
+     "lo": 22.1,
      "code": 45,
-     "rain": 0,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 17.9
     },
     {
      "date": "2026-12-19",
-     "hi": 31.6,
-     "lo": 22.4,
-     "code": 51,
-     "rain": 12,
-     "rainMm": 0.2,
-     "gustMph": 17.7
-    },
-    {
-     "date": "2026-12-20",
-     "hi": 31.2,
-     "lo": 22.2,
-     "code": 3,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 13.4
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 31.0,
-     "lo": 22.0,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 10.3
-    },
-    {
-     "date": "2026-12-22",
-     "hi": 30.6,
-     "lo": 21.2,
+     "hi": 31.8,
+     "lo": 22.3,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 12.1
+     "gustMph": 17.2
+    },
+    {
+     "date": "2026-12-20",
+     "hi": 31.3,
+     "lo": 22.3,
+     "code": 51,
+     "rain": 4,
+     "rainMm": 0.1,
+     "gustMph": 15.2
+    },
+    {
+     "date": "2026-12-21",
+     "hi": 30.7,
+     "lo": 21.7,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.2
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 28.3,
+     "lo": 20.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 11.2
     }
    ],
    "alert": null
@@ -188,6 +188,20 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+    "summary": "Avakai, the three-day Amaravati Festival of cinema, culture and literature, brings filmmakers, authors, musicians and performers together in Vijayawada",
+    "link": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece",
+    "time": "2026-12-18T10:48:52+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Drought, deluge, and deepening debts for Andhra’s distressed farmers",
+    "summary": "A weak monsoon suppressed by a strong El Niño, followed by Cyclones Arnab and Murasu, have left Andhra Pradesh’s farmers distressed. Across Rayalaseema, severe rainfall deficit has parched standing crops and forced…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece",
+    "time": "2026-12-18T07:47:56+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "WOFA 2026: experts role of technology and ethical AI in the conference",
     "summary": "",
@@ -215,23 +229,16 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/150-retired-ttd-employees-felicitated-on-pensioners-day/article71827760.ece",
     "time": "2026-12-18T00:49:29+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Kakani to go on fast over release water from Somasila Reservoir for farmers",
-    "summary": "A memorandum was submitted to the District Collector and protest at the office of Irrigation Department Superintending Engineer yielded no results, says the YSRCP leader",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/kakani-to-go-on-fast-over-release-water-from-somasila-reservoir-for-farmers/article71827698.ece",
-    "time": "2026-12-18T00:36:37+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "‘BioMicroFrontiers 2026’ begins at SPMVV, Tirupati",
-    "summary": "The event brings together scientists, academicians, industry experts, research scholars and students from India and abroad, providing a platform to present research findings and exchange scientific knowledge",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
-    "time": "2026-12-18T00:34:35+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Salar Jung Museum: A past of riches, a future of ideas",
+    "summary": "From a collection once threatened by family disputes, auction sales and the theft of priceless antiquities, the Salar Jung Museum has come a long way. Seventy-five years after Jawaharlal Nehru opened its doors to the…",
+    "link": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+    "time": "2026-12-18T08:36:26+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
     "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
@@ -266,56 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/hyderabad-police-seize-liquor-gutka-and-vehicles-in-searches-across-three-localities/article71828041.ece",
     "time": "2026-12-17T22:03:14+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Khelo India archery competitions begin in Khammam, 64 archers, including five from Telangana in action",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/khelo-india-archery-competitions-begin-in-khammam-64-archers-including-five-from-telangana-in-action/article71827844.ece",
-    "time": "2026-12-17T21:40:19+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "WOFA 2026: experts role of technology and ethical AI in the conference",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/wofa-2026-experts-role-of-technology-and-ethical-ai-in-the-conference/article71827977.ece",
-    "time": "2026-12-18T05:31:42+05:30",
+    "headline": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
+    "summary": "Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation",
+    "link": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece",
+    "time": "2026-12-18T11:08:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
-    "summary": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
-    "time": "2026-12-18T04:18:56+05:30",
+    "headline": "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
+    "summary": "NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last…",
+    "link": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece",
+    "time": "2026-12-18T10:56:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Naveen Patnaik demands public of CWC report on Mahanadi water sharing",
-    "summary": "Anything less than allocation of 1.74 MAF water in the non-monsoon period between November to May to Odisha would reduce Mahanadi to status of dying river, says former CM",
-    "link": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-demands-public-of-cwc-report-on-mahanadi-water-sharing/article71827446.ece",
-    "time": "2026-12-18T02:24:33+05:30",
+    "headline": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman calls ED search ‘wedding gift for daughter’ from CM Satheesan",
+    "summary": "ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi…",
+    "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece",
+    "time": "2026-12-18T10:55:49+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Mumbai court sentences man to seven years in jail for sexually assaulting minor girl",
-    "summary": "The court also imposed a fine of ₹20,000 on the convict in connection with a case registered at the RCF police station in 2024",
-    "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-court-sentences-man-to-seven-years-in-jail-for-sexually-assaulting-minor-girl/article71827459.ece",
-    "time": "2026-12-18T02:19:42+05:30",
+    "headline": "Government to explore options to make public spaces in Kozhikode disabled-friendly",
+    "summary": "Fifteen-member core committee formed to implement ‘CM Kaaval Mission’ in the district",
+    "link": "https://www.thehindu.com/news/national/kerala/government-to-explore-options-to-make-public-spaces-in-kozhikode-disabled-friendly/article71818317.ece",
+    "time": "2026-12-18T10:52:55+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
-    "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
-    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-    "time": "2026-12-18T02:13:19+05:30",
+    "headline": "IFFK 2026 | ‘La Bola Negra’ movie review: Powerful queer drama that pulses with life, poetry and the voices of the silenced across generations",
+    "summary": "Grand in its ambition and sweeping in its execution, ‘La Bola Negra’ glides seamlessly across three time periods, with the Spanish Civil War setting and the poetry of Spanish poet and playwright Federico Garcia Lorca…",
+    "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-la-bola-negra-movie-review-powerful-queer-drama-that-pulses-with-life-poetry-and-the-voices-of-the-silenced-across-generations/article71827341.ece",
+    "time": "2026-12-18T10:51:23+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP’s attempt to destabilise my government will not succeed: Omar Abdullah",
-    "summary": "‘Even the political parties opposing my government in the Assembly had expressed their unwillingness to allow the BJP’s conspiracy to succeed,’ Omar Abdullah said",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjps-attempt-to-destabilise-my-government-will-not-succeed-omar-abdullah/article71827615.ece",
-    "time": "2026-12-18T02:12:09+05:30",
+    "headline": "Avakai Festival in Vijayawada: Cinema, literature and culture take centre stage",
+    "summary": "Avakai, the three-day Amaravati Festival of cinema, culture and literature, brings filmmakers, authors, musicians and performers together in Vijayawada",
+    "link": "https://www.thehindu.com/society/history-and-culture/avakai-festival-in-vijayawada-cinema-literature-and-culture-take-centre-stage/article71821379.ece",
+    "time": "2026-12-18T10:48:52+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
-    "time": "2026-12-17T23:57:19+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-    "time": "2026-12-17T23:22:33+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
-    "time": "2026-12-17T22:13:02+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "At least 13 killed by mudslide in Peruvian Andes",
-    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
-    "time": "2026-12-17T20:51:07+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-    "summary": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
+    "headline": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+    "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
     "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o",
-    "time": "2026-12-17T18:26:09+00:00",
+    "time": "2026-12-18T02:38:57+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Nigeria hit by nationwide blackouts after power grid collapse",
-    "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-    "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
-    "time": "2026-12-17T17:46:04+00:00",
+    "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+    "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go",
+    "time": "2026-12-18T02:02:10+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+    "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+    "link": "https://www.bbc.co.uk/news/articles/cjdx13drg319o",
+    "time": "2026-12-18T00:34:48+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+    "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o",
+    "time": "2026-12-18T00:32:48+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+    "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+    "link": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo",
+    "time": "2026-12-18T00:17:57+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Amazon versus Walmart – the race for faster delivery",
+    "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o",
+    "time": "2026-12-18T00:02:50+00:00",
     "source": "BBC News"
    }
   ]
