@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T20:57:36.415578+00:00",
+ "updatedAt": "2026-12-18T00:20:34.350606+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,10 +8,10 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 39.3,
-    "feels": 34.1,
-    "hum": 53,
-    "wind": 0.5,
+    "t": 32.8,
+    "feels": 27.2,
+    "hum": 67,
+    "wind": 1.3,
     "code": 0
    },
    "days": [
@@ -27,25 +27,25 @@
     {
      "date": "2026-12-18",
      "hi": 42.7,
-     "lo": 31.6,
+     "lo": 31.7,
      "code": 3,
-     "rain": 3,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 18.1
     },
     {
      "date": "2026-12-19",
-     "hi": 40.3,
+     "hi": 40.1,
      "lo": 32.0,
-     "code": 1,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 28.2
     },
     {
      "date": "2026-12-20",
-     "hi": 41.6,
-     "lo": 32.3,
+     "hi": 41.5,
+     "lo": 32.1,
      "code": 3,
      "rain": 5,
      "rainMm": 0.0,
@@ -54,7 +54,7 @@
     {
      "date": "2026-12-21",
      "hi": 46.4,
-     "lo": 37.4,
+     "lo": 36.9,
      "code": 3,
      "rain": 7,
      "rainMm": 0.0,
@@ -69,9 +69,9 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.7,
-    "feels": 24.7,
-    "hum": 74,
+    "t": 21.7,
+    "feels": 23.3,
+    "hum": 73,
     "wind": 3.1,
     "code": 3
    },
@@ -130,11 +130,11 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 22.7,
-    "feels": 26.9,
-    "hum": 96,
-    "wind": 2.8,
-    "code": 3
+    "t": 21.9,
+    "feels": 26.1,
+    "hum": 100,
+    "wind": 2.9,
+    "code": 45
    },
    "days": [
     {
@@ -142,7 +142,7 @@
      "hi": 31.5,
      "lo": 22.0,
      "code": 45,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 19.2
     },
@@ -151,7 +151,7 @@
      "hi": 31.6,
      "lo": 22.4,
      "code": 51,
-     "rain": 2,
+     "rain": 12,
      "rainMm": 0.2,
      "gustMph": 17.7
     },
@@ -160,7 +160,7 @@
      "hi": 31.2,
      "lo": 22.2,
      "code": 3,
-     "rain": 2,
+     "rain": 4,
      "rainMm": 0.0,
      "gustMph": 13.4
     },
@@ -178,7 +178,7 @@
      "hi": 30.6,
      "lo": 21.2,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 12.1
     }
@@ -188,6 +188,13 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "WOFA 2026: experts role of technology and ethical AI in the conference",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/wofa-2026-experts-role-of-technology-and-ethical-ai-in-the-conference/article71827977.ece",
+    "time": "2026-12-18T05:31:42+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Tourism is a growth engine for State economy, says Andhra Pradesh CM Naidu",
     "summary": "The government has set targets to set up 50,000 star-category hotel rooms, 10,000 homestays, 25 world-class tourist destinations and 100 tourism experience centres across the State, says CM",
@@ -222,16 +229,23 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
     "time": "2026-12-18T00:34:35+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Ongole Govt. Medical College records 98.29% pass rate in second-year MBBS exams",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ongole-govt-medical-college-records-9829-pass-rate-in-second-year-mbbs-exams/article71827449.ece",
-    "time": "2026-12-18T00:32:09+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
+    "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
+    "link": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
+    "time": "2026-12-18T01:08:29+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "District officials visit Nipah Quarantine Centre in Karimnagar, review facilities",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/district-officials-visit-nipah-quarantine-centre-in-karimnagar-review-facilities/article71828219.ece",
+    "time": "2026-12-18T00:26:08+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Police have no role in fertility clinic cases under ART Act: BRS",
     "summary": "",
@@ -259,23 +273,37 @@
     "link": "https://www.thehindu.com/news/national/telangana/khelo-india-archery-competitions-begin-in-khammam-64-archers-including-five-from-telangana-in-action/article71827844.ece",
     "time": "2026-12-17T21:40:19+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana, Maryland explore strategic partnership in key sectors",
-    "summary": "Aruna Miller meets Revanth Reddy; CM to lead high-level delegation to US soon",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-maryland-explore-strategic-partnership-in-key-sectors/article71828184.ece",
-    "time": "2026-12-17T21:29:08+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "President visit: Drones, paragliders banned across 20-km radius of Secretariat on Dec. 21",
-    "summary": "Restriction imposed for a day in view of President Droupadi Murmu’s visit to Hyderabad",
-    "link": "https://www.thehindu.com/news/national/telangana/president-visit-drones-paragliders-banned-across-20-km-radius-of-secretariat-on-dec-21/article71827972.ece",
-    "time": "2026-12-17T21:25:54+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
+   {
+    "headline": "WOFA 2026: experts role of technology and ethical AI in the conference",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/wofa-2026-experts-role-of-technology-and-ethical-ai-in-the-conference/article71827977.ece",
+    "time": "2026-12-18T05:31:42+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "U.P. carry out crackdown on counterfeit medicines, busts supply networks",
+    "summary": "Uttar Pradesh Food Safety and Drug Administration said the crackdown has covered nine districts of Uttar Pradesh, including Agra, Lucknow, Raebareli, Varanasi, Saharanpur, Gonda, Meerut, Moradabad and Kanpur",
+    "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-carry-out-crackdown-on-counterfeit-medicines-busts-supply-networks/article71827998.ece",
+    "time": "2026-12-18T04:18:56+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Naveen Patnaik demands public of CWC report on Mahanadi water sharing",
+    "summary": "Anything less than allocation of 1.74 MAF water in the non-monsoon period between November to May to Odisha would reduce Mahanadi to status of dying river, says former CM",
+    "link": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-demands-public-of-cwc-report-on-mahanadi-water-sharing/article71827446.ece",
+    "time": "2026-12-18T02:24:33+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Mumbai court sentences man to seven years in jail for sexually assaulting minor girl",
+    "summary": "The court also imposed a fine of ₹20,000 on the convict in connection with a case registered at the RCF police station in 2024",
+    "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-court-sentences-man-to-seven-years-in-jail-for-sexually-assaulting-minor-girl/article71827459.ece",
+    "time": "2026-12-18T02:19:42+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
     "summary": "“Police issued lookout notices against two absconding directors of a private company, which had been operating the Chinakuri coal mine,” an officer said",
@@ -284,42 +312,21 @@
     "source": "The Hindu"
    },
    {
-    "headline": "AIADMK members move Madras High Court questioning Palaniswami’s actions",
-    "summary": "They urge the court to declare as null and void Rule 20A of the party bylaws which prescribes stringent qualifications to contest for the post of general secretary",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
-    "time": "2026-12-18T00:53:42+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Tourism is a growth engine for State economy, says Andhra Pradesh CM Naidu",
-    "summary": "The government has set targets to set up 50,000 star-category hotel rooms, 10,000 homestays, 25 world-class tourist destinations and 100 tourism experience centres across the State, says CM",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-naidu-calls-tourism-a-growth-engine-for-state-economy/article71828317.ece",
-    "time": "2026-12-18T00:53:02+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Complete land acquisition for industries soon, Minister Bharath tells Kurnool officials",
-    "summary": "Officials told to accelerate land acquisition for Agastya Green and the summer storage facility",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/complete-land-acquisition-for-industries-soon-minister-bharath-tells-kurnool-officials/article71827298.ece",
-    "time": "2026-12-18T00:51:07+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "150 retired TTD employees felicitated on Pensioners’ Day",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/150-retired-ttd-employees-felicitated-on-pensioners-day/article71827760.ece",
-    "time": "2026-12-18T00:49:29+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-    "summary": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
-    "link": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
-    "time": "2026-12-18T00:42:38+05:30",
+    "headline": "BJP’s attempt to destabilise my government will not succeed: Omar Abdullah",
+    "summary": "‘Even the political parties opposing my government in the Assembly had expressed their unwillingness to allow the BJP’s conspiracy to succeed,’ Omar Abdullah said",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjps-attempt-to-destabilise-my-government-will-not-succeed-omar-abdullah/article71827615.ece",
+    "time": "2026-12-18T02:12:09+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Ahead of Jacky Liang's funeral, sadness and unease weigh on his Brooklyn community",
+    "summary": "The funeral for Liang Jie Cai, whose death sparked widespread outrage, is Friday in Brooklyn. The Chinese immigrant and chef was killed after being brutally beaten in a subway station by teenagers.",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081488/ahead-of-jacky-liangs-funeral-sadness-and-unease-weigh-on-his-brooklyn-community",
+    "time": "2026-12-17T18:20:37-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
     "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
@@ -349,13 +356,6 @@
     "source": "NPR"
    },
    {
-    "headline": "'Due process rights trampled': U.S. deported record number of unaccompanied kids in 2026",
-    "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
-    "time": "2026-12-17T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
     "headline": "Federal prisons are at a breaking point. The head of the system says he has a plan",
     "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving conditions.",
     "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
@@ -365,10 +365,31 @@
   ],
   "world": [
    {
-    "headline": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-    "summary": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+    "headline": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+    "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+    "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo",
+    "time": "2026-12-17T23:57:19+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+    "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
     "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o",
-    "time": "2026-12-17T19:29:17+00:00",
+    "time": "2026-12-17T23:22:33+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+    "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo",
+    "time": "2026-12-17T22:13:02+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "At least 13 killed by mudslide in Peruvian Andes",
+    "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+    "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+    "time": "2026-12-17T20:51:07+00:00",
     "source": "BBC News"
    },
    {
@@ -383,27 +404,6 @@
     "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
     "link": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
     "time": "2026-12-17T17:46:04+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Five countries first to receive cash from UN loss and damage climate fund",
-    "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
-    "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo",
-    "time": "2026-12-17T16:38:34+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-    "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
-    "time": "2026-12-17T15:55:52+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Sicily to offer €500 a month to stop young people leaving",
-    "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-    "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
-    "time": "2026-12-17T15:54:00+00:00",
     "source": "BBC News"
    }
   ]
