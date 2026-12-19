@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:29:44.302749+00:00",
+ "updatedAt": "2026-12-19T20:28:18.309704+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,39 +8,39 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 40.7,
-    "feels": 33.1,
-    "hum": 58,
-    "wind": 7.2,
-    "code": 1
+    "t": 39.6,
+    "feels": 31.8,
+    "hum": 49,
+    "wind": 6.4,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 41.2,
-     "lo": 30.1,
+     "hi": 41.7,
+     "lo": 30.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.7
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-20",
-     "hi": 36.8,
-     "lo": 30.2,
+     "hi": 38.2,
+     "lo": 27.0,
      "code": 3,
-     "rain": 6,
+     "rain": 5,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-21",
      "hi": 45.0,
-     "lo": 32.9,
-     "code": 75,
+     "lo": 33.6,
+     "code": 73,
      "rain": 51,
-     "rainMm": 5.35,
-     "gustMph": 32.4
+     "rainMm": 3.2,
+     "gustMph": 31.8
     },
     {
      "date": "2026-12-22",
@@ -49,7 +49,7 @@
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.5
+     "gustMph": 21.5
     },
     {
      "date": "2026-12-23",
@@ -58,7 +58,7 @@
      "code": 53,
      "rain": 27,
      "rainMm": 0.5,
-     "gustMph": 34.7
+     "gustMph": 37.8
     }
    ],
    "alert": null
@@ -69,44 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 23.3,
-    "feels": 23.7,
-    "hum": 56,
-    "wind": 4.1,
-    "code": 1
+    "t": 21.6,
+    "feels": 22.6,
+    "hum": 68,
+    "wind": 3.9,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-19",
-     "hi": 29.3,
-     "lo": 20.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.8
-    },
-    {
      "date": "2026-12-20",
-     "hi": 29.6,
-     "lo": 19.1,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.0
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 30.2,
+     "hi": 29.2,
      "lo": 19.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.2
+     "gustMph": 14.3
+    },
+    {
+     "date": "2026-12-21",
+     "hi": 30.2,
+     "lo": 19.6,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-22",
-     "hi": 28.3,
-     "lo": 19.4,
+     "hi": 29.5,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -114,12 +105,21 @@
     },
     {
      "date": "2026-12-23",
-     "hi": 28.5,
-     "lo": 18.1,
+     "hi": 29.3,
+     "lo": 18.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 16.6
+    },
+    {
+     "date": "2026-12-24",
+     "hi": 28.0,
+     "lo": 18.2,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.6
     }
    ],
    "alert": null
@@ -130,22 +130,13 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.1,
-    "feels": 28.3,
-    "hum": 86,
-    "wind": 2.2,
-    "code": 0
+    "t": 23.2,
+    "feels": 27.1,
+    "hum": 90,
+    "wind": 3.3,
+    "code": 3
    },
    "days": [
-    {
-     "date": "2026-12-19",
-     "hi": 31.0,
-     "lo": 22.4,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 13.6
-    },
     {
      "date": "2026-12-20",
      "hi": 30.2,
@@ -153,21 +144,21 @@
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 12.5
+     "gustMph": 11.4
     },
     {
      "date": "2026-12-21",
-     "hi": 30.7,
-     "lo": 21.4,
+     "hi": 31.0,
+     "lo": 21.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 12.3
+     "gustMph": 11.9
     },
     {
      "date": "2026-12-22",
-     "hi": 29.3,
-     "lo": 20.8,
+     "hi": 29.6,
+     "lo": 21.0,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
@@ -175,12 +166,21 @@
     },
     {
      "date": "2026-12-23",
-     "hi": 30.1,
-     "lo": 20.0,
+     "hi": 29.4,
+     "lo": 20.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.0
+     "gustMph": 13.2
+    },
+    {
+     "date": "2026-12-24",
+     "hi": 29.9,
+     "lo": 19.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.6
     }
    ],
    "alert": null
@@ -189,45 +189,45 @@
  "news": {
   "andhra": [
    {
+    "headline": "EC observer inspects Bheemunipatnam electoral roll",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ec-observer-inspects-bheemunipatnam-electoral-roll/article71836031.ece",
+    "time": "2026-12-19T23:50:35+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "‘Tarang 2026’ showcases students’ artistic talents at Oakridge International School",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tarang-2026-showcases-students-artistic-talents-at-oakridge-international-school/article71835849.ece",
+    "time": "2026-12-19T23:38:40+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Free medical camp for transgender persons in Visakhapatnam",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/free-medical-camp-for-transgender-persons-in-visakhapatnam/article71835807.ece",
-    "time": "2026-12-19T22:18:19+05:30",
+    "time": "2026-12-19T23:38:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "National-level netball tournament in Atmakur from January 11",
+    "headline": "Visakhapatnam Collector urges students to aim for ‘Wow moment’",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/national-level-netball-tournament-in-atmakur-from-january-11/article71835784.ece",
-    "time": "2026-12-19T21:36:20+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-collector-urges-students-to-aim-for-wow-moment/article71835717.ece",
+    "time": "2026-12-19T23:35:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
-    "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
-    "time": "2026-12-19T21:31:04+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "YSRCP leader Kakani Govardhan Reddy placed under house arrest in Nellore",
-    "summary": "Citing a potential law and order problem, the police issue notices to the YSRCP leader and prevent him from attending an interactive session with the farmers at the Sarvepalli Reservoir",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-leader-kakani-govardhan-reddy-placed-under-house-arrest-in-nellore/article71835721.ece",
-    "time": "2026-12-19T21:17:23+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
+    "headline": "NTR district to hold Parent-Teacher Meeting on December 22",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
-    "time": "2026-12-19T21:14:59+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ntr-district-to-hold-parent-teacher-meeting-on-december-22/article71835968.ece",
+    "time": "2026-12-19T23:33:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Tribal homestay opens at Lagisapalli as A.P. plans 21 more",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tribal-homestay-opens-at-lagisapalli-as-ap-plans-21-more/article71835426.ece",
-    "time": "2026-12-19T21:02:55+05:30",
+    "headline": "Avakai-2 festival concludes, evokes good response from public",
+    "summary": "Thanking the people of Vijayawada, Tourism Minister announces that the third edition of the festival will be held in city in December 2027; says State working towards strengthening the tourism and cultural sectors",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/avakai-2-festival-concludes-evokes-good-response-from-public/article71836132.ece",
+    "time": "2026-12-19T23:31:47+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,45 +277,45 @@
   ],
   "india": [
    {
-    "headline": "Questions raised over BKB Transport winning Chinakuri coal mine tender despite debarment order",
-    "summary": "Bharat Coking Coal Limited issued a two-year debarment order against BKB Transport on March 24, 2022. Despite this order, BKB submitted its bid for the Chinakuri mine on September 28, 2022 and Eastern Coalfields Limited…",
-    "link": "https://www.thehindu.com/news/national/west-bengal/questions-raised-over-bkb-transport-winning-chinakuri-coal-mine-tender-despite-debarment-order/article71836055.ece",
-    "time": "2026-12-19T22:56:06+05:30",
+    "headline": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
+    "summary": "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village.",
+    "link": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece",
+    "time": "2026-12-20T00:48:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
-    "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
-    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
-    "time": "2026-12-19T22:54:30+05:30",
+    "headline": "Four-year-old boy dies in hit-and-run crash in Bengaluru",
+    "summary": "The boy was walking with his mother near the government school in Amarajyothi Layout, near Hennur, when the incident occurred.",
+    "link": "https://www.thehindu.com/news/cities/bangalore/four-year-old-boy-dies-in-hit-and-run-crash-in-bengaluru/article71836086.ece",
+    "time": "2026-12-20T00:48:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
-    "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
-    "time": "2026-12-19T22:50:35+05:30",
+    "headline": "Unidentified women booked for causing public nuisance in Bengaluru’s Koramangala",
+    "summary": "The purported video shows four to five women attacking another woman on the road, pulling her hair and assaulting her.",
+    "link": "https://www.thehindu.com/news/cities/bangalore/unidentified-women-booked-for-causing-public-nuisance-in-bengalurus-koramangala/article71836121.ece",
+    "time": "2026-12-20T00:48:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Man held over AI-generated tiger image triggering panic in Nellore village",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/man-held-over-ai-generated-tiger-image-triggering-panic-in-nellore-village/article71835592.ece",
-    "time": "2026-12-19T22:49:48+05:30",
+    "headline": "INLD leader Sampat Singh accuses Haryana BJP of regional bias in doctors’ pay",
+    "summary": "While welcoming better remuneration for faculty at Karnal to help retain medical talent, he alleged that the selective implementation of the package amounted to regional favouritism at the cost of public healthcare.",
+    "link": "https://www.thehindu.com/news/cities/Delhi/inld-leader-sampat-singh-accuses-haryana-bjp-of-regional-bias-in-doctors-pay/article71835674.ece",
+    "time": "2026-12-20T00:44:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
-    "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
-    "link": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
-    "time": "2026-12-19T22:46:38+05:30",
+    "headline": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
+    "summary": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
+    "link": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
+    "time": "2026-12-20T00:37:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
-    "time": "2026-12-19T22:42:48+05:30",
+    "headline": "Army divers join Chinakuri search operation; toll remains at 42",
+    "summary": "34 bodies handed over for post-mortem, eight bodies located, says Chief Minister; presence of water in the underground mine slows down efforts; three, including director of mine operator, surrender before court",
+    "link": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece",
+    "time": "2026-12-20T00:31:30+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,6 +365,20 @@
   ],
   "world": [
    {
+    "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o",
+    "time": "2026-12-19T19:12:38+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+    "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo",
+    "time": "2026-12-19T19:07:20+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
     "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
     "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
@@ -390,20 +404,6 @@
     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
     "time": "2026-12-19T12:37:58+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US says thousands of Somali refugees could be deported",
-    "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-    "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo",
-    "time": "2026-12-19T07:27:23+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-    "time": "2026-12-19T05:13:33+00:00",
     "source": "BBC News"
    }
   ]
