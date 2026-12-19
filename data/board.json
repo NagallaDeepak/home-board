@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T01:01:32.936771+00:00",
+ "updatedAt": "2026-12-19T06:44:48.522709+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.8,
-    "feels": 26.4,
-    "hum": 73,
-    "wind": 3.8,
-    "code": 2
+    "t": 32.2,
+    "feels": 25.2,
+    "hum": 77,
+    "wind": 5.7,
+    "code": 0
    },
    "days": [
     {
-     "date": "2026-12-18",
-     "hi": 43.1,
-     "lo": 27.2,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 16.6
-    },
-    {
      "date": "2026-12-19",
-     "hi": 38.0,
-     "lo": 31.0,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 19.7
-    },
-    {
-     "date": "2026-12-20",
-     "hi": 38.6,
-     "lo": 30.4,
-     "code": 3,
-     "rain": 42,
-     "rainMm": 0.0,
-     "gustMph": 24.6
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 44.8,
-     "lo": 34.6,
-     "code": 73,
-     "rain": 42,
-     "rainMm": 1.0,
-     "gustMph": 31.8
-    },
-    {
-     "date": "2026-12-22",
-     "hi": 41.3,
-     "lo": 33.4,
+     "hi": 39.1,
+     "lo": 30.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 22.4
+     "gustMph": 20.4
+    },
+    {
+     "date": "2026-12-20",
+     "hi": 37.2,
+     "lo": 30.3,
+     "code": 3,
+     "rain": 28,
+     "rainMm": 0.0,
+     "gustMph": 23.3
+    },
+    {
+     "date": "2026-12-21",
+     "hi": 44.7,
+     "lo": 35.4,
+     "code": 71,
+     "rain": 28,
+     "rainMm": 1.2,
+     "gustMph": 29.8
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 40.1,
+     "lo": 33.6,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 20.1
+    },
+    {
+     "date": "2026-12-23",
+     "hi": 49.1,
+     "lo": 36.2,
+     "code": 3,
+     "rain": 32,
+     "rainMm": 0.0,
+     "gustMph": 28.9
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.1,
-    "feels": 23.1,
-    "hum": 82,
-    "wind": 3.5,
-    "code": 2
+    "t": 28.2,
+    "feels": 30.0,
+    "hum": 47,
+    "wind": 3.6,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 29.6,
-     "lo": 21.0,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.9
-    },
-    {
-     "date": "2026-12-20",
-     "hi": 29.9,
-     "lo": 20.3,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.9
-    },
-    {
-     "date": "2026-12-21",
-     "hi": 30.2,
-     "lo": 19.1,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.0
-    },
-    {
-     "date": "2026-12-22",
-     "hi": 29.7,
-     "lo": 19.3,
+     "hi": 29.3,
+     "lo": 20.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.4
     },
     {
-     "date": "2026-12-23",
-     "hi": 28.4,
-     "lo": 18.6,
+     "date": "2026-12-20",
+     "hi": 29.6,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.9
+     "gustMph": 15.0
+    },
+    {
+     "date": "2026-12-21",
+     "hi": 29.9,
+     "lo": 19.2,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.1
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 28.3,
+     "lo": 19.4,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.5
+    },
+    {
+     "date": "2026-12-23",
+     "hi": 28.7,
+     "lo": 18.5,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.7
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 22.3,
-    "feels": 26.7,
-    "hum": 97,
-    "wind": 1.9,
+    "t": 29.9,
+    "feels": 33.3,
+    "hum": 54,
+    "wind": 4.4,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 31.7,
-     "lo": 22.3,
-     "code": 51,
-     "rain": 2,
-     "rainMm": 0.1,
-     "gustMph": 14.8
+     "hi": 31.5,
+     "lo": 22.4,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.5
     },
     {
      "date": "2026-12-20",
      "hi": 30.2,
-     "lo": 21.8,
+     "lo": 21.6,
      "code": 51,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.1,
-     "gustMph": 12.8
+     "gustMph": 13.2
     },
     {
      "date": "2026-12-21",
-     "hi": 29.8,
+     "hi": 30.1,
      "lo": 21.0,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 9.2
+     "gustMph": 11.4
     },
     {
      "date": "2026-12-22",
-     "hi": 30.1,
-     "lo": 20.9,
+     "hi": 29.9,
+     "lo": 20.8,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 13.6
     },
     {
      "date": "2026-12-23",
-     "hi": 30.4,
-     "lo": 20.9,
+     "hi": 30.1,
+     "lo": 20.3,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 14.3
     }
    ],
    "alert": null
@@ -188,6 +188,34 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
+    "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
+    "time": "2026-12-19T12:06:39+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Andhra Pradesh DSC-2026 hall tickets released for download; exams from December 26",
+    "summary": "The department received around 1.25 lakh applications for the recruitment examinations during the application period from November 11 to 30, 2026",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dsc-2026-hall-tickets-released-for-download-exams-from-december-26/article71833996.ece",
+    "time": "2026-12-19T11:57:38+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
+    "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
+    "time": "2026-12-19T11:47:18+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
+    "summary": "The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece",
+    "time": "2026-12-19T10:14:47+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Development must improve people’s lives, say experts",
     "summary": "",
@@ -201,127 +229,99 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-urges-epfo-to-clear-pending-joint-option-claims-pension-refunds/article71831288.ece",
     "time": "2026-12-19T00:11:52+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Draft policy for rare diseases to be submitted to A.P. govt. in a week",
-    "summary": "The government has plans to prepare a registry on persons with rare diseases and set up a Centre of Excellence at Government General Hospital in Vijayawada to treat patients",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/draft-policy-for-rare-diseases-to-be-submitted-to-ap-govt-in-a-week/article71827798.ece",
-    "time": "2026-12-19T00:09:45+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Fishermen told to help protect water quality buoy off Rushikonda",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/fishermen-told-to-help-protect-water-quality-buoy-off-rushikonda/article71832127.ece",
-    "time": "2026-12-18T23:56:32+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "CRDA focused on resolving ‘Lanka’ land issues in Amaravati, says MA&UD Minister",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crda-focused-on-resolving-lanka-land-issues-in-amaravati-says-maud-minister/article71832536.ece",
-    "time": "2026-12-18T23:21:58+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Turning hyacinth into organic compost: West Godavari shows the way",
-    "summary": "The move aims to utilise water hyacinth, which otherwise poses a serious challenge in water bodies, as a valuable resource for producing organic manure, turning it into a commercially viable product and creating new…",
-    "link": "https://www.thehindu.com/news/cities/Vijayawada/turning-hyacinth-into-organic-compost-west-godavari-shows-the-way/article71832239.ece",
-    "time": "2026-12-18T23:17:26+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
-    "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
-    "link": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
-    "time": "2026-12-19T01:10:24+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Former Minister’s brother had 50 stab wounds on his body: police",
-    "summary": "Son-in-law discovers 71-year-old’s body on ground floor; post-mortem reveals around 50 stab wounds, police examine CCTV footage and dysfunctional security camera",
-    "link": "https://www.thehindu.com/news/national/telangana/former-ministers-brother-had-50-stab-wounds-on-his-body-police/article71832538.ece",
-    "time": "2026-12-18T23:45:54+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "JNTU-Raidurg contra-flow bus lane likely to open by January 2027",
-    "summary": "Cyberabad Police Commissioner calls for unified public transport system, with coordinated bus and Metro services and a common ticketing system",
-    "link": "https://www.thehindu.com/news/national/telangana/jntu-raidurg-contra-flow-bus-lane-likely-to-open-by-january-2027/article71831954.ece",
-    "time": "2026-12-18T23:38:31+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Traffic diversions around Jubilee Hills TTD temple on Vaikunta Ekadasi on December 20",
+    "headline": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/traffic-diversions-around-jubilee-hills-ttd-temple-on-vaikunta-ekadasi-on-december-20/article71831969.ece",
-    "time": "2026-12-18T23:31:58+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-open-data-ai-summit-in-hyderabad-on-jan-28/article71832142.ece",
+    "time": "2026-12-19T12:03:56+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Don’t drag women to settle political scores: KTR",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/dont-drag-women-to-settle-political-scores-ktr/article71832400.ece",
-    "time": "2026-12-18T23:09:53+05:30",
+    "headline": "Ambedkar Phule ideas not confined to portraits and books in Telangana’s PACKPET",
+    "summary": "The Phule, Ambedkar Centre for Philosophical and English Training, popularly known as PACKPET, at Tellapur in Sangareddy disttrict is an unusual institution that seeks to combine education with social transformation",
+    "link": "https://www.thehindu.com/news/national/telangana/ambedkar-phule-ideas-not-confined-to-portraits-and-books-here/article71832207.ece",
+    "time": "2026-12-19T11:46:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Money is not permanent, knowledge is: Telangana Culture Minister at book fair inauguration",
+    "headline": "Maoist arms, explosives dump unearthed in Karregutta-Tadapala forest area",
     "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
-    "time": "2026-12-18T22:48:53+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/maoist-arms-explosives-dump-unearthed-in-karregutta-tadapala-forest-area/article71832517.ece",
+    "time": "2026-12-19T11:34:28+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Oocyte donation case: Police probe hotel stays, ₹61.83-crore investment and financial transactions",
+    "summary": "Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused",
+    "link": "https://www.thehindu.com/news/national/telangana/oocyte-donation-case-police-probe-hotel-stays-6183-crore-investment-and-financial-transactions/article71832454.ece",
+    "time": "2026-12-19T10:02:36+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Poor planning results in Moula Ali HB Colony MMTS station falling into decay as trains pass by",
+    "summary": "The Sanathnagar-Moula Ali project was originally intended to double and electrify an old freight chord line so that goods and long-distance trains could bypass the congested Secunderabad junction. It was subsequently…",
+    "link": "https://www.thehindu.com/news/national/telangana/poor-planning-results-in-moula-ali-hb-colony-mmts-station-falling-into-decay-as-trains-pass-by/article71830937.ece",
+    "time": "2026-12-19T07:53:46+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Salar Jung Museum: A past of riches, a future of ideas",
+    "summary": "From a collection once threatened by family disputes, auction sales and the theft of priceless antiquities, the Salar Jung Museum has come a long way. Seventy-five years after Jawaharlal Nehru opened its doors to the…",
+    "link": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+    "time": "2026-12-19T06:52:57+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
-    "summary": "The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators",
-    "link": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece",
-    "time": "2026-12-19T05:05:57+05:30",
+    "headline": "West Bengal mine blast: Rescuers reach areas where 20 workers may be trapped; 34 of 42 bodies recovered",
+    "summary": "11 more bodies were brought to the surface during overnight operations, taking the total number of bodies recovered to 34, officials said",
+    "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-coal-mine-blast-death-updates-december-18/article71834279.ece",
+    "time": "2026-12-19T12:09:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
-    "summary": "All five accused were found guilty under various sections of the BNS and the POCSO Act",
-    "link": "https://www.thehindu.com/news/national/bihar/bihar-pocso-court-convicts-five-accused-in-jamui-assault-case-of-minor/article71819018.ece",
-    "time": "2026-12-19T04:37:20+05:30",
+    "headline": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
+    "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
+    "time": "2026-12-19T12:06:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Punjab Congress leader murder: Police apprehend two suspects",
-    "summary": "Details about the suspects, though, have not been ma,e clear so far",
-    "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-police-apprehend-two-suspects/article71831803.ece",
-    "time": "2026-12-19T04:24:15+05:30",
+    "headline": "Telangana Open Data & AI Summit in Hyderabad on Jan 28",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-open-data-ai-summit-in-hyderabad-on-jan-28/article71832142.ece",
+    "time": "2026-12-19T12:03:56+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Clinical Establishments Bill passed in Maharashtra Assembly",
-    "summary": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
-    "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
-    "time": "2026-12-19T04:15:18+05:30",
+    "headline": "Non-service resident doctors in Tamil Nadu demand higher stipends",
+    "summary": "TNRDA compared the stipends paid to resident doctors in 18 States, highlighting the disparity between Tamil Nadu and other States",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/non-service-resident-doctors-in-tamil-nadu-demand-better-stipends/article71831604.ece",
+    "time": "2026-12-19T12:03:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
-    "summary": "Bodies of six more miners located, toll goes up to 42 as search and rescue operations continue",
-    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
-    "time": "2026-12-19T02:21:39+05:30",
+    "headline": "Andhra Pradesh DSC-2026 hall tickets released for download; exams from December 26",
+    "summary": "The department received around 1.25 lakh applications for the recruitment examinations during the application period from November 11 to 30, 2026",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dsc-2026-hall-tickets-released-for-download-exams-from-december-26/article71833996.ece",
+    "time": "2026-12-19T11:57:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "CAG flags systemic lapses, unfruitful spending across Assam government departments",
-    "summary": "The CAG's latest report on Social, Economic and General Sectors for the \"period ended March 2025\" was tabled in the assembly on December 18",
-    "link": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece",
-    "time": "2026-12-19T02:21:14+05:30",
+    "headline": "Mob violence over pledged gold jewellery in Bengal's Hasnabad; police vehicle, bikes torched",
+    "summary": "The trouble began at a jewellery shop in Talpukur Bazar on the night of December 18, where several locals had pledged their gold ornaments in exchange for cash",
+    "link": "https://www.thehindu.com/news/national/west-bengal/mob-violence-over-pledged-gold-jewellery-in-bengals-hasnabad-police-vehicle-bikes-torched/article71834244.ece",
+    "time": "2026-12-19T11:56:07+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
-    "headline": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+    "headline": "House ethics panel refers Rep. Cory Mills for criminal investigation",
     "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
     "time": "2026-12-18T18:47:40-05:00",
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
+    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
+    "time": "2026-12-19T05:13:33+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
+    "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
+    "time": "2026-12-19T04:47:47+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
+    "time": "2026-12-19T03:33:24+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
+    "time": "2026-12-19T03:10:23+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "summary": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo",
+    "time": "2026-12-19T01:58:10+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
     "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
     "time": "2026-12-19T00:33:50+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-    "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
-    "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
-    "time": "2026-12-19T00:28:59+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-    "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
-    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
-    "time": "2026-12-19T00:16:22+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
-    "time": "2026-12-19T00:12:39+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "A little boy's thank you letter takes this Indian film to Oscars",
-    "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-    "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
-    "time": "2026-12-19T00:01:55+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
-    "time": "2026-12-18T23:54:54+00:00",
     "source": "BBC News"
    }
   ]
