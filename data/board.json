@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T21:38:03.230588+00:00",
+ "updatedAt": "2026-12-19T01:01:32.936771+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 40.6,
-    "feels": 33.5,
-    "hum": 58,
-    "wind": 6.0,
-    "code": 0
+    "t": 32.8,
+    "feels": 26.4,
+    "hum": 73,
+    "wind": 3.8,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-18",
-     "hi": 40.9,
+     "hi": 43.1,
      "lo": 27.2,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 15.0
+     "gustMph": 16.6
     },
     {
      "date": "2026-12-19",
      "hi": 38.0,
-     "lo": 31.2,
+     "lo": 31.0,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 25.5
+     "gustMph": 19.7
     },
     {
      "date": "2026-12-20",
-     "hi": 39.2,
-     "lo": 30.8,
+     "hi": 38.6,
+     "lo": 30.4,
      "code": 3,
-     "rain": 18,
+     "rain": 42,
      "rainMm": 0.0,
-     "gustMph": 29.5
+     "gustMph": 24.6
     },
     {
      "date": "2026-12-21",
-     "hi": 44.3,
-     "lo": 34.8,
-     "code": 71,
-     "rain": 18,
-     "rainMm": 0.7,
-     "gustMph": 29.5
+     "hi": 44.8,
+     "lo": 34.6,
+     "code": 73,
+     "rain": 42,
+     "rainMm": 1.0,
+     "gustMph": 31.8
     },
     {
      "date": "2026-12-22",
-     "hi": 40.1,
-     "lo": 33.7,
+     "hi": 41.3,
+     "lo": 33.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 21.7
+     "gustMph": 22.4
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 24.6,
-    "feels": 26.4,
-    "hum": 62,
-    "wind": 2.5,
+    "t": 21.1,
+    "feels": 23.1,
+    "hum": 82,
+    "wind": 3.5,
     "code": 2
    },
    "days": [
     {
-     "date": "2026-12-18",
-     "hi": 31.4,
-     "lo": 20.7,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.2
-    },
-    {
      "date": "2026-12-19",
-     "hi": 29.5,
-     "lo": 20.8,
+     "hi": 29.6,
+     "lo": 21.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-20",
-     "hi": 29.3,
-     "lo": 20.0,
+     "hi": 29.9,
+     "lo": 20.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-21",
-     "hi": 30.1,
-     "lo": 19.7,
+     "hi": 30.2,
+     "lo": 19.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.5
+     "gustMph": 15.0
     },
     {
      "date": "2026-12-22",
-     "hi": 29.0,
-     "lo": 18.9,
+     "hi": 29.7,
+     "lo": 19.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.4
+    },
+    {
+     "date": "2026-12-23",
+     "hi": 28.4,
+     "lo": 18.6,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.5,
-    "feels": 27.9,
-    "hum": 81,
-    "wind": 3.8,
+    "t": 22.3,
+    "feels": 26.7,
+    "hum": 97,
+    "wind": 1.9,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-18",
+     "date": "2026-12-19",
      "hi": 31.7,
+     "lo": 22.3,
+     "code": 51,
+     "rain": 2,
+     "rainMm": 0.1,
+     "gustMph": 14.8
+    },
+    {
+     "date": "2026-12-20",
+     "hi": 30.2,
      "lo": 21.8,
      "code": 51,
-     "rain": 14,
+     "rain": 0,
      "rainMm": 0.1,
      "gustMph": 12.8
     },
     {
-     "date": "2026-12-19",
-     "hi": 31.5,
-     "lo": 22.6,
-     "code": 3,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 14.5
-    },
-    {
-     "date": "2026-12-20",
-     "hi": 30.6,
-     "lo": 21.8,
-     "code": 51,
-     "rain": 0,
-     "rainMm": 0.1,
-     "gustMph": 14.1
-    },
-    {
      "date": "2026-12-21",
-     "hi": 30.0,
-     "lo": 21.1,
+     "hi": 29.8,
+     "lo": 21.0,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 10.1
+     "gustMph": 9.2
     },
     {
      "date": "2026-12-22",
-     "hi": 29.6,
-     "lo": 20.5,
+     "hi": 30.1,
+     "lo": 20.9,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 11.2
+     "gustMph": 13.6
+    },
+    {
+     "date": "2026-12-23",
+     "hi": 30.4,
+     "lo": 20.9,
+     "code": 3,
+     "rain": 2,
+     "rainMm": 0.0,
+     "gustMph": 16.1
     }
    ],
    "alert": null
@@ -233,6 +233,13 @@
   ],
   "telangana": [
    {
+    "headline": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
+    "summary": "Police seize 21 kg of marijuana, ₹2.95 lakh, two cars, a two-wheeler and seven mobile phones",
+    "link": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
+    "time": "2026-12-19T01:10:24+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Former Minister’s brother had 50 stab wounds on his body: police",
     "summary": "Son-in-law discovers 71-year-old’s body on ground floor; post-mortem reveals around 50 stab wounds, police examine CCTV footage and dysfunctional security camera",
     "link": "https://www.thehindu.com/news/national/telangana/former-ministers-brother-had-50-stab-wounds-on-his-body-police/article71832538.ece",
@@ -266,16 +273,37 @@
     "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
     "time": "2026-12-18T22:48:53+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Oocyte donation case: Police probe hotel stays, ₹61.83-crore investment and financial transactions",
-    "summary": "Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused",
-    "link": "https://www.thehindu.com/news/national/telangana/oocyte-donation-case-police-probe-hotel-stays-6183-crore-investment-and-financial-transactions/article71832454.ece",
-    "time": "2026-12-18T22:08:50+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
+   {
+    "headline": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
+    "summary": "The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators",
+    "link": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece",
+    "time": "2026-12-19T05:05:57+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Bihar POCSO court convicts five accused in Jamui assault case of minor",
+    "summary": "All five accused were found guilty under various sections of the BNS and the POCSO Act",
+    "link": "https://www.thehindu.com/news/national/bihar/bihar-pocso-court-convicts-five-accused-in-jamui-assault-case-of-minor/article71819018.ece",
+    "time": "2026-12-19T04:37:20+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Punjab Congress leader murder: Police apprehend two suspects",
+    "summary": "Details about the suspects, though, have not been ma,e clear so far",
+    "link": "https://www.thehindu.com/news/national/punjab/punjab-congress-leader-murder-police-apprehend-two-suspects/article71831803.ece",
+    "time": "2026-12-19T04:24:15+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Clinical Establishments Bill passed in Maharashtra Assembly",
+    "summary": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
+    "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece",
+    "time": "2026-12-19T04:15:18+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
     "summary": "Bodies of six more miners located, toll goes up to 42 as search and rescue operations continue",
@@ -289,37 +317,30 @@
     "link": "https://www.thehindu.com/news/national/assam/cag-flags-systemic-lapses-unfruitful-spending-across-assam-government-departments/article71832809.ece",
     "time": "2026-12-19T02:21:14+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Will detect, deport every infiltrator from country, delete their names from voter lists: Amit Shah",
-    "summary": "Addressing the World Hindu Congress in Mumbai, Amit Shah said foreign nationals should not be allowed to influence the country's democratic process by figuring in the voter lists",
-    "link": "https://www.thehindu.com/news/national/will-detect-deport-every-infiltrator-from-country-delete-their-names-from-voter-lists-amit-shah/article71832805.ece",
-    "time": "2026-12-19T02:05:14+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "541 graduands receive degrees during 73rd Graduation Day of A.M. Jain College",
-    "summary": "R. Anandakumar, Commissioner of Rural Development and Panchayati Raj (Training), highlighted the importance of adaptability, intellectual curiosity, and continuous learning",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/541-graduands-receive-degrees-during-73rd-graduation-day-of-am-jain-college/article71831670.ece",
-    "time": "2026-12-19T01:22:22+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "T.N. govt invites applications for Child Welfare Committee posts in three districts",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-govt-invites-applications-for-child-welfare-committee-posts-in-three-districts/article71831547.ece",
-    "time": "2026-12-19T01:21:13+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "CBFC chairman engages with stakeholders in Chennai",
-    "summary": "The participants requested “a simpler certification process and smoother title approvals” to which Mr. Vempati said that “99% of the guideline-compliant titles are approved with changes made only when objections arise”",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/cbfc-chairman-engages-with-stakeholders-in-chennai/article71832177.ece",
-    "time": "2026-12-19T01:20:53+05:30",
-    "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+    "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "time": "2026-12-18T18:47:40-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Hundreds of mourners remember Jacky Liang at his funeral in Brooklyn",
+    "summary": "Chinese immigrant and chef Liang Jie Cai, 42,was laid to rest Friday after a public funeral service attended by hundreds in Brooklyn. He died after being brutally beaten by three teenagers.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn",
+    "time": "2026-12-18T18:09:49-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise",
+    "summary": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.",
+    "link": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise",
+    "time": "2026-12-18T17:03:54-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
     "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
@@ -340,70 +361,49 @@
     "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
     "time": "2026-12-18T09:15:36-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-    "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-    "time": "2026-12-18T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-    "summary": "Plus: How well do you know the Ten Commandments?",
-    "link": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-    "time": "2026-12-18T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Sadness and fear weigh heavy as family and community gather to mourn Jacky Liang",
-    "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-    "time": "2026-12-18T05:00:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-    "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-    "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo",
-    "time": "2026-12-18T21:18:24+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-    "summary": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
+    "headline": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
     "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o",
-    "time": "2026-12-18T20:23:54+00:00",
+    "time": "2026-12-19T00:33:50+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-    "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-    "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o",
-    "time": "2026-12-18T19:57:35+00:00",
+    "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+    "link": "https://www.bbc.co.uk/news/articles/cme36n37y96yo",
+    "time": "2026-12-19T00:28:59+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-    "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-    "time": "2026-12-18T19:55:02+00:00",
+    "headline": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+    "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+    "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o",
+    "time": "2026-12-19T00:16:22+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-    "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o",
-    "time": "2026-12-18T19:09:26+00:00",
+    "headline": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+    "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o",
+    "time": "2026-12-19T00:12:39+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
-    "time": "2026-12-18T18:22:59+00:00",
+    "headline": "A little boy's thank you letter takes this Indian film to Oscars",
+    "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+    "link": "https://www.bbc.co.uk/news/articles/cmde11wk203jo",
+    "time": "2026-12-19T00:01:55+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo",
+    "time": "2026-12-18T23:54:54+00:00",
     "source": "BBC News"
    }
   ]
