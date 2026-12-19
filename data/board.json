@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:57:10.077971+00:00",
+ "updatedAt": "2026-12-19T17:29:44.302749+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,17 +8,17 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 29.9,
-    "feels": 23.5,
-    "hum": 82,
-    "wind": 4.0,
-    "code": 0
+    "t": 40.7,
+    "feels": 33.1,
+    "hum": 58,
+    "wind": 7.2,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 39.9,
-     "lo": 29.9,
+     "hi": 41.2,
+     "lo": 30.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -26,25 +26,25 @@
     },
     {
      "date": "2026-12-20",
-     "hi": 36.7,
-     "lo": 30.1,
+     "hi": 36.8,
+     "lo": 30.2,
      "code": 3,
-     "rain": 11,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-21",
-     "hi": 44.3,
-     "lo": 35.6,
-     "code": 73,
-     "rain": 48,
-     "rainMm": 0.78,
+     "hi": 45.0,
+     "lo": 32.9,
+     "code": 75,
+     "rain": 51,
+     "rainMm": 5.35,
      "gustMph": 32.4
     },
     {
      "date": "2026-12-22",
-     "hi": 42.9,
+     "hi": 40.8,
      "lo": 33.4,
      "code": 3,
      "rain": 0,
@@ -53,11 +53,11 @@
     },
     {
      "date": "2026-12-23",
-     "hi": 53.5,
-     "lo": 38.1,
-     "code": 51,
-     "rain": 28,
-     "rainMm": 0.1,
+     "hi": 50.6,
+     "lo": 36.2,
+     "code": 53,
+     "rain": 27,
+     "rainMm": 0.5,
      "gustMph": 34.7
     }
    ],
@@ -69,26 +69,26 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 27.1,
-    "feels": 27.3,
-    "hum": 47,
-    "wind": 6.0,
-    "code": 2
+    "t": 23.3,
+    "feels": 23.7,
+    "hum": 56,
+    "wind": 4.1,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 29.4,
+     "hi": 29.3,
      "lo": 20.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 16.8
     },
     {
      "date": "2026-12-20",
-     "hi": 29.7,
-     "lo": 19.4,
+     "hi": 29.6,
+     "lo": 19.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -101,25 +101,25 @@
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.2
     },
     {
      "date": "2026-12-22",
-     "hi": 29.2,
-     "lo": 19.6,
+     "hi": 28.3,
+     "lo": 19.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-23",
-     "hi": 27.8,
-     "lo": 18.6,
+     "hi": 28.5,
+     "lo": 18.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 16.1
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 28.0,
-    "feels": 29.8,
-    "hum": 56,
-    "wind": 5.7,
-    "code": 1
+    "t": 24.1,
+    "feels": 28.3,
+    "hum": 86,
+    "wind": 2.2,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-19",
-     "hi": 31.3,
+     "hi": 31.0,
      "lo": 22.4,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 13.6
     },
     {
      "date": "2026-12-20",
-     "hi": 29.4,
+     "hi": 30.2,
      "lo": 21.9,
-     "code": 51,
+     "code": 3,
      "rain": 2,
-     "rainMm": 0.2,
-     "gustMph": 13.0
+     "rainMm": 0.0,
+     "gustMph": 12.5
     },
     {
      "date": "2026-12-21",
-     "hi": 30.0,
-     "lo": 20.9,
+     "hi": 30.7,
+     "lo": 21.4,
      "code": 3,
      "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 12.3
+    },
+    {
+     "date": "2026-12-22",
+     "hi": 29.3,
+     "lo": 20.8,
+     "code": 3,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 11.2
     },
     {
-     "date": "2026-12-22",
-     "hi": 29.5,
-     "lo": 20.5,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.1
-    },
-    {
      "date": "2026-12-23",
-     "hi": 29.9,
-     "lo": 19.8,
+     "hi": 30.1,
+     "lo": 20.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.0
     }
    ],
    "alert": null
@@ -189,133 +189,133 @@
  "news": {
   "andhra": [
    {
-    "headline": "Privately developed aerostat to be launched at Vignan by Chief Minister",
-    "summary": "The programme will feature Mission AURA, demonstrating VISTA, an indigenous super-pressure balloon platform carrying payloads into the stratosphere",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/privately-developed-aerostat-to-be-launched-at-vignan-by-chief-minister/article71834569.ece",
-    "time": "2026-12-19T17:20:30+05:30",
+    "headline": "Free medical camp for transgender persons in Visakhapatnam",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/free-medical-camp-for-transgender-persons-in-visakhapatnam/article71835807.ece",
+    "time": "2026-12-19T22:18:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Chalapathi University showcases 245 innovations at Innoverse 2026",
-    "summary": "Photo being uploaded The exhibits, spread across three blocks, have been presented by the Schools of Computing Sciences, Engineering, Pharmaceutical Sciences, and Business and Management. Students from 25 educational…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/chalapathi-university-showcases-245-innovations-at-innoverse-2026/article71834688.ece",
-    "time": "2026-12-19T17:03:37+05:30",
+    "headline": "National-level netball tournament in Atmakur from January 11",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/national-level-netball-tournament-in-atmakur-from-january-11/article71835784.ece",
+    "time": "2026-12-19T21:36:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Weather stress turns 2026 into a difficult year for agriculture and horticulture in Chittoor",
-    "summary": "From a crash in Totapuri mango prices to heat-damaged tomatoes, the weather-related stress exposed the vulnerability of Chittoor’s agricultural trade",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/weather-stress-turns-2026-into-a-difficult-year-for-agriculture-and-horticulture-in-chittoor/article71832066.ece",
-    "time": "2026-12-19T12:06:39+05:30",
+    "headline": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
+    "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
+    "time": "2026-12-19T21:31:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Andhra Pradesh DSC-2026 hall tickets released for download; exams from December 26",
-    "summary": "The department received around 1.25 lakh applications for the recruitment examinations during the application period from November 11 to 30, 2026",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-dsc-2026-hall-tickets-released-for-download-exams-from-december-26/article71833996.ece",
-    "time": "2026-12-19T11:57:38+05:30",
+    "headline": "YSRCP leader Kakani Govardhan Reddy placed under house arrest in Nellore",
+    "summary": "Citing a potential law and order problem, the police issue notices to the YSRCP leader and prevent him from attending an interactive session with the farmers at the Sarvepalli Reservoir",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-leader-kakani-govardhan-reddy-placed-under-house-arrest-in-nellore/article71835721.ece",
+    "time": "2026-12-19T21:17:23+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Applied mathematics and computation drive technological innovation, says ISRO scientist",
-    "summary": "President of ISMMACS B. V. Rathish Kumar observed that emerging fields such as reduced-order modelling, artificial intelligence and large language models were fundamentally rooted in mathematics.",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/applied-mathematics-and-computation-drive-technological-innovation-says-isro-scientist/article71834038.ece",
-    "time": "2026-12-19T11:47:18+05:30",
+    "headline": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
+    "time": "2026-12-19T21:14:59+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
-    "summary": "The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece",
-    "time": "2026-12-19T10:14:47+05:30",
+    "headline": "Tribal homestay opens at Lagisapalli as A.P. plans 21 more",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/tribal-homestay-opens-at-lagisapalli-as-ap-plans-21-more/article71835426.ece",
+    "time": "2026-12-19T21:02:55+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "ED’s money laundering probe leads to discovery of food ancillary units adulterating ghee with palmolein oil",
+    "headline": "HYDRAA removes farmhouse encroachments from Osmansagar",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/eds-money-laundering-probe-leads-to-discovery-of-food-ancillary-units-adulterating-ghee-with-palmolein-oil/article71835052.ece",
-    "time": "2026-12-19T18:23:19+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/hydraa-removes-farmhouse-encroachments-from-osmansagar/article71835741.ece",
+    "time": "2026-12-19T22:18:18+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana CM Revanth challenges KTR to seek CBI or ED probe into oocyte procurement racket",
+    "headline": "Teppotsavam in Bhadrachalam on eve of Mukkoti Ekadasi",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-cm-revanth-challenges-ktr-to-seek-cbi-or-ed-probe-into-oocyte-procurement-racket/article71834719.ece",
-    "time": "2026-12-19T17:41:45+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/teppotsavam-in-bhadrachalam-on-eve-of-mukkoti-ekadasi/article71836009.ece",
+    "time": "2026-12-19T21:58:44+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana HC order rejects Vijaya Reddy’s contention, clears path for Khairatabad by-poll",
-    "summary": "In the backdrop of Telangana High Court pronounced on Saturday, the Election Commission of India has to take a call on conducting by-election in Khairatabad",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-order-rejects-vijaya-reddys-contention-clears-path-to-conduct-by-poll-in-khairatabad/article71834837.ece",
-    "time": "2026-12-19T16:43:36+05:30",
+    "headline": "Election petitioner can be declared elected candidate if there are only two candidates: HC",
+    "summary": "Justice B. Vijayasen Reddy of the HC citing the apex court verdict observed that an election petitioner could be declared as elected candidate following disqualification of the MLA ‘if there are only two contesting…",
+    "link": "https://www.thehindu.com/news/national/telangana/election-petitioner-can-be-declared-elected-candidate-if-there-are-only-two-candidates-hc/article71835811.ece",
+    "time": "2026-12-19T21:29:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Hyderabad Book Fair open till December 28",
-    "summary": "The Hyderabad Book Fair has about 368 stalls, with free entry for students and ₹10 ticket for adults",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/money-is-not-permanent-knowledge-is-telangana-culture-minister-at-book-fair-inauguration/article71832228.ece",
-    "time": "2026-12-19T15:55:27+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Faculty development programme on AI, embedded systems concludes at KITS Warangal",
+    "headline": "Over 27,000 booked for wrong-side driving",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/faculty-development-programme-on-ai-embedded-systems-concludes-at-kits-warangal/article71834208.ece",
-    "time": "2026-12-19T15:33:44+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/over-27000-booked-for-wrong-side-driving/article71835725.ece",
+    "time": "2026-12-19T21:14:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Congress, BJP condemn attack on Telugu media office in Hyderabad, demand stern action",
+    "headline": "A.P. authorities take to removal of sand-bags bund across Tungabhadra",
+    "summary": "Action follows after Telangana writes to Tungabhadra Board on the obstruction",
+    "link": "https://www.thehindu.com/news/national/telangana/ap-authorities-take-to-removal-of-sand-bags-bund-across-tungabhadra/article71835412.ece",
+    "time": "2026-12-19T21:06:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "No fresh Nipah cases reported in Telangana for seventh consecutive day",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/congress-bjp-condemn-attack-on-telugu-media-office-in-hyderabad-demand-stern-action/article71834608.ece",
-    "time": "2026-12-19T15:30:05+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/no-fresh-nipah-cases-reported-in-telangana-for-seventh-consecutive-day/article71835748.ece",
+    "time": "2026-12-19T21:04:07+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "ED’s money laundering probe leads to discovery of food ancillary units adulterating ghee with palmolein oil",
+    "headline": "Questions raised over BKB Transport winning Chinakuri coal mine tender despite debarment order",
+    "summary": "Bharat Coking Coal Limited issued a two-year debarment order against BKB Transport on March 24, 2022. Despite this order, BKB submitted its bid for the Chinakuri mine on September 28, 2022 and Eastern Coalfields Limited…",
+    "link": "https://www.thehindu.com/news/national/west-bengal/questions-raised-over-bkb-transport-winning-chinakuri-coal-mine-tender-despite-debarment-order/article71836055.ece",
+    "time": "2026-12-19T22:56:06+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "West Bengal mine explosion LIVE: CM Adhikari says bodies of miners likely to be handed over to families from December 21, rescue operation enters final stages",
+    "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+    "time": "2026-12-19T22:54:30+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Absence of economic drivers pushes real-estate sector in Vijayawada into stagnant mode",
+    "summary": "According to information from CREDAI, the sector reported 5 to 10 per cent growth this year compared with 2025, which is considered negligible; even brokers engaged in rental business have reported little to no activity…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/absence-of-economic-drivers-pushes-real-estate-sector-in-vijayawada-into-stagnant-mode/article71835077.ece",
+    "time": "2026-12-19T22:50:35+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Man held over AI-generated tiger image triggering panic in Nellore village",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/eds-money-laundering-probe-leads-to-discovery-of-food-ancillary-units-adulterating-ghee-with-palmolein-oil/article71835052.ece",
-    "time": "2026-12-19T18:23:19+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/man-held-over-ai-generated-tiger-image-triggering-panic-in-nellore-village/article71835592.ece",
+    "time": "2026-12-19T22:49:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "RPF organises yoga, fitness session for staff, public",
+    "headline": "Draft guidelines on social media curbs for children finalised after considering all stakeholders, says NCPCR",
+    "summary": "The guidelines cover social media, gaming, messaging, video-sharing, AI and education services accessed by anyone under 18, including foreign platforms serving India",
+    "link": "https://www.thehindu.com/news/national/ncpcr-releases-draft-guidelines-on-social-media-use-by-children-seeks-public-comments/article71834321.ece",
+    "time": "2026-12-19T22:46:38+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/rpf-organises-yoga-fitness-session-for-staff-public/article71834915.ece",
-    "time": "2026-12-19T18:20:41+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Northwest India will be ‘the worst sufferer’ of delimitation: Manish Tewari",
-    "summary": "There will be increase of only 22 seats in northwest India, including J&K, Himachal Pradesh, Punjab, Haryana, Delhi, and Chandigarh, if the Act is implemented, Congress MP from Chandigarh says",
-    "link": "https://www.thehindu.com/news/national/northwest-india-will-be-the-worst-sufferer-of-delimitation-manish-tewari/article71834930.ece",
-    "time": "2026-12-19T18:18:32+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Priyanka Gandhi Vadra terms probe against Sonia Gandhi 'completely political'",
-    "summary": "The Congress MP was in Wayanad as part of a two-day visit to her Lok Sabha constituency in Wayanad",
-    "link": "https://www.thehindu.com/news/national/kerala/priyanka-gandhi-vadra-terms-probe-against-sonia-gandhi-completely-political/article71834935.ece",
-    "time": "2026-12-19T18:17:33+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Azam Khan asks Akhilesh Yadav to shed 'excessive tolerance'; SP chief says candle must melt to give light",
-    "summary": "Akhilesh Yadav needs to express anger and take a tough stand against those whose actions harm the party, Azam Khan said",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/azam-khan-asks-akhilesh-yadav-to-shed-excessive-tolerance-sp-chief-says-candle-must-melt-to-give-light/article71834679.ece",
-    "time": "2026-12-19T18:07:21+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Police serve fresh notice to Abhishek Banerjee over alleged irregularities in Sebashray camps",
-    "summary": "“A team from Bishnupur police station visited the Diamond Harbour MP's Kalighat residence to seek answers to several queries that investigators said remained unresolved,” an official said",
-    "link": "https://www.thehindu.com/news/national/west-bengal/police-serve-fresh-notice-to-abhishek-banerjee-over-alleged-irregularities-in-sebashray-camps/article71835057.ece",
-    "time": "2026-12-19T17:58:34+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-civic-body-unveils-24-sanitation-vehicles-worth-425-crore/article71835514.ece",
+    "time": "2026-12-19T22:42:48+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,7 +365,28 @@
   ],
   "world": [
    {
-    "headline": "Dune apologises for costume designer's comments after China premiere cancelled",
+    "headline": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+    "time": "2026-12-19T17:22:40+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+    "time": "2026-12-19T15:59:59+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+    "time": "2026-12-19T13:01:23+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
     "time": "2026-12-19T12:37:58+00:00",
@@ -383,27 +404,6 @@
     "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro",
     "time": "2026-12-19T05:13:33+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Fiji extends state of disaster as El Niño fuels severe drought",
-    "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-    "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo",
-    "time": "2026-12-19T04:47:47+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
-    "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
-    "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo",
-    "time": "2026-12-19T03:33:24+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-    "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-    "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko",
-    "time": "2026-12-19T03:10:23+00:00",
     "source": "BBC News"
    }
   ]
