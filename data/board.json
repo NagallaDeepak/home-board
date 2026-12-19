@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T20:28:18.309704+00:00",
+ "updatedAt": "2026-12-19T23:22:07.579563+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,37 +8,37 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 39.6,
-    "feels": 31.8,
-    "hum": 49,
-    "wind": 6.4,
+    "t": 32.6,
+    "feels": 26.1,
+    "hum": 55,
+    "wind": 2.5,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-19",
      "hi": 41.7,
-     "lo": 30.0,
+     "lo": 29.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 20.6
+     "gustMph": 19.0
     },
     {
      "date": "2026-12-20",
      "hi": 38.2,
-     "lo": 27.0,
+     "lo": 25.5,
      "code": 3,
      "rain": 5,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-21",
      "hi": 45.0,
      "lo": 33.6,
      "code": 73,
-     "rain": 51,
+     "rain": 48,
      "rainMm": 3.2,
      "gustMph": 31.8
     },
@@ -56,7 +56,7 @@
      "hi": 50.6,
      "lo": 36.2,
      "code": 53,
-     "rain": 27,
+     "rain": 32,
      "rainMm": 0.5,
      "gustMph": 37.8
     }
@@ -69,11 +69,11 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.6,
-    "feels": 22.6,
-    "hum": 68,
-    "wind": 3.9,
-    "code": 3
+    "t": 20.2,
+    "feels": 19.7,
+    "hum": 57,
+    "wind": 4.4,
+    "code": 2
    },
    "days": [
     {
@@ -130,10 +130,10 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.2,
-    "feels": 27.1,
-    "hum": 90,
-    "wind": 3.3,
+    "t": 22.2,
+    "feels": 26.1,
+    "hum": 93,
+    "wind": 2.1,
     "code": 3
    },
    "days": [
@@ -142,7 +142,7 @@
      "hi": 30.2,
      "lo": 21.9,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 11.4
     },
@@ -160,7 +160,7 @@
      "hi": 29.6,
      "lo": 21.0,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 11.2
     },
@@ -277,49 +277,63 @@
   ],
   "india": [
    {
+    "headline": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+    "summary": "The India-Pakistan International Border Guarding Force killed the armed intruder along the front in Punjab's Ferozepur district in the early hours of December 17",
+    "link": "https://www.thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+    "time": "2026-12-20T04:40:19+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
+    "summary": "Among other districts, Hooghly has 44.12 lakh electors, Nadia 39.74 lakh and Purba Bardhaman 37.90 lakh",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengals-draft-voter-list-puts-electorate-at-685-crore-south-24-parganas-has-most-electors/article71836362.ece",
+    "time": "2026-12-20T03:31:45+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+    "summary": "Three mine rescue teams are presently deployed underground, two teams will accompany Indian Army divers to undertake further search operations inside the mine; eight bodies are yet to be retrieved, officials said",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-chinakuri-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-19-2026/article71833928.ece",
+    "time": "2026-12-20T02:27:25+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "INLD leader alleges regional bias in Haryana’s medical faculty pay policy",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/haryana/inld-leader-alleges-regional-bias-in-haryanas-medical-faculty-pay-policy/article71836351.ece",
+    "time": "2026-12-20T02:08:34+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Degree, with a side of dowry",
+    "summary": "India’s educated elite haven’t abandoned dowry; they’ve just priced their sons higher because of their education. Sometimes the demands are in gold; sometimes, they’re given a respectable new vocabulary: funding…",
+    "link": "https://www.thehindu.com/news/national/maharashtra/degree-with-a-side-of-dowry/article71823674.ece",
+    "time": "2026-12-20T01:18:28+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
     "summary": "The direction follows an investigation into alleged irregularities in the transfer of revenue records pertaining to government gomala land in Survey No. 150, Hulikunte village.",
     "link": "https://www.thehindu.com/news/cities/bangalore/karnataka-lokayukta-probes-alleged-irregularities-in-khata-transfer-of-34-acres/article71835737.ece",
     "time": "2026-12-20T00:48:21+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Four-year-old boy dies in hit-and-run crash in Bengaluru",
-    "summary": "The boy was walking with his mother near the government school in Amarajyothi Layout, near Hennur, when the incident occurred.",
-    "link": "https://www.thehindu.com/news/cities/bangalore/four-year-old-boy-dies-in-hit-and-run-crash-in-bengaluru/article71836086.ece",
-    "time": "2026-12-20T00:48:15+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Unidentified women booked for causing public nuisance in Bengaluru’s Koramangala",
-    "summary": "The purported video shows four to five women attacking another woman on the road, pulling her hair and assaulting her.",
-    "link": "https://www.thehindu.com/news/cities/bangalore/unidentified-women-booked-for-causing-public-nuisance-in-bengalurus-koramangala/article71836121.ece",
-    "time": "2026-12-20T00:48:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "INLD leader Sampat Singh accuses Haryana BJP of regional bias in doctors’ pay",
-    "summary": "While welcoming better remuneration for faculty at Karnal to help retain medical talent, he alleged that the selective implementation of the package amounted to regional favouritism at the cost of public healthcare.",
-    "link": "https://www.thehindu.com/news/cities/Delhi/inld-leader-sampat-singh-accuses-haryana-bjp-of-regional-bias-in-doctors-pay/article71835674.ece",
-    "time": "2026-12-20T00:44:24+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
-    "summary": "He was agitating in Nagpur during the Winter Session of the Maharashtra Legislature, urging immediate financial and policy action for drought-affected farmers, agricultural labourers and rural women.",
-    "link": "https://www.thehindu.com/news/national/maharashtra/just-a-brief-pause-rohit-pawar-hospitalised-after-sustained-agitation-for-farmers/article71835544.ece",
-    "time": "2026-12-20T00:37:27+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Army divers join Chinakuri search operation; toll remains at 42",
-    "summary": "34 bodies handed over for post-mortem, eight bodies located, says Chief Minister; presence of water in the underground mine slows down efforts; three, including director of mine operator, surrender before court",
-    "link": "https://www.thehindu.com/news/national/west-bengal/army-divers-to-join-chinakuri-search-operation-toll-remains-at-42/article71835834.ece",
-    "time": "2026-12-20T00:31:30+05:30",
-    "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+    "summary": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+    "time": "2026-12-19T17:31:42-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Will more Epstein files be released?",
+    "summary": "Lawmakers this week overrode President Trump's veto of a second Jeffrey Epstein transparency bill. Will the new law force the release of more files related to the convicted sex offender?",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6085475/will-more-epstein-files-be-released",
+    "time": "2026-12-19T17:27:20-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Congress passes first farm bill in eight years, updating subsidies for farmers",
     "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
@@ -347,23 +361,23 @@
     "link": "https://www.npr.org/2026/12/18/nx-s1-6081493/hundreds-of-mourners-remember-jacky-liang-at-his-funeral-in-brooklyn",
     "time": "2026-12-18T18:09:49-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "A new kind of synthetic opioid – ten times as potent as fentanyl — is on the rise",
-    "summary": "Orphines are a class of drug roughly ten times as potent as fentanyl. NPR's Scott Detrow talks with freelance reporter Jonathan Moens about his new report that details its rise.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6079886/a-new-kind-of-synthetic-opioid-ten-times-as-potent-as-fentanyl-is-on-the-rise",
-    "time": "2026-12-18T17:03:54-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-    "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
-    "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-    "time": "2026-12-18T10:53:15-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
+    "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
+    "time": "2026-12-19T23:05:29+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
+    "time": "2026-12-19T20:38:17+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
     "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
@@ -390,20 +404,6 @@
     "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
     "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
     "time": "2026-12-19T15:59:59+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
-    "time": "2026-12-19T13:01:23+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-    "time": "2026-12-19T12:37:58+00:00",
     "source": "BBC News"
    }
   ]
