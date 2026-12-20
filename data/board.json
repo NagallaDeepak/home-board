@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T19:27:51.735986+00:00",
+ "updatedAt": "2026-12-20T22:41:51.874244+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 30.8,
-    "feels": 22.6,
-    "hum": 68,
-    "wind": 7.3,
-    "code": 3
+    "t": 31.5,
+    "feels": 23.9,
+    "hum": 56,
+    "wind": 4.8,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-20",
-     "hi": 36.8,
+     "hi": 37.7,
      "lo": 28.3,
      "code": 3,
-     "rain": 3,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 18.8
     },
     {
      "date": "2026-12-21",
-     "hi": 43.8,
-     "lo": 30.3,
-     "code": 71,
-     "rain": 74,
-     "rainMm": 2.2,
-     "gustMph": 41.4
+     "hi": 44.9,
+     "lo": 31.9,
+     "code": 73,
+     "rain": 79,
+     "rainMm": 2.8,
+     "gustMph": 34.2
     },
     {
      "date": "2026-12-22",
-     "hi": 41.4,
+     "hi": 41.2,
      "lo": 31.6,
      "code": 3,
-     "rain": 0,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 20.1
+     "gustMph": 22.6
     },
     {
      "date": "2026-12-23",
-     "hi": 50.0,
-     "lo": 36.1,
+     "hi": 49.7,
+     "lo": 36.2,
      "code": 3,
-     "rain": 22,
+     "rain": 17,
      "rainMm": 0.0,
-     "gustMph": 31.8
+     "gustMph": 30.4
     },
     {
      "date": "2026-12-24",
-     "hi": 59.9,
-     "lo": 49.8,
+     "hi": 59.8,
+     "lo": 49.1,
      "code": 63,
-     "rain": 97,
-     "rainMm": 22.7,
-     "gustMph": 62.4
+     "rain": 98,
+     "rainMm": 34.4,
+     "gustMph": 57.3
     }
    ],
-   "alert": "Mon: wind gusts up to 41 mph"
+   "alert": null
   },
   {
    "id": "hyderabad",
@@ -69,35 +69,26 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 24.2,
-    "feels": 23.6,
+    "t": 20.2,
+    "feels": 18.6,
     "hum": 43,
-    "wind": 3.6,
-    "code": 3
+    "wind": 3.7,
+    "code": 2
    },
    "days": [
     {
-     "date": "2026-12-20",
-     "hi": 29.3,
-     "lo": 18.6,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.3
-    },
-    {
      "date": "2026-12-21",
-     "hi": 30.4,
-     "lo": 19.0,
+     "hi": 30.5,
+     "lo": 19.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 14.8
     },
     {
      "date": "2026-12-22",
-     "hi": 29.6,
-     "lo": 19.3,
+     "hi": 29.3,
+     "lo": 18.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -106,20 +97,29 @@
     {
      "date": "2026-12-23",
      "hi": 29.7,
-     "lo": 18.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.8
-    },
-    {
-     "date": "2026-12-24",
-     "hi": 28.1,
      "lo": 18.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 15.9
+    },
+    {
+     "date": "2026-12-24",
+     "hi": 27.9,
+     "lo": 18.1,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.0
+    },
+    {
+     "date": "2026-12-25",
+     "hi": 27.8,
+     "lo": 18.2,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 19.2
     }
    ],
    "alert": null
@@ -130,25 +130,25 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 25.8,
-    "feels": 28.7,
-    "hum": 65,
-    "wind": 1.7,
+    "t": 21.3,
+    "feels": 24.2,
+    "hum": 87,
+    "wind": 1.9,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-20",
-     "hi": 30.6,
-     "lo": 22.0,
+     "date": "2026-12-21",
+     "hi": 31.0,
+     "lo": 20.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 12.8
+     "gustMph": 12.3
     },
     {
-     "date": "2026-12-21",
-     "hi": 31.1,
+     "date": "2026-12-22",
+     "hi": 30.1,
      "lo": 21.2,
      "code": 3,
      "rain": 0,
@@ -156,31 +156,31 @@
      "gustMph": 12.5
     },
     {
-     "date": "2026-12-22",
-     "hi": 30.0,
-     "lo": 20.9,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 11.0
-    },
-    {
      "date": "2026-12-23",
-     "hi": 30.8,
-     "lo": 20.4,
+     "hi": 30.7,
+     "lo": 20.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.4
     },
     {
      "date": "2026-12-24",
      "hi": 29.7,
-     "lo": 20.0,
+     "lo": 20.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 16.6
+    },
+    {
+     "date": "2026-12-25",
+     "hi": 29.9,
+     "lo": 19.5,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 19.9
     }
    ],
    "alert": null
@@ -277,6 +277,34 @@
   ],
   "india": [
    {
+    "headline": "AMPRS develops plant-based mosquito-repellent cream",
+    "summary": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
+    "link": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
+    "time": "2026-12-21T01:25:38+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Haryana Congress holds women’s empowerment, leadership training camp",
+    "summary": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign",
+    "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
+    "time": "2026-12-21T01:15:38+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Cochin Carnival celebrations kick off",
+    "summary": "Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag",
+    "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
+    "time": "2026-12-21T01:05:37+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
+    "summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of…",
+    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
+    "time": "2026-12-21T00:52:05+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
     "summary": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.",
     "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
@@ -289,37 +317,23 @@
     "link": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
     "time": "2026-12-21T00:21:32+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Karnataka: JD(S) leader H.D Kumaraswamy urges women to prepare to contest 112 Assembly seats in 2028",
-    "summary": "He said the public should begin working now towards a “Rama Rajya” administration envisioned by Mahatma Gandhi, calling for relief from the hardships confronting women, youth, and low-income families, alongside stronger…",
-    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece",
-    "time": "2026-12-21T00:21:04+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts",
-    "summary": "The police are examining the technical aspects of the cyber intrusion, including its source, with the assistance of ethical hackers and technical experts.",
-    "link": "https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece",
-    "time": "2026-12-21T00:16:46+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Agriculture success in India but challenges remain",
-    "summary": "Technology and regional cooperation, and support by institutions can help build resilient agricultural futures",
-    "link": "https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece",
-    "time": "2026-12-21T00:14:05+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Laser-lit weddings put pilots’ vision at risk near Delhi’s IGI Airport",
-    "summary": "Delhi recorded 147 laser-interference incidents in 2025, accounting for nearly 30% of the incidents reported across 21 major airports; police say two to three complaints from ATC in the past 15–16 months yielded no…",
-    "link": "https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece",
-    "time": "2026-12-20T23:57:54+05:30",
-    "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Schools limiting screen time",
+    "summary": "School districts across the nation are starting to rethink technology in schools, swapping screens for hands-on learning.",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6077478-e1/schools-limiting-screen-time",
+    "time": "2026-12-20T17:28:52-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Why the 1914 Christmas truce still has meaning today",
+    "summary": "NPR's Felix Contreras visits a memorial commemorating one of the most improbable moments in military history, the 1914 Christmas truce, to learn what lessons it holds for us today.",
+    "link": "https://www.npr.org/2026/12/20/nx-s1-6081550/why-the-1914-christmas-truce-still-has-meaning-today",
+    "time": "2026-12-20T17:28:50-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Somerville, Mass., is hosting a 'Seinfeld'-style Festivus celebration",
     "summary": "One Massachusetts city plans to recreate a fictional holiday from the sitcom \"Seinfeld.\" NPR's Ayesha Rascoe talks to Mayor Jake Wilson about Somerville's event.",
@@ -347,23 +361,16 @@
     "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
     "time": "2026-12-19T17:31:42-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Will more Epstein files be released?",
-    "summary": "Lawmakers this week overrode President Trump's veto of a second Jeffrey Epstein transparency bill. Will the new law force the release of more files related to the convicted sex offender?",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6085475/will-more-epstein-files-be-released",
-    "time": "2026-12-19T17:27:20-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-    "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
-    "time": "2026-12-19T07:37:34-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+    "time": "2026-12-20T22:19:15+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
@@ -383,13 +390,6 @@
     "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
     "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
     "time": "2026-12-20T16:23:27+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-    "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-    "time": "2026-12-20T15:50:30+00:00",
     "source": "BBC News"
    },
    {
