@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T22:41:51.874244+00:00",
+ "updatedAt": "2026-12-21T01:50:49.713978+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,11 +8,11 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 31.5,
-    "feels": 23.9,
-    "hum": 56,
-    "wind": 4.8,
-    "code": 0
+    "t": 30.3,
+    "feels": 23.4,
+    "hum": 68,
+    "wind": 3.8,
+    "code": 1
    },
    "days": [
     {
@@ -22,20 +22,20 @@
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 18.8
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-21",
-     "hi": 44.9,
-     "lo": 31.9,
-     "code": 73,
-     "rain": 79,
-     "rainMm": 2.8,
-     "gustMph": 34.2
+     "hi": 44.8,
+     "lo": 30.0,
+     "code": 71,
+     "rain": 85,
+     "rainMm": 2.1,
+     "gustMph": 37.8
     },
     {
      "date": "2026-12-22",
-     "hi": 41.2,
+     "hi": 41.5,
      "lo": 31.6,
      "code": 3,
      "rain": 1,
@@ -44,21 +44,21 @@
     },
     {
      "date": "2026-12-23",
-     "hi": 49.7,
-     "lo": 36.2,
+     "hi": 50.5,
+     "lo": 36.3,
      "code": 3,
      "rain": 17,
      "rainMm": 0.0,
-     "gustMph": 30.4
+     "gustMph": 29.8
     },
     {
      "date": "2026-12-24",
-     "hi": 59.8,
-     "lo": 49.1,
-     "code": 63,
+     "hi": 59.9,
+     "lo": 49.3,
+     "code": 82,
      "rain": 98,
-     "rainMm": 34.4,
-     "gustMph": 57.3
+     "rainMm": 34.7,
+     "gustMph": 56.4
     }
    ],
    "alert": null
@@ -69,11 +69,11 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 20.2,
-    "feels": 18.6,
-    "hum": 43,
-    "wind": 3.7,
-    "code": 2
+    "t": 19.5,
+    "feels": 18.3,
+    "hum": 49,
+    "wind": 3.4,
+    "code": 3
    },
    "days": [
     {
@@ -130,11 +130,11 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.3,
-    "feels": 24.2,
-    "hum": 87,
-    "wind": 1.9,
-    "code": 3
+    "t": 21.5,
+    "feels": 24.1,
+    "hum": 84,
+    "wind": 2.8,
+    "code": 0
    },
    "days": [
     {
@@ -178,7 +178,7 @@
      "hi": 29.9,
      "lo": 19.5,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 19.9
     }
@@ -188,6 +188,13 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
+    "summary": "According to the organisers, the school remains committed to empowering young women through education, discipline, values and confidence. They say its alumnae has gone on to excel in diverse professions across the world",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/fort-catholic-girls-school-holds-jubilee-marathon-as-part-of-175th-year-celebrations/article71837813.ece",
+    "time": "2026-12-20T23:12:28+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Curricula must keep pace with technology, says former Governor",
     "summary": "",
@@ -221,13 +228,6 @@
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/serve-society-with-gratitude-compassion-niti-aayog-member-to-aiims-graduates/article71838470.ece",
     "time": "2026-12-20T21:30:11+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "APSRTC outsourced employees plan Statewide strike over pending demands",
-    "summary": "Union to submit representations to District Collectors and labour officials on December 21, seeking redressal of grievances over wages, welfare benefits and job security",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-outsourced-employees-plan-statewide-strike-over-pending-demands/article71838801.ece",
-    "time": "2026-12-20T21:28:20+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,6 +277,34 @@
   ],
   "india": [
    {
+    "headline": "India at historic juncture with women’s reservation and trade deals: PM Modi",
+    "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
+    "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
+    "time": "2026-12-21T07:07:51+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Trial and error",
+    "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention…",
+    "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
+    "time": "2026-12-21T07:06:00+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
+    "summary": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second…",
+    "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
+    "time": "2026-12-21T06:36:31+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
+    "summary": "For the benefit of industries across Coimbatore, Tiruppur, Erode, the Nilgiris and Karur districts, there is a need to develop Coimbatore International Airport as a major regional air cargo gateway for South India,…",
+    "link": "https://www.thehindu.com/news/cities/Coimbatore/efforts-initiated-to-strengthen-air-cargo-infrastructure-in-coimbatore/article71839040.ece",
+    "time": "2026-12-21T06:32:47+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "AMPRS develops plant-based mosquito-repellent cream",
     "summary": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
     "link": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
@@ -288,34 +316,6 @@
     "summary": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign",
     "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
     "time": "2026-12-21T01:15:38+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Cochin Carnival celebrations kick off",
-    "summary": "Fort Kochi MLA Mohammed Shiyas hoisted the carnival flag",
-    "link": "https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece",
-    "time": "2026-12-21T01:05:37+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi",
-    "summary": "Following the National Board for Wildlife granting approval for survey and investigation for the proposed Mekedatu Balancing Reservoir Project, Dr. Gubbi in his letter to the Minister has warned of escalation of…",
-    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece",
-    "time": "2026-12-21T00:52:05+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Karnataka Legislature’s special session set to adopt resolution against delimitation",
-    "summary": "The government is also expected to reiterate its support for women’s reservation while articulating its concerns about the delimitation exercise and its possible impact on southern States.",
-    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece",
-    "time": "2026-12-21T00:25:38+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet",
-    "summary": "In a recorded video address to the Janata Dal (Secular)’s women’s convention, ‘Matru Shakti Abhivandana’, held at Maruru Hand Post in Magadi on the outskirts of Bengaluru city, Mr. Modi said the Congress was attacking…",
-    "link": "https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece",
-    "time": "2026-12-21T00:21:32+05:30",
     "source": "The Hindu"
    }
   ],
