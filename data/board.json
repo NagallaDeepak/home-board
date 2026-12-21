@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T01:50:49.713978+00:00",
+ "updatedAt": "2026-12-21T08:27:03.987540+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 30.3,
-    "feels": 23.4,
-    "hum": 68,
-    "wind": 3.8,
-    "code": 1
+    "t": 32.8,
+    "feels": 26.0,
+    "hum": 67,
+    "wind": 4.2,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-20",
-     "hi": 37.7,
-     "lo": 28.3,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 17.2
-    },
-    {
      "date": "2026-12-21",
-     "hi": 44.8,
-     "lo": 30.0,
-     "code": 71,
-     "rain": 85,
-     "rainMm": 2.1,
-     "gustMph": 37.8
+     "hi": 44.9,
+     "lo": 30.4,
+     "code": 53,
+     "rain": 73,
+     "rainMm": 1.5,
+     "gustMph": 39.4
     },
     {
      "date": "2026-12-22",
-     "hi": 41.5,
-     "lo": 31.6,
+     "hi": 39.5,
+     "lo": 31.3,
      "code": 3,
-     "rain": 1,
+     "rain": 18,
      "rainMm": 0.0,
-     "gustMph": 22.6
+     "gustMph": 23.9
     },
     {
      "date": "2026-12-23",
-     "hi": 50.5,
-     "lo": 36.3,
+     "hi": 50.4,
+     "lo": 35.2,
      "code": 3,
-     "rain": 17,
+     "rain": 14,
      "rainMm": 0.0,
-     "gustMph": 29.8
+     "gustMph": 32.7
     },
     {
      "date": "2026-12-24",
-     "hi": 59.9,
-     "lo": 49.3,
-     "code": 82,
+     "hi": 60.2,
+     "lo": 50.4,
+     "code": 63,
      "rain": 98,
-     "rainMm": 34.7,
-     "gustMph": 56.4
+     "rainMm": 31.8,
+     "gustMph": 64.4
+    },
+    {
+     "date": "2026-12-25",
+     "hi": 61.8,
+     "lo": 35.8,
+     "code": 81,
+     "rain": 87,
+     "rainMm": 44.5,
+     "gustMph": 74.5
     }
    ],
    "alert": null
@@ -69,35 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 19.5,
-    "feels": 18.3,
-    "hum": 49,
-    "wind": 3.4,
-    "code": 3
+    "t": 29.9,
+    "feels": 28.6,
+    "hum": 21,
+    "wind": 4.6,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-21",
-     "hi": 30.5,
-     "lo": 19.1,
+     "hi": 30.1,
+     "lo": 18.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-22",
-     "hi": 29.3,
-     "lo": 18.8,
+     "hi": 28.4,
+     "lo": 18.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 14.1
     },
     {
      "date": "2026-12-23",
-     "hi": 29.7,
-     "lo": 18.0,
+     "hi": 29.5,
+     "lo": 18.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -105,8 +105,8 @@
     },
     {
      "date": "2026-12-24",
-     "hi": 27.9,
-     "lo": 18.1,
+     "hi": 27.7,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -114,12 +114,12 @@
     },
     {
      "date": "2026-12-25",
-     "hi": 27.8,
-     "lo": 18.2,
+     "hi": 27.5,
+     "lo": 17.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 19.9
     }
    ],
    "alert": null
@@ -130,17 +130,17 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.5,
-    "feels": 24.1,
-    "hum": 84,
-    "wind": 2.8,
-    "code": 0
+    "t": 30.3,
+    "feels": 33.1,
+    "hum": 45,
+    "wind": 1.8,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-21",
-     "hi": 31.0,
-     "lo": 20.8,
+     "hi": 30.6,
+     "lo": 20.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -148,39 +148,39 @@
     },
     {
      "date": "2026-12-22",
-     "hi": 30.1,
-     "lo": 21.2,
+     "hi": 29.5,
+     "lo": 21.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 12.5
+     "gustMph": 11.2
     },
     {
      "date": "2026-12-23",
-     "hi": 30.7,
-     "lo": 20.2,
+     "hi": 30.4,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-24",
-     "hi": 29.7,
-     "lo": 20.1,
+     "hi": 29.5,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.6
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-25",
      "hi": 29.9,
-     "lo": 19.5,
+     "lo": 19.6,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.9
+     "gustMph": 19.0
     }
    ],
    "alert": null
@@ -188,6 +188,34 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Four killed after speeding tipper hits autorickshaw near Avanigadda in Krishna district",
+    "summary": "Police launch a search for the tipper driver, Avanigadda DSP R.R.V.S. Abhishek says",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/four-killed-after-speeding-tipper-hits-autorickshaw-near-avanigadda-in-krishna-district/article71840296.ece",
+    "time": "2026-12-21T13:37:20+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Hospital superintendent among three more arrested in Visakhapatnam kidney racket case",
+    "summary": "A medical committee flags the hospital’s lack of registration with Jeevandan Andhra Pradesh, the State’s organ transplant programme",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/hospital-superintendent-among-three-more-arrested-in-visakhapatnam-kidney-racket-case/article71840005.ece",
+    "time": "2026-12-21T13:18:41+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Midthur Tahsildar suspended for dereliction of duty",
+    "summary": "Suspension is part of disciplinary proceedings and will remain in effect until the completion of further inquiry, says an official press release; Midthur ranked as the worst-performing mandal in Andhra Pradesh in the…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
+    "time": "2026-12-21T11:12:56+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "BJP National Executive adopts 10 resolutions to take welfare to the last person",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-national-executive-adopts-10-resolutions-to-take-welfare-to-the-last-person/article71838573.ece",
+    "time": "2026-12-21T11:05:01+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Fort Catholic Girls’ School holds jubilee marathon as part of 175th year celebrations",
     "summary": "According to the organisers, the school remains committed to empowering young women through education, discipline, values and confidence. They say its alumnae has gone on to excel in diverse professions across the world",
@@ -200,34 +228,6 @@
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/curricula-must-keep-pace-with-technology-says-former-governor/article71838210.ece",
     "time": "2026-12-20T22:22:52+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Midthur Tahsildar suspended for dereliction of duty",
-    "summary": "Suspension is part of disciplinary proceedings and will remain in effect until the completion of further inquiry, says an official press release; Midthur ranked as the worst-performing mandal in Andhra Pradesh in the…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nandyal-collector-suspends-midthur-tahsildar-over-land-mutation-irregularities/article71837492.ece",
-    "time": "2026-12-20T21:57:22+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Thousands visit temples in Visakhapatnam, Anakapalli for Vaikunta Ekadasi",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/thousands-visit-temples-in-visakhapatnam-anakapalli-for-vaikunta-ekadasi/article71838804.ece",
-    "time": "2026-12-20T21:51:59+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Fast-track master plan roads to Bhogapuram airport, says Ketan Garg",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/fast-track-master-plan-roads-to-bhogapuram-airport-says-ketan-garg/article71838869.ece",
-    "time": "2026-12-20T21:31:06+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Serve society with gratitude, compassion: NITI Aayog member to AIIMS graduates",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/serve-society-with-gratitude-compassion-niti-aayog-member-to-aiims-graduates/article71838470.ece",
-    "time": "2026-12-20T21:30:11+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,45 +277,45 @@
   ],
   "india": [
    {
-    "headline": "India at historic juncture with women’s reservation and trade deals: PM Modi",
-    "summary": "‘Next 25 years crucial for BJP,’ says Prime Minister Modi as he urges party to embrace new ideas; calls trade agreements an opportunity for Indian economy to grow multifold in coming years",
-    "link": "https://www.thehindu.com/news/national/india-at-historic-juncture-with-womens-reservation-and-trade-deals-pm-modi/article71838741.ece",
-    "time": "2026-12-21T07:07:51+05:30",
+    "headline": "How many good air days did your city get in 2026?",
+    "summary": "Pick a location and the camera prints its air-quality snapshot",
+    "link": "https://www.thehindu.com/infographics/2026-12-21/aqi-indian-cities-2026-cpcb-data-good-air-quality-index/index.html",
+    "time": "2026-12-21T13:40:31+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Trial and error",
-    "summary": "Documentary filmmaker Vishal Singh died in judicial custody after 17 months as an undertrial in an alleged Maoist conspiracy case. Despite repeated appeals from human rights organisations for urgent medical intervention…",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/trial-and-error/article71837794.ece",
-    "time": "2026-12-21T07:06:00+05:30",
+    "headline": "Four killed after speeding tipper hits autorickshaw near Avanigadda in Krishna district",
+    "summary": "Police launch a search for the tipper driver, Avanigadda DSP R.R.V.S. Abhishek says",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/four-killed-after-speeding-tipper-hits-autorickshaw-near-avanigadda-in-krishna-district/article71840296.ece",
+    "time": "2026-12-21T13:37:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Mathematics sits between the sciences and humanities, says Fields Medal winner Akshay Venkatesh",
-    "summary": "In the wake of AI companies being credited with solving major open problems, the professor emphasises the importance of understanding the purpose of a mathematical proof. He will be the featured speaker at the second…",
-    "link": "https://www.thehindu.com/sci-tech/science/mathematics-sits-between-the-sciences-and-humanities-says-fields-medal-recipient-akshay-venkatesh/article71838556.ece",
-    "time": "2026-12-21T06:36:31+05:30",
+    "headline": "How will the NCPCR’s proposed guidelines regulate children’s digital access? | Explained",
+    "summary": "The measures range from limiting contact with unknown adults to switching off features such as infinite scrolling and restricting the use of children’s personal data for advertising",
+    "link": "https://www.thehindu.com/sci-tech/technology/how-will-the-ncpcrs-proposed-guidelines-regulate-childrens-digital-access-explained/article71840361.ece",
+    "time": "2026-12-21T13:33:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Efforts initiated to strengthen air cargo infrastructure in Coimbatore",
-    "summary": "For the benefit of industries across Coimbatore, Tiruppur, Erode, the Nilgiris and Karur districts, there is a need to develop Coimbatore International Airport as a major regional air cargo gateway for South India,…",
-    "link": "https://www.thehindu.com/news/cities/Coimbatore/efforts-initiated-to-strengthen-air-cargo-infrastructure-in-coimbatore/article71839040.ece",
-    "time": "2026-12-21T06:32:47+05:30",
+    "headline": "Delhi Police registers FIR against Sonia Gandhi | Explained",
+    "summary": "What is Section 31 of the Representation of the People Act under which Sonia Gandhi has been booked? Why were Sections of the IPC invoked in the case?",
+    "link": "https://www.thehindu.com/news/national/delhi-police-registers-fir-against-sonia-gandhi/article71840287.ece",
+    "time": "2026-12-21T13:28:29+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "AMPRS develops plant-based mosquito-repellent cream",
-    "summary": "Cream available in four fragrances is claimed to keep mosquitoes at bay for at least three hours",
-    "link": "https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece",
-    "time": "2026-12-21T01:25:38+05:30",
+    "headline": "Hospital superintendent among three more arrested in Visakhapatnam kidney racket case",
+    "summary": "A medical committee flags the hospital’s lack of registration with Jeevandan Andhra Pradesh, the State’s organ transplant programme",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/hospital-superintendent-among-three-more-arrested-in-visakhapatnam-kidney-racket-case/article71840005.ece",
+    "time": "2026-12-21T13:18:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Haryana Congress holds women’s empowerment, leadership training camp",
-    "summary": "The Haryana Pradesh Congress has become the first State Congress Committee in the country to launch the women’s empowerment and leadership campaign",
-    "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece",
-    "time": "2026-12-21T01:15:38+05:30",
+    "headline": "Protest a democratic right, but Assembly vandalism unacceptable: Chhattisgarh CM Sai",
+    "summary": "‘Everyone has the right to express their views and stage protests in a democracy, but entering the temple of democracy and vandalising property is not the way. Such an act is completely unjustified and is being…",
+    "link": "https://www.thehindu.com/news/national/chhattisgarh/protest-a-democratic-right-but-assembly-vandalism-unacceptable-chhattisgarh-cm-sai/article71840269.ece",
+    "time": "2026-12-21T13:16:28+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
+    "headline": "Toddler at centre of one of Australia's biggest cold cases is dead, coroner rules",
+    "summary": "William Tyrrell, whose body has never been found, vanished while playing with his sister and foster mum in 2014.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd99d7pvz74o",
+    "time": "2026-12-21T07:25:04+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
     "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
     "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
-    "time": "2026-12-20T22:19:15+00:00",
+    "time": "2026-12-21T06:32:34+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'The young are dying': Drones carrying heroin plague skies of India's Punjab",
+    "summary": "Families in India's Punjab are losing their children to drug overdoses as drones ferry heroin across Pakistan's border.",
+    "link": "https://www.bbc.co.uk/news/videos/cke898jj03g8o",
+    "time": "2026-12-21T06:24:40+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Thai police launch trafficking probe as 240 foreigners found on islands",
+    "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o",
+    "time": "2026-12-21T04:56:57+00:00",
     "source": "BBC News"
    },
    {
     "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
     "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
     "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
-    "time": "2026-12-20T17:57:08+00:00",
+    "time": "2026-12-21T03:20:39+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-    "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo",
-    "time": "2026-12-20T17:12:28+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-    "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
-    "link": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro",
-    "time": "2026-12-20T16:23:27+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Vance calls out hecklers as he's booed at conservative conference",
-    "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
-    "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-    "time": "2026-12-20T15:29:13+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Maldives says it has documents showing historic claim to Chagos Islands",
-    "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-    "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
-    "time": "2026-12-20T13:11:23+00:00",
+    "headline": "Stanford student charged with rape is back in class - many on campus want to know why",
+    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo",
+    "time": "2026-12-21T02:48:47+00:00",
     "source": "BBC News"
    }
   ]
