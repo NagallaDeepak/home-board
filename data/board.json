@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T15:13:27.281702+00:00",
+ "updatedAt": "2026-12-22T20:57:57.527674+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,17 +8,17 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 39.2,
-    "feels": 31.4,
-    "hum": 59,
-    "wind": 7.4,
+    "t": 41.4,
+    "feels": 35.3,
+    "hum": 43,
+    "wind": 1.9,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-22",
-     "hi": 42.6,
-     "lo": 30.1,
+     "hi": 43.2,
+     "lo": 29.4,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
@@ -26,42 +26,42 @@
     },
     {
      "date": "2026-12-23",
-     "hi": 53.2,
-     "lo": 30.6,
+     "hi": 49.5,
+     "lo": 29.3,
      "code": 3,
-     "rain": 5,
+     "rain": 7,
      "rainMm": 0.0,
-     "gustMph": 23.5
+     "gustMph": 20.1
     },
     {
      "date": "2026-12-24",
-     "hi": 60.6,
-     "lo": 53.2,
+     "hi": 61.9,
+     "lo": 48.0,
      "code": 65,
      "rain": 100,
-     "rainMm": 49.5,
-     "gustMph": 58.2
+     "rainMm": 38.2,
+     "gustMph": 60.2
     },
     {
      "date": "2026-12-25",
-     "hi": 61.1,
-     "lo": 34.7,
-     "code": 81,
+     "hi": 63.5,
+     "lo": 34.4,
+     "code": 71,
      "rain": 100,
-     "rainMm": 38.7,
-     "gustMph": 60.4
+     "rainMm": 38.1,
+     "gustMph": 74.0
     },
     {
      "date": "2026-12-26",
-     "hi": 48.3,
-     "lo": 34.8,
+     "hi": 46.5,
+     "lo": 34.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 36.2
+     "gustMph": 35.8
     }
    ],
-   "alert": "Thu: wind gusts up to 58 mph · Thu: rain expected, about 50 mm"
+   "alert": "Thu: wind gusts up to 60 mph · Thu: rain expected, about 38 mm"
   },
   {
    "id": "hyderabad",
@@ -69,22 +69,13 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 23.8,
-    "feels": 24.6,
-    "hum": 59,
-    "wind": 4.3,
+    "t": 20.9,
+    "feels": 22.5,
+    "hum": 78,
+    "wind": 3.5,
     "code": 3
    },
    "days": [
-    {
-     "date": "2026-12-22",
-     "hi": 29.1,
-     "lo": 18.3,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.2
-    },
     {
      "date": "2026-12-23",
      "hi": 29.0,
@@ -120,6 +111,15 @@
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 20.6
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 27.2,
+     "lo": 18.0,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 19.5
     }
    ],
    "alert": null
@@ -130,22 +130,13 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.2,
-    "feels": 26.2,
-    "hum": 71,
-    "wind": 4.9,
-    "code": 3
+    "t": 21.5,
+    "feels": 24.7,
+    "hum": 89,
+    "wind": 1.7,
+    "code": 1
    },
    "days": [
-    {
-     "date": "2026-12-22",
-     "hi": 29.6,
-     "lo": 21.2,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.8
-    },
     {
      "date": "2026-12-23",
      "hi": 30.3,
@@ -181,6 +172,15 @@
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 19.2
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 29.3,
+     "lo": 20.6,
+     "code": 3,
+     "rain": 2,
+     "rainMm": 0.0,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -189,137 +189,144 @@
  "news": {
   "andhra": [
    {
-    "headline": "Andhra Pradesh targets 160 GW renewable energy capacity",
-    "summary": "Projects totalling 100 GW already approved, says Energy Minister",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-targets-160-gw-renewable-energy-capacity/article71845381.ece",
-    "time": "2026-12-22T20:41:35+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Minister orders action over poor mid-day meals at B-Camp Girls High School in Kurnool",
-    "summary": "Bharath Gupta directs Education Department officials to take action against those responsible for preparing mid-day meals at the school, emphasizing that students must be provided with quality and tasty food",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/minister-orders-action-over-poor-mid-day-meals-at-b-camp-girls-high-school-in-kurnool/article71845584.ece",
-    "time": "2026-12-22T20:36:38+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Ensure all eligible tribals get welfare benefits, Minister tells officials",
-    "summary": "Sandhya Rani seeks time-bound action plans to improve utilisation of ST Component funds",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ensure-all-eligible-tribals-get-welfare-benefits-minister-tells-officials/article71845850.ece",
-    "time": "2026-12-22T20:32:41+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Minister directs officials to expedite paddy procurement in Vizianagaram",
+    "headline": "Vizag’s medical clowns to perform at Mumbai’s Kala Ghoda festival",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/minister-directs-officials-to-expedite-paddy-procurement-in-vizianagaram/article71845610.ece",
-    "time": "2026-12-22T20:28:12+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vizags-medical-clowns-to-perform-at-mumbais-kala-ghoda-festival/article71845936.ece",
+    "time": "2026-12-22T23:49:11+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Renowned mathematician Srinivasa Ramanujan remembered",
+    "headline": "Amadalavalasa MLA stresses on power of education at Mega PTM",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/renowned-mathematician-srinivasa-ramanujan-remembered/article71845470.ece",
-    "time": "2026-12-22T20:25:05+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/amadalavalasa-mla-stresses-on-power-of-education-at-mega-ptm/article71845978.ece",
+    "time": "2026-12-22T22:44:51+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Andhra Pradesh reviewing school safety protocols, says Lokesh",
-    "summary": "HRD Minister asks headmasters and school development committee chairpersons to suggest measures to prevent incidents such as the Raptadu attack",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-reviewing-school-safety-protocols-says-lokesh/article71844734.ece",
-    "time": "2026-12-22T20:21:33+05:30",
+    "headline": "Mega PTM 5.0 draws over 64 lakh participants across Andhra Pradesh",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/mega-ptm-50-draws-over-64-lakh-participants-across-andhra-pradesh/article71846026.ece",
+    "time": "2026-12-22T21:27:04+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Health Minister urges Centre to set up AYUSH units at wellness centres in Vijayawada, Guntur",
+    "summary": "vijaHanding over a letter to Minister of State for Health and Family Welfare Prataprao Jadhav, Satya there is a need to make ayurveda and homeopathy medical services available to Central government employees, retired…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/health-minister-urges-centre-to-set-up-ayush-units-at-wellness-centres-in-vijayawada-guntur/article71845912.ece",
+    "time": "2026-12-22T21:12:41+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "SHRC Chairman questions prolonged stay of inmates at govt. observation home",
+    "summary": "Visiting the Observation Home for Boys in Vijayawada, Justice Murthy inquires about the capacity of the home, period of stay of the inmates, charges against the boys, quality of food provided and other facilities;…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/shrc-chairman-questions-prolonged-stay-of-inmates-at-govt-observation-home/article71845599.ece",
+    "time": "2026-12-22T21:03:23+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Complete Mahendra Tanaya reservoir diversion road within 4 weeks: Collector tells officials",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/complete-mahendra-tanaya-reservoir-diversion-road-within-4-weeks-collector-tells-officials/article71845798.ece",
+    "time": "2026-12-22T20:49:32+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "CM’s lies exposed one more time: KTR",
+    "headline": "Journalism must uphold truth, harmony and public trust: Jukkal MLA",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/cms-lies-exposed-one-more-time-ktr/article71845602.ece",
-    "time": "2026-12-22T20:30:23+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/journalism-must-uphold-truth-harmony-and-public-trust-jukkal-mla/article71846538.ece",
+    "time": "2026-12-23T00:32:07+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "National Handloom Expo begins in Hyderabad",
+    "headline": "Telangana to aim for hosting bigger sporting events: Revanth Reddy",
+    "summary": "State’s medal tally crosses 40 at Khelo India Games; Chief Minister says Young India Sports University will groom future Olympic medallists",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-to-aim-for-hosting-bigger-sporting-events-revanth-reddy/article71846522.ece",
+    "time": "2026-12-23T00:30:22+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Investment in sports is an effort towards nation-building: President Murmu",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/national-handloom-expo-begins-in-hyderabad/article71845767.ece",
-    "time": "2026-12-22T20:13:28+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
+    "time": "2026-12-23T00:28:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "CCMB unlocks African catfish’s survival secrets",
-    "summary": "This fish can gulp air when oxygen levels drop, burrow into mud when ponds begin to dry up and even move over land to survive adverse conditions",
-    "link": "https://www.thehindu.com/sci-tech/science/ccmb-unlocks-african-catfishs-survival-secrets/article71844936.ece",
-    "time": "2026-12-22T19:54:09+05:30",
+    "headline": "Six persons arrested for attack on Telugu TV channel’s office in Hyderabad",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/six-persons-arrested-for-attack-on-telugu-tv-channels-office-in-hyderabad/article71846351.ece",
+    "time": "2026-12-22T22:31:49+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "CM announces ₹6 cr. cash reward to those winning Olympic Gold from Telangana",
-    "summary": "He says the sports university will start functioning in all respects from Dec. 2028",
-    "link": "https://www.thehindu.com/news/national/telangana/cm-announces-6-cr-cash-reward-to-those-winning-olympic-gold-from-telangana/article71845455.ece",
-    "time": "2026-12-22T19:35:16+05:30",
+    "headline": "Hyderabad’s Old City metro road widening completion by March",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/old-city-metro-road-widening-completion-by-march/article71846197.ece",
+    "time": "2026-12-22T22:02:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana SIR 2026 | Final electoral roll out",
-    "summary": "Telangana has the highest percentage of voter deletions among all the States where the Special Intensive Revision (SIR) process has been completed",
+    "headline": "Telangana SIR 2026 | Final electoral roll out, deletion rate highest in the country at 22%",
+    "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-final-voter-list-published/article71845087.ece",
-    "time": "2026-12-22T19:13:51+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Don’t tarnish Telugu film industry’s image in name of drugs probe: BJP",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/dont-tarnish-telugu-film-industrys-image-in-name-of-drugs-probe-bjp/article71844710.ece",
-    "time": "2026-12-22T19:11:25+05:30",
+    "time": "2026-12-22T21:32:16+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Two dead, four injured in Davangere road accident",
-    "summary": "A car rams a truck near Kananakatte toll plaza on National Highway 50 in Jagalur",
-    "link": "https://www.thehindu.com/news/national/karnataka/two-dead-four-injured-in-davangere-road-accident/article71845045.ece",
-    "time": "2026-12-22T20:40:34+05:30",
+    "headline": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
+    "summary": "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP.",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
+    "time": "2026-12-23T02:06:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "NHRC seeks report from Tamil Nadu over denial of permission for Margazhi bhajans",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/nhrc-seeks-report-from-tamil-nadu-over-denial-of-permission-for-margazhi-bhajans/article71844895.ece",
-    "time": "2026-12-22T20:39:53+05:30",
+    "headline": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
+    "summary": "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders",
+    "link": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
+    "time": "2026-12-23T01:59:14+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Gen Z’s sense of justice should not become devoid of roots, says Binoy Viswam",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/gen-zs-sense-of-justice-should-not-become-devoid-of-roots-says-binoy-viswam/article71845503.ece",
-    "time": "2026-12-22T20:38:10+05:30",
+    "headline": "No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents",
+    "summary": "Discussions were held in a cordial, open and conducive atmosphere with participants getting an opportunity to freely express their views, apprehensions and expectations, says Home Ministry",
+    "link": "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece",
+    "time": "2026-12-23T01:57:58+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Parliament Winter Session LIVE: Parliament passes the NCT 2026 Bill; Rajya Sabha adjourns for the day",
-    "summary": "Coal Minister G. Kishan Reddy made a suo motu statement in Rajya Sabha on the Asansol mining accident",
-    "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
-    "time": "2026-12-22T20:38:02+05:30",
+    "headline": "Jharkhand Assembly rejects Constitution (132nd Amendment) Bill",
+    "summary": "Speaking in the house, Chief Minister Hemant Soren asked BJP to give clarity that what would be the number of seats in Jharkhand and how many seat tribals and dalits will be getting.",
+    "link": "https://www.thehindu.com/news/national/jharkhand/jharkhand-assembly-rejects-constitution-132nd-amendment-bill/article71846217.ece",
+    "time": "2026-12-23T01:57:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "53rd National Science Exhibition concludes in Puducherry",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/puducherry/53rd-national-science-exhibition-concludes/article71844769.ece",
-    "time": "2026-12-22T20:37:22+05:30",
+    "headline": "Ladakh Police seek I-T probe against Wangchuk’s Himalayan Institute of Alternatives, Ladakh and linked firm over donations",
+    "summary": "Sonam Wangchuk’s wife Gitanjali Angmo termed the allegations “absolutely baseless and fabricated narratives”, accusing the Union Territory administration of misusing government machinery for political vendetta",
+    "link": "https://www.thehindu.com/news/national/ladakh/ladakh-police-seeks-i-t-probe-against-wangchuks-hial-linked-firm-over-donations/article71846579.ece",
+    "time": "2026-12-23T01:57:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Minister orders action over poor mid-day meals at B-Camp Girls High School in Kurnool",
-    "summary": "Bharath Gupta directs Education Department officials to take action against those responsible for preparing mid-day meals at the school, emphasizing that students must be provided with quality and tasty food",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/minister-orders-action-over-poor-mid-day-meals-at-b-camp-girls-high-school-in-kurnool/article71845584.ece",
-    "time": "2026-12-22T20:36:38+05:30",
+    "headline": "Bombay High Court sets aside Maharashtra’s 2014 law for homeopaths",
+    "summary": "Bench orders the State and the Maharashtra Medical Council to cease implementation of the Certificate Course in Modern Pharmacology registration scheme, to record that the CCMP gives no authority to practise allopathy",
+    "link": "https://www.thehindu.com/news/national/maharashtra/bombay-high-court-sets-aside-maharashtra-law-linking-pharmacology-certificate-to-the-practice-of-allopathy/article71845886.ece",
+    "time": "2026-12-23T01:48:35+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
+    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+    "time": "2026-12-22T10:48:40-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "2028's presidential swing states could be larger after Democrats won big this year",
     "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially broader map.",
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
     "time": "2026-12-21T09:02:39-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Doomsday prepping is having a mainstream moment. Here's why",
-    "summary": "When you think of a doomsday prepper, Maggie Stack is probably not the person who comes to mind. But modern anxieties over AI and global disruption have brought new faces to the movement.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6080228/prepper-kits-doomsday-prepping-ai-threats",
-    "time": "2026-12-21T05:00:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Major Xbox outage stops some gamers from logging in and playing games",
-    "summary": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
-    "link": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o",
-    "time": "2026-12-22T15:01:38+00:00",
+    "headline": "What we know about Ukraine's new ballistic missile",
+    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
+    "time": "2026-12-22T20:04:03+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "China and EU criticise US move to restrict AI chip exports",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-    "time": "2026-12-22T14:38:28+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-    "time": "2026-12-22T14:07:48+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-    "summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-    "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o",
-    "time": "2026-12-22T12:57:35+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Iran blames US for deadly drone strike in Iraq",
-    "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-    "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o",
-    "time": "2026-12-22T12:47:13+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Democrats vow to block reported sale of American Red Cross HQ to Trump library foundation",
-    "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+    "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
     "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo",
-    "time": "2026-12-22T12:42:34+00:00",
+    "time": "2026-12-22T19:51:49+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
+    "time": "2026-12-22T18:05:19+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o",
+    "time": "2026-12-22T17:58:06+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+    "summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say.",
+    "link": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o",
+    "time": "2026-12-22T17:38:10+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Houthis and Yemen government trade blame after strike kills 17",
+    "summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area.",
+    "link": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+    "time": "2026-12-22T17:11:51+00:00",
     "source": "BBC News"
    }
   ]
