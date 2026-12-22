@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T18:07:14.184868+00:00",
+ "updatedAt": "2026-12-22T00:56:26.464658+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,16 +8,16 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 45.1,
-    "feels": 31.5,
-    "hum": 39,
-    "wind": 19.9,
-    "code": 0
+    "t": 37.9,
+    "feels": 29.2,
+    "hum": 57,
+    "wind": 9.0,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-21",
-     "hi": 46.0,
+     "hi": 46.9,
      "lo": 30.4,
      "code": 73,
      "rain": 68,
@@ -26,39 +26,39 @@
     },
     {
      "date": "2026-12-22",
-     "hi": 40.2,
-     "lo": 31.0,
+     "hi": 41.4,
+     "lo": 29.6,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 21.3
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-23",
-     "hi": 50.3,
-     "lo": 32.4,
-     "code": 3,
-     "rain": 18,
-     "rainMm": 0.0,
-     "gustMph": 33.8
+     "hi": 50.7,
+     "lo": 30.2,
+     "code": 51,
+     "rain": 9,
+     "rainMm": 0.1,
+     "gustMph": 33.1
     },
     {
      "date": "2026-12-24",
-     "hi": 59.2,
-     "lo": 50.3,
-     "code": 63,
-     "rain": 98,
-     "rainMm": 49.1,
-     "gustMph": 67.1
+     "hi": 59.9,
+     "lo": 50.7,
+     "code": 65,
+     "rain": 100,
+     "rainMm": 51.9,
+     "gustMph": 54.6
     },
     {
      "date": "2026-12-25",
-     "hi": 59.8,
-     "lo": 35.9,
+     "hi": 59.7,
+     "lo": 34.8,
      "code": 81,
-     "rain": 96,
-     "rainMm": 25.2,
-     "gustMph": 72.0
+     "rain": 97,
+     "rainMm": 32.4,
+     "gustMph": 50.6
     }
    ],
    "alert": null
@@ -69,53 +69,53 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.8,
-    "feels": 22.0,
-    "hum": 55,
-    "wind": 1.9,
+    "t": 19.0,
+    "feels": 19.6,
+    "hum": 68,
+    "wind": 1.5,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-21",
-     "hi": 30.1,
-     "lo": 18.5,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.7
-    },
-    {
      "date": "2026-12-22",
-     "hi": 29.1,
-     "lo": 18.8,
+     "hi": 29.6,
+     "lo": 18.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.2
+     "gustMph": 15.4
     },
     {
      "date": "2026-12-23",
-     "hi": 29.4,
+     "hi": 29.6,
      "lo": 18.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-24",
-     "hi": 27.5,
-     "lo": 19.7,
+     "hi": 28.0,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.9
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-25",
-     "hi": 27.8,
-     "lo": 17.8,
+     "hi": 28.1,
+     "lo": 17.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 20.4
+    },
+    {
+     "date": "2026-12-26",
+     "hi": 27.6,
+     "lo": 17.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 22.9,
-    "feels": 26.3,
-    "hum": 83,
-    "wind": 1.8,
+    "t": 21.3,
+    "feels": 24.5,
+    "hum": 92,
+    "wind": 2.9,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-21",
-     "hi": 30.7,
-     "lo": 20.6,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 12.5
-    },
-    {
      "date": "2026-12-22",
-     "hi": 29.2,
-     "lo": 21.1,
+     "hi": 29.0,
+     "lo": 21.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 11.6
+     "gustMph": 11.2
     },
     {
      "date": "2026-12-23",
-     "hi": 30.6,
-     "lo": 19.8,
+     "hi": 30.9,
+     "lo": 20.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 15.0
     },
     {
      "date": "2026-12-24",
-     "hi": 29.6,
+     "hi": 29.5,
      "lo": 20.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 15.7
     },
     {
      "date": "2026-12-25",
-     "hi": 29.6,
-     "lo": 19.6,
+     "hi": 29.9,
+     "lo": 19.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.2
+    },
+    {
+     "date": "2026-12-26",
+     "hi": 30.1,
+     "lo": 19.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 22.1
     }
    ],
    "alert": null
@@ -188,6 +188,13 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "GMRIT, BSNL ink pact to set up innovation centre",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/gmrit-bsnl-ink-pact-to-set-up-innovation-centre/article71842450.ece",
+    "time": "2026-12-21T23:58:07+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Andhra Pradesh reschedules written tests for SI, police constable posts",
     "summary": "",
@@ -222,21 +229,35 @@
     "link": "https://www.thehindu.com/news/cities/Visakhapatnam/nine-visakhapatnam-cooperative-bank-directors-resign-in-line-with-10-year-tenure-cap/article71840448.ece",
     "time": "2026-12-21T22:44:56+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "SC Corporation opens online window for 34 welfare schemes",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sc-corporation-opens-online-window-for-34-welfare-schemes/article71842375.ece",
-    "time": "2026-12-21T22:40:22+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
    {
+    "headline": "Young legal minds disheartened as CLAT counselling suspended",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/young-legal-minds-disheartened-as-clat-counselling-suspended/article71842730.ece",
+    "time": "2026-12-22T01:12:24+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Fire erupts at gaming zone in Hyderabad, no casualties reported",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/fire-erupts-at-gaming-zone-in-hyderabad-no-casualties-reported/article71842718.ece",
+    "time": "2026-12-22T00:00:01+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana cancels registration of six Oasis ART centres linked in Oocyte racket case",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-cancels-registration-of-six-oasis-art-centres-linked-in-oocyte-racket-case/article71842767.ece",
+    "time": "2026-12-21T23:52:32+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "How can a music festival be called drugs party, KTR asks CM",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/how-can-a-music-festival-be-called-drugs-party-ktr-asks-cm/article71842558.ece",
-    "time": "2026-12-21T23:31:17+05:30",
+    "time": "2026-12-21T23:38:50+05:30",
     "source": "The Hindu"
    },
    {
@@ -252,74 +273,67 @@
     "link": "https://www.thehindu.com/news/national/telangana/singareni-run-to-mark-sccls-foundation-day-celebrations-in-kothagudem-on-december-23/article71842491.ece",
     "time": "2026-12-21T22:19:39+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Wife taken into custody in murder of former minister’s brother in Warangal",
-    "summary": "Police have not disclosed the circumstances of victim’s wife being taken into custody",
-    "link": "https://www.thehindu.com/news/national/telangana/wife-taken-into-custody-in-murder-of-former-ministers-brother-in-warangal/article71842479.ece",
-    "time": "2026-12-21T21:55:00+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana Congress women protest against oocyte racket, hit out at BRS leaders",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-congress-women-protest-against-oocyte-racket-hit-out-at-brs-leaders/article71842445.ece",
-    "time": "2026-12-21T21:45:34+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Parts of Hyderabad to face 10-hour water supply disruption tomorrow",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/parts-of-hyderabad-to-face-10-hour-water-supply-disruption-tomorrow/article71842067.ece",
-    "time": "2026-12-21T21:27:23+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Andhra Pradesh reschedules written tests for SI, police constable posts",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-reschedules-written-tests-for-si-police-constable-posts/article71842520.ece",
-    "time": "2026-12-21T23:16:40+05:30",
+    "headline": "Congress flays attempts to diminish Mahatma Gandhi’s stature in Rajasthan school textbooks",
+    "summary": "The new history textbook of class XI, published by the Rajasthan Board of Secondary Education, has confined Mahatma Gandhi to a few references in different sections",
+    "link": "https://www.thehindu.com/news/national/rajasthan/congress-flays-attempts-to-diminish-mahatma-gandhis-stature-in-rajasthan-school-textbooks/article71841884.ece",
+    "time": "2026-12-22T04:57:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Two-day Islamic conference ‘Raah-e-Rahmat’ in Vijayawada on December 26-27",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/two-day-islamic-conference-raah-e-rahmat-in-vijayawada-on-december-26-27/article71842496.ece",
-    "time": "2026-12-21T23:10:53+05:30",
+    "headline": "NIA recovers ammunition in 2021 Lanjhi IED blast case of Jharkhand",
+    "summary": "Three personnel of the Jharkhand Jaguar were killed and three others, including one Assistant Sub-Inspector/Radio Operator of the CRPF, were grievously injured.",
+    "link": "https://www.thehindu.com/news/national/bihar/nia-recovers-ammunition-in-2021-lanjhi-ied-blast-case-of-jharkhand/article71842982.ece",
+    "time": "2026-12-22T04:17:30+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP blames Omar Abdullah’s tweet for Qazi Touqueer’s loss in reality TV show",
-    "summary": "J&K CM Abdullah, in a post on X, said, ‘Of course, many of us are bitterly disappointed that Mr. Touqeer didn’t win the Bigg Boss 2026 but the disappointment is outweighed, many times over, by the pride we felt watching…",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/bjp-blames-omar-abdullahs-tweet-for-qazi-touqueers-loss-in-reality-tv-show/article71842484.ece",
-    "time": "2026-12-21T23:10:10+05:30",
+    "headline": "Mumbai Police freeze assets worth ₹4.51 crore in drug trafficking case",
+    "summary": "The assets include 20 flats across Mumbai, Virar and Gujarat, bank deposits and seized cash; the two accused have 30 previous cases registered against them",
+    "link": "https://www.thehindu.com/news/national/maharashtra/mumbai-police-freeze-assets-worth-451-crore-in-drug-trafficking-case/article71842981.ece",
+    "time": "2026-12-22T04:10:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "APMEU stages protest in Vijayawada, demands resolution of long-pending issues",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/apmeu-stages-protest-in-vijayawada-demands-resolution-of-long-pending-issues/article71842252.ece",
-    "time": "2026-12-21T23:02:29+05:30",
+    "headline": "Union Home Secretary to take meeting of five States on Mahanadi River water dispute",
+    "summary": "Odisha and Chhattisgarh have been asked to submit affidavit through their Chief Secretaries by Dec 28",
+    "link": "https://www.thehindu.com/news/national/union-home-secretary-to-take-meeting-of-five-states-on-mahanadi-river-water-dispute/article71842045.ece",
+    "time": "2026-12-22T02:45:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "T.N. Ministerial team conducts crop damage assessment in Cuddalore, to submit report to CM",
-    "summary": "Official sources said Cuddalore district had so far received only 292.92 mm of rainfall against the normal average of 698 mm due to the El Niño impact.",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-ministerial-team-conducts-crop-damage-assessment-in-cuddalore-to-submit-report-to-cm/article71840228.ece",
-    "time": "2026-12-21T23:01:47+05:30",
+    "headline": "Assam initiates fresh review of 28 COVID compensation cases",
+    "summary": "The move follows a social media appeal by the daughter of a deceased government employee",
+    "link": "https://www.thehindu.com/news/national/assam/assam-initiates-fresh-review-of-28-covid-compensation-cases/article71841767.ece",
+    "time": "2026-12-22T02:31:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Four killed after tipper rams into autorickshaw in Krishna district",
-    "summary": "Governor, Chief Minister, Home Minister express grief over the death of four persons in the road accident",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/four-killed-as-speeding-tipper-hits-autorickshaw-in-krishna-district/article71842345.ece",
-    "time": "2026-12-21T22:55:25+05:30",
+    "headline": "Jan Adalat in Delhi publicly impeaches CEC Gyanesh Kumar, adopts 10 resolutions against SIR",
+    "summary": "Several citizens alleged that their names had been removed even before the SIR exercise began, without notice or due process. Others described being wrongly categorised under the ASDD (Absent, Shifted, Dead and…",
+    "link": "https://www.thehindu.com/news/cities/Delhi/jan-adalat-in-delhi-publicly-impeaches-cec-gyanesh-kumar-adopts-10-resolutions-against-sir/article71842518.ece",
+    "time": "2026-12-22T02:00:05+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "2026: The images that stayed with us",
+    "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
+    "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us",
+    "time": "2026-12-21T15:36:21-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "The lawsuits are starting. When could we see more Epstein files?",
+    "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+    "time": "2026-12-21T15:23:58-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
     "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
@@ -342,68 +356,54 @@
     "source": "NPR"
    },
    {
-    "headline": "How Trump administration visa policy has led to a new wave of family separations",
-    "summary": "There are more than 200,000 immigrants in their home countries awaiting their visa approval, according to an estimate by the Cato Institute. Most have either a U.S. citizen spouse or children.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6079965/visa-pause-trump-administration-family-separations",
-    "time": "2026-12-21T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
     "headline": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
     "summary": "With high food prices and the availability of buy now, pay later loans, some U.S. consumers are paying their grocery bills in installments.",
     "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-    "time": "2026-12-21T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "El Niño flooding raises a tough question: should communities move?",
-    "summary": "Extreme tides driven by the Super El Niño could cause flooding on the West Coast again this week. That's driving a debate about relocating shoreline development, even if that makes the housing shortage worse.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6062399/el-nino-flooding-san-rafael",
     "time": "2026-12-21T05:00:00-05:00",
     "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
-    "time": "2026-12-21T17:47:35+00:00",
+    "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+    "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+    "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno",
+    "time": "2026-12-21T23:06:49+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Greenland's PM says plan made in case he was seized by US",
-    "summary": "Jens-Frederik Nielsen says a plan was put in place after the US capture of Venezuela's leader raised fears of a similar operation.",
-    "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o",
-    "time": "2026-12-21T16:47:35+00:00",
+    "headline": "Why Canada is asking citizens to keep cash on hand",
+    "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o",
+    "time": "2026-12-21T23:02:47+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "China vows measures against US laws to restrict AI chip exports",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
-    "time": "2026-12-21T15:54:41+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "'No authority' - Trump renaming of Lake Ontario to Lake America draws legal challenge",
-    "summary": "The city of Rochester and Monroe County say it was done without authority and has hit their Canadian tourism.",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99dp90v28o",
-    "time": "2026-12-21T15:23:05+00:00",
+    "headline": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+    "time": "2026-12-21T22:52:24+00:00",
     "source": "BBC News"
    },
    {
     "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
     "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o",
-    "time": "2026-12-21T14:53:39+00:00",
+    "time": "2026-12-21T22:46:57+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Four Seasons singer Frankie Valli dies aged 92",
-    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo",
-    "time": "2026-12-21T13:26:08+00:00",
+    "headline": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+    "time": "2026-12-21T22:44:35+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo",
+    "time": "2026-12-21T19:12:03+00:00",
     "source": "BBC News"
    }
   ]
