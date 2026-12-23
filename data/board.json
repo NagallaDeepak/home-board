@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T01:11:44.119506+00:00",
+ "updatedAt": "2026-12-23T07:38:57.326719+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.1,
-    "feels": 26.2,
-    "hum": 68,
-    "wind": 2.0,
+    "t": 30.4,
+    "feels": 24.1,
+    "hum": 76,
+    "wind": 3.2,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-22",
-     "hi": 43.2,
-     "lo": 29.5,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 24.8
-    },
-    {
      "date": "2026-12-23",
-     "hi": 49.5,
-     "lo": 30.2,
+     "hi": 49.4,
+     "lo": 29.1,
      "code": 3,
      "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 22.1
+     "gustMph": 19.5
     },
     {
      "date": "2026-12-24",
-     "hi": 62.2,
-     "lo": 48.0,
-     "code": 65,
+     "hi": 62.4,
+     "lo": 49.4,
+     "code": 63,
      "rain": 100,
-     "rainMm": 49.13,
-     "gustMph": 67.3
+     "rainMm": 30.93,
+     "gustMph": 51.2
     },
     {
      "date": "2026-12-25",
-     "hi": 63.1,
-     "lo": 34.3,
-     "code": 71,
+     "hi": 62.5,
+     "lo": 34.9,
+     "code": 65,
      "rain": 100,
-     "rainMm": 34.2,
-     "gustMph": 73.4
+     "rainMm": 33.1,
+     "gustMph": 60.4
     },
     {
      "date": "2026-12-26",
-     "hi": 46.9,
-     "lo": 34.3,
+     "hi": 46.2,
+     "lo": 34.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 34.7
+     "gustMph": 34.4
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 49.6,
+     "lo": 41.2,
+     "code": 61,
+     "rain": 28,
+     "rainMm": 3.4,
+     "gustMph": 31.1
     }
    ],
-   "alert": "Thu: wind gusts up to 67 mph · Thu: rain expected, about 49 mm"
+   "alert": "Thu: wind gusts up to 51 mph · Thu: rain expected, about 31 mm · Fri: wind gusts up to 60 mph · Fri: rain expected, about 33 mm"
   },
   {
    "id": "hyderabad",
@@ -69,35 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 19.1,
-    "feels": 20.1,
-    "hum": 81,
-    "wind": 4.1,
-    "code": 2
+    "t": 28.2,
+    "feels": 27.7,
+    "hum": 36,
+    "wind": 3.9,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-23",
-     "hi": 29.0,
-     "lo": 18.9,
+     "hi": 28.8,
+     "lo": 18.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 14.8
     },
     {
      "date": "2026-12-24",
-     "hi": 27.7,
-     "lo": 18.9,
+     "hi": 27.5,
+     "lo": 18.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.7
+     "gustMph": 18.6
     },
     {
      "date": "2026-12-25",
-     "hi": 27.5,
-     "lo": 17.6,
+     "hi": 27.9,
+     "lo": 17.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -105,17 +105,17 @@
     },
     {
      "date": "2026-12-26",
-     "hi": 27.3,
+     "hi": 27.4,
      "lo": 17.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 21.3
+     "gustMph": 19.7
     },
     {
      "date": "2026-12-27",
      "hi": 27.2,
-     "lo": 18.2,
+     "lo": 18.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 20.5,
-    "feels": 23.0,
-    "hum": 91,
-    "wind": 3.2,
-    "code": 1
+    "t": 29.5,
+    "feels": 32.7,
+    "hum": 49,
+    "wind": 3.0,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-23",
      "hi": 30.2,
-     "lo": 20.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.1
-    },
-    {
-     "date": "2026-12-24",
-     "hi": 29.8,
      "lo": 20.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 15.4
     },
     {
-     "date": "2026-12-25",
+     "date": "2026-12-24",
      "hi": 29.7,
-     "lo": 19.7,
+     "lo": 20.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.8
     },
     {
-     "date": "2026-12-26",
-     "hi": 29.6,
-     "lo": 19.7,
-     "code": 3,
+     "date": "2026-12-25",
+     "hi": 29.8,
+     "lo": 19.3,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.1
     },
     {
-     "date": "2026-12-27",
+     "date": "2026-12-26",
      "hi": 29.6,
-     "lo": 20.4,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.0
+     "gustMph": 20.4
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 30.6,
+     "lo": 20.5,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -233,6 +233,20 @@
   ],
   "telangana": [
    {
+    "headline": "Govt to soon finalise modalities for Indiramma Atmiya Bharosa scheme, says Seethakka",
+    "summary": "BRS questions the “non-implementation” of the scheme that promised ₹12,000 per annum to poor agricultural labourer families",
+    "link": "https://www.thehindu.com/news/national/telangana/govt-to-soon-finalise-modalities-for-indiramma-atmiya-bharosa-scheme-says-seethakka/article71847898.ece",
+    "time": "2026-12-23T12:17:09+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Investment in sports is an effort towards nation-building: President Murmu",
+    "summary": "President Murmu said the hard work, discipline and determination demonstrated by sportspersons on the field would help them succeed in every sphere of life",
+    "link": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
+    "time": "2026-12-23T08:13:25+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Journalism must uphold truth, harmony and public trust: Jukkal MLA",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/Hyderabad/journalism-must-uphold-truth-harmony-and-public-trust-jukkal-mla/article71846538.ece",
@@ -244,13 +258,6 @@
     "summary": "State’s medal tally crosses 40 at Khelo India Games; Chief Minister says Young India Sports University will groom future Olympic medallists",
     "link": "https://www.thehindu.com/news/national/telangana/telangana-to-aim-for-hosting-bigger-sporting-events-revanth-reddy/article71846522.ece",
     "time": "2026-12-23T00:30:22+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Investment in sports is an effort towards nation-building: President Murmu",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/investment-in-sports-is-an-effort-towards-nation-building-president-murmu/article71846487.ece",
-    "time": "2026-12-23T00:28:05+05:30",
     "source": "The Hindu"
    },
    {
@@ -266,56 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/old-city-metro-road-widening-completion-by-march/article71846197.ece",
     "time": "2026-12-22T22:02:02+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana SIR 2026 | Final electoral roll out, deletion rate highest in the country at 22%",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-final-voter-list-published/article71845087.ece",
-    "time": "2026-12-22T21:32:16+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Delimitation Bill passed to rule India for 100 years: Dr. Farooq Abdullah",
-    "summary": "Mr. Abdullah accused the Centre of “changing the Constitution, dismantling the federal structure and playing communal politics”",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/delimitation-bill-passed-to-rule-india-for-100-years-dr-farooq-abdullah/article71841872.ece",
-    "time": "2026-12-23T05:42:34+05:30",
+    "headline": "Union Minister Manjhi calls for end to prohibition in Bihar; cites poor enforcement, hooch deaths",
+    "summary": "In April 2016 Bihar Chief Minister Nitish Kumar imposed a total ban on alcohol in Bihar; the Opposition has questioned implementation of the policy, alleging that illegal trade in liquor has flourished in the State",
+    "link": "https://www.thehindu.com/news/national/bihar/in-april-2016-bihar-chief-minister-nitish-kumar-imposed-a-total-ban-on-alcohol-in-bihar-the-opposition-has-questioned-implementation-of-the-policy-alleging-that-illegal-trade-in-liquor-has-flourished/article71845079.ece",
+    "time": "2026-12-23T13:03:05+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Andhra Pradesh SIR 2026 | Final electoral roll puts total voter count at 3.78 crore",
-    "summary": "Voters can verify their details online at ceoandhra.nic.in or voters.eci.gov.in, and eligible unregistered citizens may still apply during continuous updation",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-puts-total-voter-count-at-378-crore-after-sir/article71845393.ece",
-    "time": "2026-12-23T03:32:42+05:30",
+    "headline": "Kerala HC quashes case against Rahul Easwar over ‘offensive remarks’ on Sabarimala women entry",
+    "summary": "Justice P.V. Balakrishnan holds that material on record was not sufficient to prove that Rahul Easwar’s statements were inflammatory, and could provoke a riot between factions of the Hindu community, as alleged",
+    "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-quashes-case-against-rahul-easwar-over-offensive-remarks-on-sabarimala-women-entry/article71846387.ece",
+    "time": "2026-12-23T13:02:30+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Calcutta High Court seeks affidavit from West Bengal government on Samserganj encounter",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/west-bengal/calcutta-high-court-seeks-affidavit-from-west-bengal-government-on-samserganj-encounter/article71845003.ece",
-    "time": "2026-12-23T03:00:26+05:30",
+    "headline": "Parliament Winter Session Day 3 LIVE updates: Lok Sabha witnesses first disruption-free Question Hour of this session",
+    "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
+    "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
+    "time": "2026-12-23T13:01:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "A militant’s son is not a militant: Omar Abdullah on separatists’ kin joining mainstream",
-    "summary": "Mr. Abdullah’s statement came a day after Mehbooba Mufti appealed to the kin of separatist leaders like Mr. Geelani, Shabir Shah and Bilal Lone to join the PDP.",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/a-militants-son-is-not-a-militant-omar-abdullah-on-separatists-kin-joining-mainstream/article71845933.ece",
-    "time": "2026-12-23T02:06:50+05:30",
+    "headline": "Three, including two minors, killed as truck collides with school bus; 16 students injured",
+    "summary": "“Three people have died, including two students and the bus driver. 16 other students have been left injured,” a senior police official from Kaliganj told The Hindu",
+    "link": "https://www.thehindu.com/news/national/west-bengal/several-killed-truck-collides-with-school-bus-kaliganj-areain-nadia-district/article71847873.ece",
+    "time": "2026-12-23T13:00:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Vivekananda International Foundation, Muslim World League unveil Delhi Declaration on ‘Religious Harmony and Peaceful Coexistence’",
-    "summary": "The Delhi Declaration said its foundational principles are based on joint interactions with a range of religious and community leaders",
-    "link": "https://www.thehindu.com/news/cities/Delhi/vif-muslim-world-league-unveil-delhi-declaration-on-religious-harmony-and-peaceful-coexistence/article71846536.ece",
-    "time": "2026-12-23T01:59:14+05:30",
+    "headline": "The long and unsavoury TANSI cases that haunted Jayalalithaa",
+    "summary": "The row over the TANSI land deals began within a month of the Mahamaham tragedy in Kumbakonam in February 1992",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/the-long-and-unsavoury-tansi-cases-that-haunted-jayalalithaa/article71846431.ece",
+    "time": "2026-12-23T12:43:34+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "No decision yet to build Siang dam, Central team tells Arunachal Pradesh residents",
-    "summary": "Discussions were held in a cordial, open and conducive atmosphere with participants getting an opportunity to freely express their views, apprehensions and expectations, says Home Ministry",
-    "link": "https://www.thehindu.com/news/national/no-decision-yet-to-build-siang-dam-inter-ministerial-team-tells-arunachal-pradesh-locals/article71845578.ece",
-    "time": "2026-12-23T01:57:58+05:30",
+    "headline": "Sabarimala pilgrim rush ‘unprecedented’, Tirupati model may be adopted to manage future influx, says Keralam CM",
+    "summary": "After weekly Cabinet meeting, which discussed crowd management at Sabarimala, V.D. Satheesan says number of pilgrims has increased by 25,000 to 40,000 a day, exceeding the carrying capacity of Nilackal, Pamba and…",
+    "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-rush-unprecedented-tirupati-model-may-be-adopted-to-manage-future-influx-says-keralam-cm/article71847998.ece",
+    "time": "2026-12-23T12:43:04+05:30",
     "source": "The Hindu"
    }
   ],
@@ -354,16 +354,37 @@
     "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
     "time": "2026-12-21T15:23:58-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
-    "summary": "U.S. Soccer has announced Roberto Martínez as the next coach of the men's national team. He's taking over for Mauricio Pochettino, who left after the 2026 FIFA World Cup to lead Manchester United.",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
-    "time": "2026-12-21T09:02:39-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+    "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+    "time": "2026-12-23T07:21:26+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+    "time": "2026-12-23T06:15:28+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+    "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+    "time": "2026-12-23T03:03:02+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+    "link": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo",
+    "time": "2026-12-23T01:18:57+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
     "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
@@ -372,38 +393,10 @@
     "source": "BBC News"
    },
    {
-    "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o",
-    "time": "2026-12-22T22:17:03+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-    "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno",
-    "time": "2026-12-22T21:32:03+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "SpaceX makes historic double catch of Starship rocket",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o",
-    "time": "2026-12-22T20:13:34+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "What we know about Ukraine's new ballistic missile",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo",
-    "time": "2026-12-22T20:04:03+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-    "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-    "link": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o",
-    "time": "2026-12-22T18:05:19+00:00",
+    "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo",
+    "time": "2026-12-23T00:36:26+00:00",
     "source": "BBC News"
    }
   ]
