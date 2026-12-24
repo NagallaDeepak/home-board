@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T21:05:20.744685+00:00",
+ "updatedAt": "2026-12-24T01:40:42.219469+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 48.4,
-    "feels": 44.4,
-    "hum": 75,
-    "wind": 4.4,
+    "t": 43.0,
+    "feels": 38.1,
+    "hum": 83,
+    "wind": 5.0,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-23",
-     "hi": 50.8,
+     "hi": 49.3,
      "lo": 29.1,
      "code": 3,
-     "rain": 4,
+     "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-24",
      "hi": 61.0,
-     "lo": 50.8,
+     "lo": 48.2,
      "code": 65,
      "rain": 100,
-     "rainMm": 35.2,
+     "rainMm": 30.78,
      "gustMph": 60.0
     },
     {
      "date": "2026-12-25",
      "hi": 61.3,
-     "lo": 34.5,
+     "lo": 34.1,
      "code": 65,
      "rain": 100,
-     "rainMm": 57.18,
+     "rainMm": 58.6,
      "gustMph": 58.4
     },
     {
      "date": "2026-12-26",
-     "hi": 45.7,
-     "lo": 34.2,
+     "hi": 45.8,
+     "lo": 33.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 35.1
+     "gustMph": 36.5
     },
     {
      "date": "2026-12-27",
-     "hi": 47.4,
-     "lo": 40.2,
-     "code": 55,
+     "hi": 48.7,
+     "lo": 40.0,
+     "code": 51,
      "rain": 21,
-     "rainMm": 2.5,
-     "gustMph": 31.8
+     "rainMm": 0.4,
+     "gustMph": 32.7
     }
    ],
-   "alert": "Thu: wind gusts up to 60 mph · Thu: rain expected, about 35 mm · Fri: wind gusts up to 58 mph · Fri: heavy rain, about 57 mm"
+   "alert": "Thu: wind gusts up to 60 mph · Thu: rain expected, about 31 mm · Fri: wind gusts up to 58 mph · Fri: heavy rain, about 59 mm"
   },
   {
    "id": "hyderabad",
@@ -69,26 +69,26 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.1,
-    "feels": 21.7,
-    "hum": 70,
-    "wind": 4.9,
+    "t": 18.6,
+    "feels": 20.2,
+    "hum": 94,
+    "wind": 5.1,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-24",
-     "hi": 27.7,
-     "lo": 18.5,
+     "hi": 27.5,
+     "lo": 18.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.0
+     "gustMph": 18.8
     },
     {
      "date": "2026-12-25",
-     "hi": 27.6,
-     "lo": 18.2,
+     "hi": 27.7,
+     "lo": 18.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -96,26 +96,26 @@
     },
     {
      "date": "2026-12-26",
-     "hi": 27.8,
-     "lo": 17.7,
+     "hi": 27.6,
+     "lo": 18.0,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 21.0
     },
     {
      "date": "2026-12-27",
-     "hi": 27.3,
-     "lo": 18.7,
+     "hi": 27.6,
+     "lo": 18.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 19.0
     },
     {
      "date": "2026-12-28",
-     "hi": 28.8,
-     "lo": 18.4,
+     "hi": 28.9,
+     "lo": 18.6,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.7,
-    "feels": 23.9,
-    "hum": 85,
-    "wind": 5.0,
-    "code": 0
+    "t": 20.7,
+    "feels": 22.8,
+    "hum": 91,
+    "wind": 5.6,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-24",
-     "hi": 30.0,
-     "lo": 20.5,
+     "hi": 29.8,
+     "lo": 20.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 18.6
     },
     {
      "date": "2026-12-25",
-     "hi": 29.9,
-     "lo": 19.4,
-     "code": 2,
+     "hi": 29.8,
+     "lo": 19.6,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-26",
      "hi": 29.8,
-     "lo": 20.1,
+     "lo": 20.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-27",
-     "hi": 29.5,
+     "hi": 29.9,
      "lo": 20.5,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 16.6
     },
     {
      "date": "2026-12-28",
      "hi": 30.0,
-     "lo": 21.1,
+     "lo": 21.4,
      "code": 51,
-     "rain": 7,
+     "rain": 26,
      "rainMm": 0.3,
-     "gustMph": 16.6
+     "gustMph": 16.1
     }
    ],
    "alert": null
@@ -277,52 +277,59 @@
   ],
   "india": [
    {
-    "headline": "Chandigarh Municipal Corporation polls record 75.3% turnout, up sharply from 2021",
-    "summary": "It added that the provisional turnout of 75.3% represents an increase of 15.5 % points as compared to the voter turnout of 60.8% recorded during the 2021 Municipal Corporation Election.",
-    "link": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-polls-record-753-turnout-up-sharply-from-2021/article71850057.ece",
-    "time": "2026-12-24T02:15:00+05:30",
+    "headline": "Coal mine tragedy: NHRC issues notices to Coal Ministry, West Bengal government, ECL CMD, DG Mines Safety",
+    "summary": "Considering it a \"serious issue\" of human rights violation, the National Human Rights Commission (NHRC) sought detailed reports from the authorities within one week, the rights body said",
+    "link": "https://www.thehindu.com/news/national/coal-mine-tragedy-nhrc-issues-notices-to-coal-ministry-west-bengal-government-ecl-cmd-dg-mines-safety/article71850259.ece",
+    "time": "2026-12-24T07:00:10+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Ladakh’s Nubra Valley, flanked by Pakistan & China, gets 1.5-acre defence land for civilian airport",
-    "summary": "The Nubra Valley, around 160 km away from Leh, is known for mesmerising sand dunes, exotic vegetables and breathtaking Nubra river and attracted 4.91 lakh tourists between January and October this year.",
-    "link": "https://www.thehindu.com/news/national/ladakh/ladakhs-nubra-valley-flanked-by-pakistan-china-gets-15-acre-defence-land-for-civilian-airport/article71849778.ece",
-    "time": "2026-12-24T02:09:09+05:30",
+    "headline": "Flydubai Captain 'HERO' Smit Machchhar meets PM Modi along with family",
+    "summary": "Soon after the incident at the end of September, PM Modi had spoken to Smit Machchhar over the phone on October 2, when he was still in a hospital undergoing treatment",
+    "link": "https://www.thehindu.com/news/national/flydubai-captain-hero-smit-machchhar-meets-pm-modi-along-with-family/article71851281.ece",
+    "time": "2026-12-24T06:56:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP chief, Madhya Pradesh CM inaugurate diversion irrigation project to bring Narmada water to Vindhya region",
-    "summary": "At a ceremony in Satna to launch the project, Mr. Nabin said that the project had first been envisioned by former Prime Minister Atal Bihari Vajpayee.",
-    "link": "https://www.thehindu.com/news/national/madhya-pradesh/bjp-chief-madhya-pradesh-cm-inaugurate-diversion-irrigation-project-to-bring-narmada-water-to-vindhya-region/article71849469.ece",
-    "time": "2026-12-24T01:44:48+05:30",
+    "headline": "Rahul Gandhi stopped from visiting Chinakuri mine site, meets family members of victims",
+    "summary": "The Congress leader met the families of the deceased and missing workers in Asansol and urged the government to provide all promised compensation and aid",
+    "link": "https://www.thehindu.com/news/national/west-bengal/rahul-gandhi-west-bengal-visit-blast-hit-chinakuri-mine/article71848149.ece",
+    "time": "2026-12-24T06:52:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Development should not come at the expense of tribals’ rights: Kharge",
-    "summary": "Congress leader Rahul Gandhi claims Adivasis are facing the most “intense onslaught” from the government",
-    "link": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
-    "time": "2026-12-24T01:02:49+05:30",
+    "headline": "Noida workers’ protest cases: Allahabad HC grants bail to activists incarcerated for eight months",
+    "summary": "Seven activists have been granted bail in their 24 pending applications. Another activist had been granted bail in all cases earlier this month. The U.P. Police has charged them all with ‘Pakistan links’ and conspiracy…",
+    "link": "https://www.thehindu.com/news/national/uttar-pradesh/allahabad-high-court-grants-bail-to-activists-incarcerated-for-eight-months-in-noida-workers-protest-cases/article71849949.ece",
+    "time": "2026-12-24T06:49:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "‘Margazhi Matram’ begins in city",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/chennai/margazhi-matram-begins-in-city/article71850153.ece",
-    "time": "2026-12-24T00:55:18+05:30",
+    "headline": "Could the Bank of Maharashtra have thwarted the cyber-attack?",
+    "summary": "While the police investigation will take time to unravel the modus in full, the episode raises questions about how banking security is implemented and whether this specific attack could have been prevented",
+    "link": "https://www.thehindu.com/sci-tech/science/could-the-bank-of-maharashtra-have-thwarted-the-cyber-attack/article71851284.ece",
+    "time": "2026-12-24T06:48:42+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "IIMB, a place where start-ups can dream big and take off: SEBI chairman",
-    "summary": "Addressing young entrepreneurs and start-ups, Mr. Panday urged researchers and students to engage actively with SEBI, in terms of rigorous research, constructive criticism and informed debates, all leading to better…",
-    "link": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece",
-    "time": "2026-12-24T00:54:55+05:30",
+    "headline": "Apple growers foresee a bitter future under India-U.S. trade deal",
+    "summary": "Apple growers in Himachal Pradesh, Jammu and Kashmir, and Uttarakhand have expressed concerns, saying if the agreement is implemented under the terms currently being discussed, without adequate safeguards for Indian…",
+    "link": "https://www.thehindu.com/news/national/apple-growers-foresee-a-bitter-future-under-india-us-trade-deal/article71848738.ece",
+    "time": "2026-12-24T06:39:13+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
+    "headline": "Volunteers in Georgia help parents with gifts to give",
+    "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
+    "time": "2026-12-23T18:35:52-05:00",
+    "source": "NPR"
+   },
+   {
     "headline": "Snow and heavy rains are making a mess of Christmas holiday travel",
-    "summary": "Severe weather is complicating holiday travel, with blizzard conditions in the Midwest, a deadly tornado in Texas and heavy rain expected along the East Coast.",
+    "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
     "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
     "time": "2026-12-23T12:19:49-05:00",
     "source": "NPR"
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/23/nx-s1-6069893/architect-shares-how-to-build-a-structurally-sound-gingerbread-house",
     "time": "2026-12-23T04:41:40-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Did your holiday flight get delayed or canceled? Here's what to do first",
-    "summary": "Don't wait until your flight is canceled to look for alternatives. Consumer travel journalist Scott Laird shares tips for getting ahead of holiday travel disruptions.",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088896/holiday-travel-flight-delays-cancellations-winter-storm-tips",
-    "time": "2026-12-23T04:40:59-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
-    "time": "2026-12-23T18:43:15+00:00",
+    "headline": "US and China agree to extend trade truce by six months",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+    "time": "2026-12-24T00:39:29+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-    "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-    "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero",
-    "time": "2026-12-23T16:56:28+00:00",
+    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+    "time": "2026-12-23T23:54:02+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-    "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro",
-    "time": "2026-12-23T16:54:36+00:00",
+    "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
+    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
+    "time": "2026-12-23T23:35:36+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
-    "time": "2026-12-23T16:02:19+00:00",
+    "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
+    "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
+    "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
+    "time": "2026-12-23T23:00:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
-    "time": "2026-12-23T15:26:37+00:00",
+    "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+    "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+    "time": "2026-12-23T23:00:48+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-    "summary": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-    "link": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o",
-    "time": "2026-12-23T14:08:12+00:00",
+    "headline": "The doctor taking on India's healthcare giants to save children",
+    "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
+    "link": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo",
+    "time": "2026-12-23T22:54:43+00:00",
     "source": "BBC News"
    }
   ]
