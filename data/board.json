@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T15:50:24.425732+00:00",
+ "updatedAt": "2026-12-24T21:02:48.721557+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,34 +8,34 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 60.1,
-    "feels": 53.9,
-    "hum": 84,
-    "wind": 18.9,
-    "code": 3
+    "t": 59.1,
+    "feels": 52.5,
+    "hum": 91,
+    "wind": 20.5,
+    "code": 61
    },
    "days": [
     {
      "date": "2026-12-24",
-     "hi": 61.8,
+     "hi": 61.7,
      "lo": 47.8,
-     "code": 65,
+     "code": 63,
      "rain": 100,
-     "rainMm": 49.5,
-     "gustMph": 59.7
+     "rainMm": 34.3,
+     "gustMph": 50.6
     },
     {
      "date": "2026-12-25",
-     "hi": 61.8,
-     "lo": 32.4,
-     "code": 71,
+     "hi": 61.4,
+     "lo": 32.2,
+     "code": 65,
      "rain": 100,
-     "rainMm": 51.73,
-     "gustMph": 44.1
+     "rainMm": 44.03,
+     "gustMph": 34.9
     },
     {
      "date": "2026-12-26",
-     "hi": 45.3,
+     "hi": 45.4,
      "lo": 32.1,
      "code": 3,
      "rain": 0,
@@ -44,24 +44,24 @@
     },
     {
      "date": "2026-12-27",
-     "hi": 50.1,
-     "lo": 40.3,
-     "code": 61,
-     "rain": 45,
-     "rainMm": 5.6,
-     "gustMph": 30.9
+     "hi": 48.6,
+     "lo": 40.1,
+     "code": 82,
+     "rain": 48,
+     "rainMm": 16.4,
+     "gustMph": 32.0
     },
     {
      "date": "2026-12-28",
-     "hi": 51.8,
-     "lo": 32.0,
-     "code": 85,
-     "rain": 81,
-     "rainMm": 22.8,
-     "gustMph": 49.4
+     "hi": 51.3,
+     "lo": 34.2,
+     "code": 81,
+     "rain": 87,
+     "rainMm": 27.8,
+     "gustMph": 47.0
     }
    ],
-   "alert": "Thu: wind gusts up to 60 mph · Thu: rain expected, about 50 mm · Fri: wind gusts up to 44 mph · Fri: heavy rain, about 52 mm"
+   "alert": "Thu: wind gusts up to 51 mph · Thu: rain expected, about 34 mm · Fri: rain expected, about 44 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.4,
-    "feels": 23.3,
-    "hum": 64,
-    "wind": 3.5,
-    "code": 0
+    "t": 20.6,
+    "feels": 21.7,
+    "hum": 72,
+    "wind": 3.1,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-24",
-     "hi": 27.1,
-     "lo": 18.4,
+     "date": "2026-12-25",
+     "hi": 28.1,
+     "lo": 18.6,
      "code": 3,
      "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 20.8
+    },
+    {
+     "date": "2026-12-26",
+     "hi": 28.0,
+     "lo": 17.8,
+     "code": 3,
+     "rain": 2,
+     "rainMm": 0.0,
+     "gustMph": 19.2
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 27.4,
+     "lo": 18.7,
+     "code": 3,
+     "rain": 4,
      "rainMm": 0.0,
      "gustMph": 18.3
     },
     {
-     "date": "2026-12-25",
-     "hi": 27.9,
-     "lo": 18.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 20.6
-    },
-    {
-     "date": "2026-12-26",
-     "hi": 27.9,
-     "lo": 18.1,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 20.4
-    },
-    {
-     "date": "2026-12-27",
-     "hi": 27.3,
-     "lo": 18.4,
-     "code": 51,
-     "rain": 4,
-     "rainMm": 0.2,
-     "gustMph": 17.9
-    },
-    {
      "date": "2026-12-28",
-     "hi": 28.2,
+     "hi": 28.3,
      "lo": 18.5,
-     "code": 1,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.8
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 30.3,
+     "lo": 19.2,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.1
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.7,
-    "feels": 25.4,
-    "hum": 72,
-    "wind": 5.6,
+    "t": 20.6,
+    "feels": 23.1,
+    "hum": 88,
+    "wind": 2.9,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-24",
-     "hi": 29.7,
-     "lo": 20.2,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 19.0
-    },
-    {
      "date": "2026-12-25",
-     "hi": 29.7,
-     "lo": 19.6,
+     "hi": 30.0,
+     "lo": 19.7,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-26",
-     "hi": 30.0,
-     "lo": 20.7,
-     "code": 3,
+     "hi": 29.9,
+     "lo": 20.2,
+     "code": 53,
      "rain": 0,
-     "rainMm": 0.0,
+     "rainMm": 0.5,
      "gustMph": 18.8
     },
     {
      "date": "2026-12-27",
-     "hi": 29.5,
-     "lo": 20.9,
+     "hi": 30.0,
+     "lo": 20.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-28",
-     "hi": 30.1,
+     "hi": 30.8,
      "lo": 20.8,
-     "code": 3,
+     "code": 2,
      "rain": 24,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 13.9
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 31.0,
+     "lo": 22.7,
+     "code": 51,
+     "rain": 57,
+     "rainMm": 1.2,
+     "gustMph": 17.4
     }
    ],
    "alert": null
@@ -189,49 +189,70 @@
  "news": {
   "andhra": [
    {
+    "headline": "YSRCP must accept poll defeat with grace in Rajam, says municipal chairperson",
+    "summary": "Unable to accept the defeat in local body polls, the YSRCP leaders are resorting to mudslinging on NDA leaders",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-must-accept-poll-defeat-with-grace-in-rajam-says-municipal-chairperson/article71852477.ece",
+    "time": "2026-12-25T00:27:08+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
+    "summary": "Purandeswari appeals to the Centre to consider changes in the existing norms for the SRDF and NDRF aid for input subsidy for the damaged horticultural crops",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-mp-purandeswari-seeks-crop-specific-restoration-assistance-from-centre-for-cyclone-hit-ryots-in-andhra-pradesh/article71852887.ece",
+    "time": "2026-12-25T00:24:23+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Naidu urges new AEEs to boost A.P.’s power sector efficiency",
+    "summary": "Distributing appointment letters to 631 new Assistant Executive Engineers, the Chief Minister says he wishes to bring the Aggregate Technical and Commercial losses in the power sector from 9.1% to less than 4%",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-new-aees-to-boost-ap-power-sector-efficiency/article71854085.ece",
+    "time": "2026-12-24T23:10:23+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "‘Veer Baal Diwas’ to be observed across A.P. schools on December 26",
+    "summary": "vijaThe celebrations are designed to instil courage, a spirit of sacrifice and patriotism among children, alongside the vision of Viksit Bharat @2047, says Samagra Shiksha State Project Director",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/veer-baal-diwas-to-be-observed-across-ap-schools-on-december-26/article71853777.ece",
+    "time": "2026-12-24T22:49:21+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
+    "summary": "Felicitating gold medal winning archer Cherukuri Dolly Shivani and her coaches, Lakshmisha recalls that around two years ago, the State government had suggested extending government and P4 programme support to the…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aid-to-sportspersons-through-p4-scheme-yielding-positive-results-says-ntr-collector/article71853490.ece",
+    "time": "2026-12-24T22:39:16+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Chief Minister Chandrababu Naidu to lay stone for two space manufacturing facilities in Tirupati district on December 25",
     "summary": "Hyderabad-based Skyroot Aerospace and Bengaluru-based EtherealX will be making a formal beginning to give shape to Space City",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-to-lay-stone-for-two-space-manufacturing-facilities-in-tirupati-district-on-december-25/article71853742.ece",
     "time": "2026-12-24T21:09:40+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Major fire breaks out in furniture godown at Rajampeta",
-    "summary": "Property damage has been estimated at ₹50 lakh; officials suspect flame from the traditional lamp lit in the godown before it was shut down could have triggered the fire",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/major-fire-breaks-out-in-furniture-godown-at-rajampeta/article71853484.ece",
-    "time": "2026-12-24T21:08:55+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Nadendla Manohar stresses need for awareness about protection of consumer rights",
-    "summary": "The Consumer Affairs Minister advises people to remain more vigilant against online fraud and cybercrimes involving digital transactions",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nadendla-manohar-stresses-need-for-awareness-about-protection-of-consumer-rights/article71853589.ece",
-    "time": "2026-12-24T21:02:07+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "APSRTC to operate 7,554 special buses for Sankranti",
-    "summary": "Addressing a press conference, corporation’s Joint Managing Director says no additional fares will be charged for the special services; 4,157 buses to operate before and 3,397 after festival",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-to-operate-7554-special-buses-for-sankranti/article71853467.ece",
-    "time": "2026-12-24T20:58:15+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Andhra Pradesh Cabinet clears ₹19,100-crore government guarantee for PFC loans to DISCOMs",
-    "summary": "Two hyperscale data centre campuses, with a combined capacity of 1,800 MW, at Rambilli and Tootipala in Anakapalli district among the major industrial proposals cleared",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cabinet-clears-19100-crore-government-guarantee-for-pfc-loans-to-discoms/article71853012.ece",
-    "time": "2026-12-24T20:40:52+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Chief Minister Chandrababu Naidu moots 100-bed multi-speciality hospital in every Assembly constituency",
-    "summary": "He stresses the need to expand medical infrastructure and improve access to healthcare services without placing an additional financial burden on the State exchequer",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/chief-minister-chandrababu-naidu-moots-100-bed-multi-speciality-hospital-in-every-assembly-constituency/article71852895.ece",
-    "time": "2026-12-24T19:49:21+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Future City records 4% fall in crime in first year, crimes against women and children rise",
+    "summary": "POCSO cases increase 19%, offences under SC/ST Act rise 56%; cybercrime declines 17% as commissionerate reports progress in setting up its policing infrastructure",
+    "link": "https://www.thehindu.com/news/national/telangana/future-city-records-4-fall-in-crime-in-first-year-crimes-against-women-and-children-rise/article71852626.ece",
+    "time": "2026-12-24T22:00:04+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Churches, streets of Hyderabad lit up for Christmas",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/churches-streets-of-hyderabad-lit-up-for-christmas/article71852992.ece",
+    "time": "2026-12-24T21:39:13+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Water Board gears up for work on two major pipelines from Osmansagar to city",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/water-board-gears-up-for-work-on-two-major-pipelines-from-osmansagar-to-city/article71853575.ece",
+    "time": "2026-12-24T21:35:59+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "ABVP adopts resolution backing women’s political participation at Hyderabad meet",
     "summary": "",
@@ -252,77 +273,63 @@
     "link": "https://www.thehindu.com/news/national/telangana/hc-dismisses-pleas-of-shailima-gopikrishna-in-oocyte-racket-cases/article71853536.ece",
     "time": "2026-12-24T20:55:15+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Man held within three hours of chain-snatching, allowed to attend daughter’s wedding",
-    "summary": "Police recover 45 gram gold chain and scooter used in the offence; accused was facing financial difficulties while arranging funds for the wedding",
-    "link": "https://www.thehindu.com/news/national/telangana/man-held-within-three-hours-of-chain-snatching-allowed-to-attend-daughters-wedding/article71852962.ece",
-    "time": "2026-12-24T20:52:06+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Waqf Board moves lunch motion seeking extension of interim order",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/waqf-board-moves-lunch-motion-seeking-extension-of-interim-order/article71853680.ece",
-    "time": "2026-12-24T20:45:48+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Centre clears ₹10,287 crore project to widen Hyderabad–Vijayawada highway",
-    "summary": "R&B Minister Komatireddy said widening the highway would improve connectivity between Telangana and Andhra Pradesh and give a boost to transport and commercial activity between the two States",
-    "link": "https://www.thehindu.com/news/national/centre-clears-10287-crore-project-to-widen-hyderabadvijayawada-highway/article71852343.ece",
-    "time": "2026-12-24T20:22:09+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "SHANTI Act on nuclear energy comes into force",
-    "summary": "The Act opens India’s nuclear power sector to private and foreign participation; While previous rules placed near unlimited liability in case of a nuclear damage, the SHANT Act puts it between ₹100 crore and ₹3,000 crore",
-    "link": "https://www.thehindu.com/news/national/shanti-act-on-nuclear-energy-comes-into-force/article71853600.ece",
-    "time": "2026-12-24T21:16:23+05:30",
+    "headline": "India, Nepal committed to taking ties to new heights: Modi",
+    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+    "time": "2026-12-25T02:15:20+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "ABVP adopts resolution backing women’s political participation at Hyderabad meet",
+    "headline": "Pumps brought to drain water from West Bengal’s Asansol mine",
+    "summary": "All 10 accused in the case have been arrested; they include Alok Agarwal, the director of Innovative Mining Projects Private Limited, the company which was carrying on the mining operations, and Soumen Chatterjee, its…",
+    "link": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
+    "time": "2026-12-25T01:59:10+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
+    "summary": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
+    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
+    "time": "2026-12-25T01:39:10+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "SIR: 857 re-inclusion forms received since December 16, says Delhi CEO",
+    "summary": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
+    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
+    "time": "2026-12-25T01:16:46+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Christmas Eve brings families together at Madurai churches",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/abvp-adopts-resolution-backing-womens-political-participation-at-hyderabad-meet/article71853196.ece",
-    "time": "2026-12-24T21:14:05+05:30",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
+    "time": "2026-12-25T01:02:34+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Six of Chincholi family killed in road accident during trip to Ayodhya",
-    "summary": "The family members were on a religious tour of northern India",
-    "link": "https://www.thehindu.com/news/national/karnataka/five-members-of-family-from-chincholi-karnataka-killed-in-road-accident-during-trip-to-ayodhya-in-uttar-pradesh/article71851564.ece",
-    "time": "2026-12-24T21:13:33+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "There is no middle ground between BJP-RSS and those who resist them: Rahul Gandhi",
-    "summary": "Leader of the Opposition Rahul Gandhi, setting down a concrete binary between two opposing forces, the “anti-constitutional force” of the BJP and RSS and those resisting it, says that any party that sits in the middle…",
-    "link": "https://www.thehindu.com/news/national/will-call-those-who-bow-down-traitors-dont-care-if-anyone-takes-offence-rahul/article71852106.ece",
-    "time": "2026-12-24T21:12:30+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Leopard found dead in Hanur",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/karnataka/leopard-found-dead-in-hanur/article71853635.ece",
-    "time": "2026-12-24T21:10:23+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "ANTF seizes 1 kg MDMA worth ₹1.2 crore in Bengaluru, arrests 26-year-old man",
-    "summary": "The accused has been identified as Sharfuddin Ali Khan, a resident of Kattigenahalli in Hosakote",
-    "link": "https://www.thehindu.com/news/cities/bangalore/antf-seizes-1-kg-mdma-worth-12-crore-in-bengaluru-arrests-26-year-old-man/article71853833.ece",
-    "time": "2026-12-24T21:10:06+05:30",
+    "headline": "Kuki man killed in Manipur ambush",
+    "summary": "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border",
+    "link": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
+    "time": "2026-12-25T00:56:18+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
+    "headline": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+    "summary": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+    "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+    "time": "2026-12-24T14:39:49-05:00",
+    "source": "NPR"
+   },
+   {
     "headline": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-    "summary": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
+    "summary": "Children who are Deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are Deaf professional Santas who make sure they get a dose of Christmas magic.",
     "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
     "time": "2026-12-24T04:47:37-05:00",
     "source": "NPR"
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/21/nx-s1-6062484/baklava",
     "time": "2026-12-23T18:04:07-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-    "summary": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve. Heavy rain on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-    "time": "2026-12-23T12:19:49-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "At least 19 people killed in suicide bombing at Pakistan funeral",
-    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
-    "time": "2026-12-24T15:31:12+00:00",
+    "headline": "Why talk of US military action against Cuba is growing",
+    "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+    "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
+    "time": "2026-12-24T19:30:36+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
-    "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo",
-    "time": "2026-12-24T14:53:43+00:00",
+    "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
+    "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
+    "time": "2026-12-24T18:08:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US and China agree to extend trade truce by six months",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-    "time": "2026-12-24T14:25:11+00:00",
+    "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+    "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
+    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
+    "time": "2026-12-24T17:33:06+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-    "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-    "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-    "time": "2026-12-24T14:22:48+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Ukraine and European allies call for 48-hour truce to extend into January",
-    "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+    "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
     "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-    "time": "2026-12-24T13:27:00+00:00",
+    "time": "2026-12-24T17:14:35+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
-    "summary": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
-    "link": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo",
-    "time": "2026-12-24T13:22:27+00:00",
+    "headline": "Belgium's king uses Christmas message to call for end to political crisis",
+    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
+    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+    "time": "2026-12-24T16:58:08+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Sale of Meta smart glasses banned in Netherlands",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+    "time": "2026-12-24T16:40:54+00:00",
     "source": "BBC News"
    }
   ]
