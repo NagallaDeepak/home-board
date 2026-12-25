@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:15:22.258856+00:00",
+ "updatedAt": "2026-12-25T21:26:35.217046+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,11 +8,11 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 42.6,
-    "feels": 34.7,
-    "hum": 84,
-    "wind": 12.2,
-    "code": 3
+    "t": 35.2,
+    "feels": 26.0,
+    "hum": 67,
+    "wind": 10.6,
+    "code": 0
    },
    "days": [
     {
@@ -21,47 +21,47 @@
      "lo": 32.1,
      "code": 63,
      "rain": 100,
-     "rainMm": 25.3,
-     "gustMph": 34.9
+     "rainMm": 24.5,
+     "gustMph": 33.3
     },
     {
      "date": "2026-12-26",
-     "hi": 41.9,
+     "hi": 42.2,
      "lo": 32.1,
      "code": 3,
-     "rain": 8,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 29.3
+     "gustMph": 29.1
     },
     {
      "date": "2026-12-27",
-     "hi": 46.5,
-     "lo": 32.9,
-     "code": 3,
-     "rain": 53,
-     "rainMm": 0.0,
-     "gustMph": 17.7
+     "hi": 45.7,
+     "lo": 32.7,
+     "code": 51,
+     "rain": 34,
+     "rainMm": 0.1,
+     "gustMph": 19.2
     },
     {
      "date": "2026-12-28",
-     "hi": 51.4,
-     "lo": 44.5,
+     "hi": 50.3,
+     "lo": 45.7,
      "code": 81,
      "rain": 98,
-     "rainMm": 41.0,
-     "gustMph": 63.1
+     "rainMm": 33.9,
+     "gustMph": 63.5
     },
     {
      "date": "2026-12-29",
-     "hi": 45.4,
-     "lo": 39.7,
-     "code": 53,
-     "rain": 40,
-     "rainMm": 1.7,
-     "gustMph": 23.9
+     "hi": 45.7,
+     "lo": 37.8,
+     "code": 55,
+     "rain": 62,
+     "rainMm": 3.2,
+     "gustMph": 24.8
     }
    ],
-   "alert": "Fri: rain expected, about 25 mm"
+   "alert": "Fri: rain expected, about 24 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.1,
-    "feels": 22.1,
-    "hum": 58,
-    "wind": 4.7,
-    "code": 0
+    "t": 19.9,
+    "feels": 21.1,
+    "hum": 77,
+    "wind": 3.0,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-25",
-     "hi": 27.6,
-     "lo": 18.0,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 19.7
-    },
-    {
      "date": "2026-12-26",
-     "hi": 27.4,
-     "lo": 17.9,
+     "hi": 27.8,
+     "lo": 18.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 21.0
+     "gustMph": 19.5
     },
     {
      "date": "2026-12-27",
-     "hi": 27.2,
-     "lo": 18.9,
+     "hi": 27.1,
+     "lo": 19.5,
      "code": 3,
      "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 19.9
     },
     {
      "date": "2026-12-28",
-     "hi": 28.3,
-     "lo": 18.6,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.9
-    },
-    {
-     "date": "2026-12-29",
-     "hi": 31.1,
-     "lo": 19.7,
+     "hi": 28.2,
+     "lo": 18.4,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 21.9
+     "gustMph": 15.4
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 30.2,
+     "lo": 19.4,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.7
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 30.2,
+     "lo": 21.3,
+     "code": 3,
+     "rain": 8,
+     "rainMm": 0.0,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.3,
-    "feels": 25.2,
-    "hum": 72,
-    "wind": 4.2,
+    "t": 20.7,
+    "feels": 23.1,
+    "hum": 87,
+    "wind": 3.1,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-25",
-     "hi": 29.6,
-     "lo": 19.6,
+     "date": "2026-12-26",
+     "hi": 29.5,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 18.8
     },
     {
-     "date": "2026-12-26",
-     "hi": 30.0,
-     "lo": 19.8,
+     "date": "2026-12-27",
+     "hi": 29.8,
+     "lo": 20.5,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 20.4
     },
     {
-     "date": "2026-12-27",
-     "hi": 30.0,
-     "lo": 20.3,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 20.1
-    },
-    {
      "date": "2026-12-28",
-     "hi": 31.7,
+     "hi": 29.7,
      "lo": 20.4,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 13.0
     },
     {
      "date": "2026-12-29",
-     "hi": 30.9,
+     "hi": 31.1,
      "lo": 22.9,
      "code": 51,
      "rain": 62,
      "rainMm": 1.8,
-     "gustMph": 18.8
+     "gustMph": 16.1
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 31.5,
+     "lo": 22.9,
+     "code": 51,
+     "rain": 26,
+     "rainMm": 1.5,
+     "gustMph": 15.2
     }
    ],
    "alert": null
@@ -189,137 +189,151 @@
  "news": {
   "andhra": [
    {
-    "headline": "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
-    "summary": "Offering to extend full support to startups and entrepreneurs in space research, the Chief Minister offers to act as a facilitator in translating their ideas into viable projects",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
-    "time": "2026-12-25T21:14:00+05:30",
+    "headline": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+    "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+    "time": "2026-12-26T00:52:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Srisailam sees huge influx of devotees from three States",
-    "summary": "Authorities make special arrangements and caution pilgrims against visiting over the weekend",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-sees-huge-influx-of-devotees-from-three-states/article71857029.ece",
-    "time": "2026-12-25T21:07:26+05:30",
+    "headline": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
+    "summary": "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
+    "time": "2026-12-26T00:50:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "TTD signs MoU with IISER Tirupati to improve education standards",
+    "headline": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
+    "summary": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
+    "time": "2026-12-26T00:47:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Police CI among seven arrested in dacoity case in Vijayawada",
+    "summary": "Circle Inspector Ch. Durga Rao allegedly made plans for the robbery of a bullion trader, while his accomplices committed the crime on the night of December 18",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/police-ci-among-seven-arrested-in-dacoity-case-in-vijayawada/article71856673.ece",
+    "time": "2026-12-26T00:24:08+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "New bypass road is need of the hour for Parvatipuram: JSP",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ttd-signs-mou-with-iiser-tirupati-to-improve-education-standards/article71856881.ece",
-    "time": "2026-12-25T20:43:37+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/new-bypass-road-is-need-of-the-hour-for-parvatipuram-jsp/article71855537.ece",
+    "time": "2026-12-25T21:52:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Galla Ramachandra Naidu honoured with Lifetime Achievement Award",
+    "headline": "Stern action demanded for grabbing Dalit lands in Vizianagaram district",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/galla-ramachandra-naidu-honoured-with-lifetime-achievement-award/article71856472.ece",
-    "time": "2026-12-25T20:40:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Govt. to organise special health camps in villages on fourth Saturday every month in Andhra Pradesh",
-    "summary": "The programme will be organised up to November 2027, with the first scheduled to be conducted on December 26 focusing on pregnancy and childbirth care; Chief Minister Chandrababu Naidu to launch the initiative at B.…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-to-organise-special-health-camps-in-villages-on-fourth-saturday-every-month-in-andhra-pradesh/article71856769.ece",
-    "time": "2026-12-25T20:39:50+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Govt. taking up welfare measures to benefit Christians: TDP legislator",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-taking-up-welfare-measures-to-benefit-christians-tdp-legislator/article71856292.ece",
-    "time": "2026-12-25T20:30:29+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/stern-action-demanded-for-grabbing-dalit-lands-in-vizianagaram-district/article71855566.ece",
+    "time": "2026-12-25T21:44:56+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "ABVP national conference: Rajnath Singh recalls youth’s role in separate State movement",
+    "headline": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/abvp-national-conference-rajnath-singh-recalls-youths-role-in-separate-state-movement/article71856843.ece",
-    "time": "2026-12-25T20:54:12+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
+    "time": "2026-12-25T22:25:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Hyderabad wears its Christmas colours as the city comes together to celebrate",
-    "summary": "From illuminated canopies and towering Christmas installations to decorated balconies, church visits and reunions among friends, the festive spirit spills across the city",
-    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-wears-its-christmas-colours-as-the-city-comes-together-to-celebrate/article71856615.ece",
-    "time": "2026-12-25T20:14:38+05:30",
+    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+    "time": "2026-12-25T22:16:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana SIR analysis by SABAR institute reveals Muslims are more frequently under ASDD category in 94 constituencies outside Hyderabad",
+    "headline": "KTR questions Revanth Reddy over ‘Sunburn’ permissions, alleges selective outrage",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-analysis-by-sabar-institute-reveals-muslims-are-more-frequently-under-asdd-category-in-94-constituencies-outside-hyderabad/article71856662.ece",
-    "time": "2026-12-25T19:52:21+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/ktr-questions-revanth-reddy-over-sunburn-permissions-alleges-selective-outrage/article71857127.ece",
+    "time": "2026-12-25T22:12:54+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Bharat Taxi, India’s first cooperative ride hailing app, sees 15,000 driver registrations",
+    "headline": "69-year-old man dies after getting trapped beneath elevator at East Marredpally home",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/bharat-taxi-indias-first-cooperative-ride-hailing-app-sees-15000-driver-registrations/article71856636.ece",
-    "time": "2026-12-25T19:35:23+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/69-year-old-man-dies-after-getting-trapped-beneath-elevator-at-east-marredpally-home/article71857230.ece",
+    "time": "2026-12-25T22:03:34+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Fake appliance service centre racket busted, two brothers held in Hyderabad",
+    "headline": "AI-morphed images of female MBBS students found on classmate’s devices",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/fake-appliance-service-centre-racket-busted-two-brothers-held-in-hyderabad/article71856552.ece",
-    "time": "2026-12-25T19:22:30+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/ai-morphed-images-of-female-mbbs-students-found-on-classmates-devices/article71857204.ece",
+    "time": "2026-12-25T21:59:40+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "43.92% of Jawahar Lift Irrigation Scheme completed, Deputy CM inspects project works in Khammam district",
+    "headline": "Telangana doctors oppose job notification that allows hiring of non-medical professionals",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/4392-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-inspects-project-works-in-khammam-district/article71856346.ece",
-    "time": "2026-12-25T19:01:27+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/doctors-oppose-job-notification-that-allows-hiring-of-non-medical-professionals/article71857207.ece",
+    "time": "2026-12-25T21:59:21+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "BJP launches Jan Ashirvaad Yatra in U.P. ahead of Assembly polls",
-    "summary": "Addressing an event after flagging off the campaign, Mr. Adityanath said the transformation seen in Uttar Pradesh resulted from the public’s blessings and the sustained efforts of the double-engine government",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/bjp-launches-jan-ashirvaad-yatra-in-up-ahead-of-assembly-polls/article71856818.ece",
-    "time": "2026-12-25T21:35:15+05:30",
+    "headline": "India, Nepal committed to taking ties to new heights: Modi",
+    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
+    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+    "time": "2026-12-26T02:16:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Mysuru celebrates Christmas with religious fervour",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/karnataka/mysuru-celebrates-christmas-with-religious-fervour/article71857067.ece",
-    "time": "2026-12-25T21:28:15+05:30",
+    "headline": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+    "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+    "time": "2026-12-26T01:02:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "T.N. government raises fine, superfine grade Ponni paddy’s stock limit to six months for millers and processors",
-    "summary": "The relaxation follows a review by a committee constituted by the State government following representations received to increase stock limits",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tn-government-raises-fine-superfine-grade-ponni-paddys-stock-limit-to-six-months-for-millers-and-processors/article71857042.ece",
-    "time": "2026-12-25T21:26:49+05:30",
+    "headline": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+    "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
+    "time": "2026-12-26T00:52:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
-    "summary": "Offering to extend full support to startups and entrepreneurs in space research, the Chief Minister offers to act as a facilitator in translating their ideas into viable projects",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-will-become-a-platform-for-future-space-projects-says-chief-minister-chandrababu-naidu/article71856807.ece",
-    "time": "2026-12-25T21:14:00+05:30",
+    "headline": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+    "summary": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
+    "link": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
+    "time": "2026-12-26T00:50:12+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Srisailam sees huge influx of devotees from three States",
-    "summary": "Authorities make special arrangements and caution pilgrims against visiting over the weekend",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srisailam-sees-huge-influx-of-devotees-from-three-states/article71857029.ece",
-    "time": "2026-12-25T21:07:26+05:30",
+    "headline": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
+    "summary": "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
+    "time": "2026-12-26T00:50:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Forest officials detect movement of 22 wild elephants in Khanapur",
-    "summary": "Meanwhile, farmers are complaining of crop destruction leading to loss",
-    "link": "https://www.thehindu.com/news/national/karnataka/forest-officials-detect-movement-of-22-wild-elephants-in-khanapur/article71856838.ece",
-    "time": "2026-12-25T21:02:38+05:30",
+    "headline": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
+    "summary": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
+    "time": "2026-12-26T00:47:03+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+    "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+    "time": "2026-12-25T13:50:32-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "time": "2026-12-25T12:33:44-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "How 'love thy neighbor' became a political rallying cry",
     "summary": "The message is known as Jesus' \"greatest commandment,\" in which he tells Christians to \"love your neighbor as yourself.\" In 2026, the idea of loving one's neighbor became intertwined with political messages as well.",
@@ -347,35 +361,35 @@
     "link": "https://www.npr.org/2026/12/25/nx-s1-6079960/how-to-create-a-new-holiday-tradition",
     "time": "2026-12-25T04:46:46-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Woman recalls how she became an organ donor for a child",
-    "summary": "This Christmas morning, a story about one woman who gave a stranger an extraordinary gift.",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087766/woman-recalls-how-she-became-an-organ-donor-for-a-child",
-    "time": "2026-12-25T04:46:32-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "California encourages Colorado River states to follow its lead",
-    "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-    "time": "2026-12-25T00:01:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
+    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+    "time": "2026-12-25T21:15:05+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "time": "2026-12-25T21:14:34+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
+    "time": "2026-12-25T19:26:38+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
     "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
     "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
     "time": "2026-12-25T16:09:00+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-    "summary": "The northeast has been hardest hit, and more than 1,300 flights are delayed and 330 others cancelled so far.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-    "time": "2026-12-25T16:07:43+00:00",
     "source": "BBC News"
    },
    {
@@ -390,20 +404,6 @@
     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
     "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
     "time": "2026-12-25T14:01:20+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-    "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo",
-    "time": "2026-12-25T13:03:48+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-    "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-    "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
-    "time": "2026-12-25T00:22:28+00:00",
     "source": "BBC News"
    }
   ]
