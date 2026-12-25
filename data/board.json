@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T21:02:48.721557+00:00",
+ "updatedAt": "2026-12-25T01:32:51.737325+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 59.1,
-    "feels": 52.5,
-    "hum": 91,
-    "wind": 20.5,
-    "code": 61
+    "t": 60.6,
+    "feels": 55.5,
+    "hum": 93,
+    "wind": 18.7,
+    "code": 63
    },
    "days": [
     {
      "date": "2026-12-24",
-     "hi": 61.7,
+     "hi": 62.2,
      "lo": 47.8,
      "code": 63,
      "rain": 100,
-     "rainMm": 34.3,
-     "gustMph": 50.6
+     "rainMm": 29.1,
+     "gustMph": 51.0
     },
     {
      "date": "2026-12-25",
-     "hi": 61.4,
+     "hi": 61.6,
      "lo": 32.2,
      "code": 65,
      "rain": 100,
-     "rainMm": 44.03,
-     "gustMph": 34.9
+     "rainMm": 42.27,
+     "gustMph": 31.1
     },
     {
      "date": "2026-12-26",
-     "hi": 45.4,
+     "hi": 45.0,
      "lo": 32.1,
      "code": 3,
-     "rain": 0,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 36.2
+     "gustMph": 34.2
     },
     {
      "date": "2026-12-27",
-     "hi": 48.6,
-     "lo": 40.1,
-     "code": 82,
+     "hi": 48.0,
+     "lo": 39.6,
+     "code": 53,
      "rain": 48,
-     "rainMm": 16.4,
-     "gustMph": 32.0
+     "rainMm": 0.8,
+     "gustMph": 32.2
     },
     {
      "date": "2026-12-28",
      "hi": 51.3,
-     "lo": 34.2,
+     "lo": 37.3,
      "code": 81,
      "rain": 87,
-     "rainMm": 27.8,
-     "gustMph": 47.0
+     "rainMm": 28.9,
+     "gustMph": 45.0
     }
    ],
-   "alert": "Thu: wind gusts up to 51 mph · Thu: rain expected, about 34 mm · Fri: rain expected, about 44 mm"
+   "alert": "Thu: wind gusts up to 51 mph · Thu: rain expected, about 29 mm · Fri: rain expected, about 42 mm"
   },
   {
    "id": "hyderabad",
@@ -69,54 +69,54 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 20.6,
-    "feels": 21.7,
-    "hum": 72,
-    "wind": 3.1,
-    "code": 3
+    "t": 18.3,
+    "feels": 19.6,
+    "hum": 88,
+    "wind": 3.8,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-25",
-     "hi": 28.1,
-     "lo": 18.6,
+     "hi": 27.6,
+     "lo": 18.1,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 21.5
+    },
+    {
+     "date": "2026-12-26",
+     "hi": 27.1,
+     "lo": 17.5,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 20.8
     },
     {
-     "date": "2026-12-26",
-     "hi": 28.0,
-     "lo": 17.8,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 19.2
-    },
-    {
      "date": "2026-12-27",
      "hi": 27.4,
-     "lo": 18.7,
+     "lo": 18.6,
      "code": 3,
-     "rain": 4,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.4
     },
     {
      "date": "2026-12-28",
-     "hi": 28.3,
-     "lo": 18.5,
+     "hi": 28.1,
+     "lo": 18.3,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 15.4
     },
     {
      "date": "2026-12-29",
-     "hi": 30.3,
-     "lo": 19.2,
-     "code": 2,
+     "hi": 30.0,
+     "lo": 19.3,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.1
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 20.6,
-    "feels": 23.1,
-    "hum": 88,
-    "wind": 2.9,
-    "code": 0
+    "t": 20.0,
+    "feels": 21.9,
+    "hum": 92,
+    "wind": 5.2,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-25",
-     "hi": 30.0,
-     "lo": 19.7,
+     "hi": 29.5,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 19.0
     },
     {
      "date": "2026-12-26",
-     "hi": 29.9,
-     "lo": 20.2,
-     "code": 53,
-     "rain": 0,
-     "rainMm": 0.5,
-     "gustMph": 18.8
+     "hi": 29.6,
+     "lo": 20.3,
+     "code": 3,
+     "rain": 2,
+     "rainMm": 0.0,
+     "gustMph": 19.5
     },
     {
      "date": "2026-12-27",
-     "hi": 30.0,
-     "lo": 20.6,
+     "hi": 30.1,
+     "lo": 20.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.7
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-28",
-     "hi": 30.8,
-     "lo": 20.8,
-     "code": 2,
-     "rain": 24,
-     "rainMm": 0.0,
-     "gustMph": 13.9
+     "hi": 29.9,
+     "lo": 20.9,
+     "code": 51,
+     "rain": 10,
+     "rainMm": 0.1,
+     "gustMph": 14.3
     },
     {
      "date": "2026-12-29",
-     "hi": 31.0,
-     "lo": 22.7,
+     "hi": 31.5,
+     "lo": 21.8,
      "code": 51,
-     "rain": 57,
-     "rainMm": 1.2,
-     "gustMph": 17.4
+     "rain": 42,
+     "rainMm": 0.6,
+     "gustMph": 18.8
     }
    ],
    "alert": null
@@ -277,45 +277,45 @@
   ],
   "india": [
    {
-    "headline": "India, Nepal committed to taking ties to new heights: Modi",
-    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-    "time": "2026-12-25T02:15:20+05:30",
+    "headline": "Between temple bells and election drums",
+    "summary": "Ahead of the 2027 Uttar Pradesh election, the Krishna Janmabhoomi-Shahi Idgah dispute is gaining political currency in Mathura. But beyond the temple politics, residents are grappling with civic neglect, tourism…",
+    "link": "https://www.thehindu.com/news/national/uttar-pradesh/between-temple-bells-and-election-drums/article71850176.ece",
+    "time": "2026-12-25T04:50:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Pumps brought to drain water from West Bengal’s Asansol mine",
-    "summary": "All 10 accused in the case have been arrested; they include Alok Agarwal, the director of Innovative Mining Projects Private Limited, the company which was carrying on the mining operations, and Soumen Chatterjee, its…",
-    "link": "https://www.thehindu.com/news/national/west-bengal/pumps-brought-to-drain-water-from-west-bengals-asansol-mine/article71853882.ece",
-    "time": "2026-12-25T01:59:10+05:30",
+    "headline": "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+    "summary": "The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by…",
+    "link": "https://www.thehindu.com/news/national/haryana/haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71854327.ece",
+    "time": "2026-12-25T03:50:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Delhi Sangam Vihar bus crash: DTC driver sent to 14-day judicial custody, fresh frontal CCTV footage emerges",
-    "summary": "Defence claims brake failure, while police question the driver’s actions moments before the crash, court orders preservation of complete bus cabin footage.",
-    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sangam-vihar-bus-crash-dtc-driver-sent-to-14-day-judicial-custody-fresh-frontal-cctv-footage-emerges/article71853441.ece",
-    "time": "2026-12-25T01:39:10+05:30",
+    "headline": "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
+    "summary": "Maratha quota activist demands removal of Radhakrishna Vikhe Patil as chairman of the Cabinet subcommittee on Maratha reservation; supporters call for Jalna district bandh on December 26",
+    "link": "https://www.thehindu.com/news/national/maharashtra/beed-observes-bandh-as-jaranges-hunger-strike-enters-sixth-day-doctors-warn-of-deteriorating-health/article71854163.ece",
+    "time": "2026-12-25T02:52:37+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "SIR: 857 re-inclusion forms received since December 16, says Delhi CEO",
-    "summary": "The extension came after a special verification exercise, which ended on December 7, saw more than 46.6 lakh enumeration forms marked as \"uncollectable\"",
-    "link": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-only-857-forms-submitted-by-asdd-electors-in-a-week-after-deadline-extension/article71854378.ece",
-    "time": "2026-12-25T01:16:46+05:30",
+    "headline": "Army jawan stabbed to death in clash after road rage incident in Bihar's Bhojpur",
+    "summary": "The deceased, identified as Pradyuman Kumar, was a resident of neighbouring Bhimpur village",
+    "link": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-in-clash-after-road-rage-incident-in-bihars-bhojpur/article71852124.ece",
+    "time": "2026-12-25T02:43:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Christmas Eve brings families together at Madurai churches",
+    "headline": "Muted Christmas celebrations in West Bengal",
+    "summary": "NHRC full bench has set aside an order passed by their single bench which had asked schools to take consent from children’s parents for participating in Christmas celebrations",
+    "link": "https://www.thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+    "time": "2026-12-25T02:37:34+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/christmas-eve-brings-families-together-at-madurai-churches/article71854342.ece",
-    "time": "2026-12-25T01:02:34+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Kuki man killed in Manipur ambush",
-    "summary": "The Christmas Eve killing undermines an appeal by Kuki and Naga church leaders in November for restraint during the festive season, while raising concerns over the safety of residents along the Myanmar border",
-    "link": "https://www.thehindu.com/news/national/manipur/kuki-man-killed-in-manipur-ambush/article71853748.ece",
-    "time": "2026-12-25T00:56:18+05:30",
+    "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-police-arrest-tulu-mondal-prime-accused-in-fake-receipt-scam-involving-illegal-stone-quarrying/article71853084.ece",
+    "time": "2026-12-25T02:28:53+05:30",
     "source": "The Hindu"
    }
   ],
@@ -351,7 +351,7 @@
    {
     "headline": "Volunteers in Georgia help parents with gifts to give",
     "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6077490/here-to-help-foster-kids-xmas",
     "time": "2026-12-23T18:35:52-05:00",
     "source": "NPR"
    },
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Why talk of US military action against Cuba is growing",
-    "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-    "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o",
-    "time": "2026-12-24T19:30:36+00:00",
+    "headline": "Christmas Eve storm bring flight chaos and flood warnings to US",
+    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+    "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+    "time": "2026-12-25T01:21:15+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
-    "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+    "headline": "Australian mainland set for first white Christmas in 20 years",
+    "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+    "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+    "time": "2026-12-24T23:45:25+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Where's Santa? Trump answers kids' calls to Norad tracker",
+    "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
     "link": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
-    "time": "2026-12-24T18:08:52+00:00",
+    "time": "2026-12-24T22:55:49+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-    "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-    "link": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o",
-    "time": "2026-12-24T17:33:06+00:00",
+    "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+    "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+    "time": "2026-12-24T20:56:02+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-    "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-    "time": "2026-12-24T17:14:35+00:00",
+    "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+    "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+    "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo",
+    "time": "2026-12-24T20:54:43+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Belgium's king uses Christmas message to call for end to political crisis",
-    "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime minister.",
-    "link": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
-    "time": "2026-12-24T16:58:08+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Sale of Meta smart glasses banned in Netherlands",
-    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
-    "time": "2026-12-24T16:40:54+00:00",
+    "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+    "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
+    "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro",
+    "time": "2026-12-24T19:53:56+00:00",
     "source": "BBC News"
    }
   ]
