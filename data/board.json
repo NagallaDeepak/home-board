@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T07:45:34.939521+00:00",
+ "updatedAt": "2026-12-26T14:41:48.219338+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.3,
-    "feels": 23.7,
-    "hum": 71,
-    "wind": 8.9,
+    "t": 35.6,
+    "feels": 26.1,
+    "hum": 65,
+    "wind": 11.1,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-26",
-     "hi": 42.7,
-     "lo": 32.1,
+     "hi": 42.0,
+     "lo": 32.0,
      "code": 3,
-     "rain": 4,
+     "rain": 3,
      "rainMm": 0.0,
-     "gustMph": 29.1
+     "gustMph": 29.3
     },
     {
      "date": "2026-12-27",
-     "hi": 47.3,
-     "lo": 32.9,
+     "hi": 48.2,
+     "lo": 32.5,
      "code": 3,
-     "rain": 18,
+     "rain": 9,
      "rainMm": 0.0,
-     "gustMph": 19.5
+     "gustMph": 18.6
     },
     {
      "date": "2026-12-28",
-     "hi": 49.6,
-     "lo": 44.8,
+     "hi": 49.7,
+     "lo": 41.2,
      "code": 81,
-     "rain": 99,
-     "rainMm": 45.2,
-     "gustMph": 57.0
+     "rain": 100,
+     "rainMm": 52.4,
+     "gustMph": 56.6
     },
     {
      "date": "2026-12-29",
-     "hi": 49.3,
-     "lo": 39.3,
-     "code": 63,
-     "rain": 86,
-     "rainMm": 10.6,
-     "gustMph": 25.9
+     "hi": 49.0,
+     "lo": 37.0,
+     "code": 80,
+     "rain": 95,
+     "rainMm": 6.5,
+     "gustMph": 28.9
     },
     {
      "date": "2026-12-30",
-     "hi": 41.4,
-     "lo": 35.6,
-     "code": 71,
+     "hi": 38.6,
+     "lo": 32.9,
+     "code": 3,
      "rain": 8,
-     "rainMm": 0.6,
-     "gustMph": 31.3
+     "rainMm": 0.0,
+     "gustMph": 26.6
     }
    ],
-   "alert": "Mon: wind gusts up to 57 mph · Mon: rain expected, about 45 mm"
+   "alert": "Mon: wind gusts up to 57 mph · Mon: heavy rain, about 52 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 28.0,
-    "feels": 27.1,
-    "hum": 31,
-    "wind": 7.2,
-    "code": 2
+    "t": 24.0,
+    "feels": 24.7,
+    "hum": 60,
+    "wind": 5.2,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-26",
-     "hi": 28.1,
-     "lo": 18.2,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 20.6
-    },
-    {
-     "date": "2026-12-27",
      "hi": 27.3,
-     "lo": 19.5,
+     "lo": 18.1,
      "code": 3,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 22.4
-    },
-    {
-     "date": "2026-12-28",
-     "hi": 28.3,
-     "lo": 18.5,
-     "code": 0,
      "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 17.4
-    },
-    {
-     "date": "2026-12-29",
-     "hi": 30.1,
-     "lo": 19.7,
-     "code": 1,
-     "rain": 6,
      "rainMm": 0.0,
      "gustMph": 18.3
     },
     {
-     "date": "2026-12-30",
-     "hi": 30.1,
-     "lo": 21.0,
-     "code": 3,
+     "date": "2026-12-27",
+     "hi": 25.4,
+     "lo": 19.3,
+     "code": 53,
      "rain": 4,
+     "rainMm": 0.7,
+     "gustMph": 17.4
+    },
+    {
+     "date": "2026-12-28",
+     "hi": 27.9,
+     "lo": 18.2,
+     "code": 0,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 16.8
+    },
+    {
+     "date": "2026-12-29",
+     "hi": 30.0,
+     "lo": 19.1,
+     "code": 2,
+     "rain": 6,
+     "rainMm": 0.0,
+     "gustMph": 16.1
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 30.2,
+     "lo": 21.3,
+     "code": 3,
+     "rain": 6,
+     "rainMm": 0.0,
+     "gustMph": 18.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 29.6,
-    "feels": 30.7,
-    "hum": 42,
-    "wind": 6.8,
+    "t": 24.8,
+    "feels": 26.2,
+    "hum": 69,
+    "wind": 7.7,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-26",
-     "hi": 29.8,
-     "lo": 20.5,
+     "hi": 29.6,
+     "lo": 20.3,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 19.9
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-27",
-     "hi": 29.5,
-     "lo": 20.3,
-     "code": 51,
+     "hi": 29.8,
+     "lo": 20.1,
+     "code": 2,
      "rain": 0,
-     "rainMm": 0.1,
-     "gustMph": 20.6
+     "rainMm": 0.0,
+     "gustMph": 20.1
     },
     {
      "date": "2026-12-28",
-     "hi": 30.2,
-     "lo": 20.2,
+     "hi": 30.4,
+     "lo": 20.5,
      "code": 3,
-     "rain": 14,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.0
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-29",
-     "hi": 30.9,
-     "lo": 23.3,
-     "code": 53,
-     "rain": 73,
-     "rainMm": 2.4,
-     "gustMph": 18.8
+     "hi": 30.8,
+     "lo": 23.9,
+     "code": 80,
+     "rain": 77,
+     "rainMm": 3.3,
+     "gustMph": 16.8
     },
     {
      "date": "2026-12-30",
-     "hi": 31.6,
-     "lo": 22.7,
+     "hi": 31.4,
+     "lo": 22.9,
      "code": 51,
-     "rain": 25,
-     "rainMm": 0.6,
-     "gustMph": 16.1
+     "rain": 14,
+     "rainMm": 0.3,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -189,137 +189,151 @@
  "news": {
   "andhra": [
    {
-    "headline": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
-    "summary": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
-    "time": "2026-12-26T08:02:54+05:30",
+    "headline": "Union Civil Aviation Minister urges engineering colleges to update curricula for emerging tech jobs",
+    "summary": "Rammohan Naidu says the Union government has been extending its full support to educational institutions to enhance their infrastructure and to suggest changes in the curriculum in accordance with National Education…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/union-civil-aviation-minister-urges-engineering-colleges-to-update-curricula-for-emerging-tech-jobs/article71858655.ece",
+    "time": "2026-12-26T20:05:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-    "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-    "time": "2026-12-26T00:52:16+05:30",
+    "headline": "CM Naidu unveils Assembly calender, themed on AP Rivers",
+    "summary": "Photo being uploaded CM N. Chandrababu Naidu described the emergence of Amaravati as a world-class people’s capital on the banks of the Krishna as historically significant, given the river’s association with the…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-unveils-assembly-calender-themed-on-ap-rivers/article71858696.ece",
+    "time": "2026-12-26T19:56:13+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-    "summary": "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-    "time": "2026-12-26T00:50:04+05:30",
+    "headline": "National-wide campaign on ‘Road Safety and Safe Driving’ reaches Vijayawada",
+    "summary": "The 2-lakh-kilometre bike yatra launched by Diwakar Reddy of Karnataka began on November 1, 2023 and has covered 1.43 lakh kilometres in 24 States and six Union Territories so far",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/national-wide-campaign-on-road-safety-and-safe-driving-reaches-vijayawada/article71859243.ece",
+    "time": "2026-12-26T19:37:36+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-    "summary": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-    "time": "2026-12-26T00:47:03+05:30",
+    "headline": "Blood test may help identify brain tumours, finds Guntur doctor",
+    "summary": "Research led by Dr. Anudeep Yekula analyses 402 blood plasma samples to explore a non-invasive approach to brain tumour diagnosis",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/research-focuses-on-brain-tumors-based-on-blood-samples/article71858357.ece",
+    "time": "2026-12-26T19:36:30+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Police CI among seven arrested in dacoity case in Vijayawada",
-    "summary": "Circle Inspector Ch. Durga Rao allegedly made plans for the robbery of a bullion trader, while his accomplices committed the crime on the night of December 18",
-    "link": "https://www.thehindu.com/news/cities/Vijayawada/police-ci-among-seven-arrested-in-dacoity-case-in-vijayawada/article71856673.ece",
-    "time": "2026-12-26T00:24:08+05:30",
+    "headline": "EAGLE steps up crackdown on illegal drug sales in Andhra Pradesh in 2026",
+    "summary": "Statewide raids under Operation Garuda expose medical shops selling narcotic medicines without prescriptions and illegally stocking Tramadol and Alprazolam",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/eagle-steps-up-crackdown-on-illegal-drug-sales-in-andhra-pradesh-in-2026/article71859060.ece",
+    "time": "2026-12-26T19:22:33+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "New bypass road is need of the hour for Parvatipuram: JSP",
+    "headline": "Youth urged to study Urdu as a subject at SVU conference",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/new-bypass-road-is-need-of-the-hour-for-parvatipuram-jsp/article71855537.ece",
-    "time": "2026-12-25T21:52:41+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/youth-urged-to-study-urdu-as-a-subject-at-svu-conference/article71859258.ece",
+    "time": "2026-12-26T19:18:17+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
-    "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital…",
-    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
-    "time": "2026-12-26T06:10:44+05:30",
+    "headline": "Prehistoric rock paintings identified in Jayashankar Bhupalpally district",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/prehistoric-rock-paintings-identified-in-jayashankar-bhupalpally-district/article71859180.ece",
+    "time": "2026-12-26T19:42:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
+    "headline": "Renewed request for Mallikarjun’s statue in Hyderabad",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
-    "time": "2026-12-25T22:25:53+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/renewed-request-for-mallikarjuns-statue-in-hyderabad/article71859324.ece",
+    "time": "2026-12-26T19:24:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "KTR questions Revanth Reddy over ‘Sunburn’ permissions, alleges selective outrage",
+    "headline": "Krishnaiah urges Revanth Reddy to adopt Assembly resolutions seeking 50% BC quota in legislatures",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ktr-questions-revanth-reddy-over-sunburn-permissions-alleges-selective-outrage/article71857127.ece",
-    "time": "2026-12-25T22:12:54+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/krishnaiah-urges-revanth-reddy-to-adopt-assembly-resolutions-seeking-50-bc-quota-in-legislatures/article71859255.ece",
+    "time": "2026-12-26T19:17:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "69-year-old man dies after getting trapped beneath elevator at East Marredpally home",
+    "headline": "Modi government delivered justice to victims of 1984 anti-Sikh riots: BJP State chief",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/69-year-old-man-dies-after-getting-trapped-beneath-elevator-at-east-marredpally-home/article71857230.ece",
-    "time": "2026-12-25T22:03:34+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/modi-government-delivered-justice-to-victims-of-1984-anti-sikh-riots-bjp-state-chief/article71859262.ece",
+    "time": "2026-12-26T19:13:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "AI-morphed images of female MBBS students found on classmate’s devices",
+    "headline": "Singareni must expand wings, emerge as source for critical minerals for State, country: Bhatti Vikramarka",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ai-morphed-images-of-female-mbbs-students-found-on-classmates-devices/article71857204.ece",
-    "time": "2026-12-25T21:59:40+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/singareni-must-expand-wings-emerge-as-source-for-critical-minerals-for-state-country-bhatti-vikramarka/article71859228.ece",
+    "time": "2026-12-26T19:09:37+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana doctors oppose job notification that allows hiring of non-medical professionals",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/doctors-oppose-job-notification-that-allows-hiring-of-non-medical-professionals/article71857207.ece",
-    "time": "2026-12-25T21:59:21+05:30",
+    "headline": "Thrill ride ends in the death of 18-year-old student, another critically injured in Shaikpet flyover accident",
+    "summary": "The teenagers were travelling on the two-wheeler towards Gachibowli when it met with an accident in Tolichowki",
+    "link": "https://www.thehindu.com/news/national/telangana/thrill-ride-ends-in-the-death-of-18-year-old-student-another-critically-injured-in-shaikpet-flyover-accident/article71858874.ece",
+    "time": "2026-12-26T19:07:46+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
-    "summary": "The Pradhan Mantri Rashtriya Bal Puraskar is India’s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
-    "link": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece",
-    "time": "2026-12-26T13:04:27+05:30",
+    "headline": "Temple to distribute two lakh laddus on New Year Day in Mysuru",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/karnataka/temple-to-distribute-two-lakh-laddus-on-new-year-day-in-mysuru/article71859244.ece",
+    "time": "2026-12-26T20:07:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
-    "summary": "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya’s East Jaintia Hills district, while several other people are feared trapped",
-    "link": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
-    "time": "2026-12-26T13:02:48+05:30",
+    "headline": "SSR: Duplicate, garbled entries persist in Karnataka electoral rolls; CEO’s office rules out suo motu changes",
+    "summary": "The CEO’s office says discrepancies will be addressed, but officials cannot take suo motu action to delete or modify entries without the voter’s consent",
+    "link": "https://www.thehindu.com/news/national/karnataka/ssr-duplicate-garbled-entries-persist-in-karnataka-electoral-rolls-ceos-office-rules-out-suo-motu-changes/article71859277.ece",
+    "time": "2026-12-26T20:06:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Racing horses, galloping migration | From Jodhpur to Japan",
-    "summary": "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Pop-up communities of these legendary…",
-    "link": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
-    "time": "2026-12-26T13:01:39+05:30",
+    "headline": "Union Civil Aviation Minister urges engineering colleges to update curricula for emerging tech jobs",
+    "summary": "Rammohan Naidu says the Union government has been extending its full support to educational institutions to enhance their infrastructure and to suggest changes in the curriculum in accordance with National Education…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/union-civil-aviation-minister-urges-engineering-colleges-to-update-curricula-for-emerging-tech-jobs/article71858655.ece",
+    "time": "2026-12-26T20:05:47+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Chandigarh Municipal poll results: BJP wins 12 wards, Congress bags eight; AAP wins one",
-    "summary": "AAP nominee Satnam Kaur won Ward 30, triumphing over BJP’s Minakshi Thakur; Independent candidate Karam Singh won Ward 14, defeating Congress nominee Kuldeep Singh.",
-    "link": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece",
-    "time": "2026-12-26T12:56:17+05:30",
+    "headline": "Miyapur police arrest consultancy manager for cheating job seekers with fake IT job promises",
+    "summary": "The accused, Ponnala Venkateswarlu alias Venkatesh Goud, managed VRSC Consultancy, which operated from an office in Aurobindo Colony",
+    "link": "https://www.thehindu.com/news/national/telangana/miyapur-consultancy-manager-held-for-cheating-job-seekers-with-fake-it-job-promises/article71858753.ece",
+    "time": "2026-12-26T20:04:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
-    "summary": "They were among a group of eight people bathing in the river. One of them was reportedly caught in a whirlpool, and three others, who tried to save him, also drowned.",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/four-coimbatore-youth-drown-in-bhavani-river-near-keralams-attappadi/article71858564.ece",
-    "time": "2026-12-26T12:53:44+05:30",
+    "headline": "Insulting Rahul Gandhi tantamount to insulting Ambedkar and people: Jagga Reddy",
+    "summary": "He alleged that the BJP had converted Hindu faith into a political instrument and had come to power three times by exploiting religious sentiments",
+    "link": "https://www.thehindu.com/news/national/telangana/insulting-rahul-gandhi-tantamounts-to-insulting-ambedkar-and-people-jagga-reddy/article71858800.ece",
+    "time": "2026-12-26T20:03:25+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "J.P. Nadda visits Kalighat temple ahead of Bengal BJP executive meet",
-    "summary": "Accompanied by Chief Minister Suvendu Adhikari, J.P. Nadda visited the shrine in south Kolkata",
-    "link": "https://www.thehindu.com/news/national/west-bengal/jp-nadda-visits-kalighat-temple-ahead-of-bengal-bjp-executive-meet/article71858573.ece",
-    "time": "2026-12-26T12:39:03+05:30",
+    "headline": "Security officer part of Zimbabwean delegation found dead at Hyderabad hotel",
+    "summary": "The deceased, identified as Luckmore, a resident of Harare, had arrived in Hyderabad on December 23 along with the delegation",
+    "link": "https://www.thehindu.com/news/national/telangana/zimbabwean-security-officer-part-of-mps-delegation-found-dead-at-hyderabad-hotel/article71858751.ece",
+    "time": "2026-12-26T20:01:20+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
+    "summary": "President Trump's tariffs and war with Iran have pushed up inflation as well as fertilizer and diesel prices. Many farmers want the new Congress to reign in some of Trump's authority on farm policy.",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+    "time": "2026-12-26T07:38:14-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "How one family went from auto shop owners to environmental campaigners",
+    "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+    "time": "2026-12-26T05:00:00-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Faith leaders warn AI personhood would harm society",
     "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
@@ -347,28 +361,35 @@
     "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry",
     "time": "2026-12-25T05:00:00-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Philadelphia restaurant serves up traditional Pennsylvania Dutch dishes",
-    "summary": "Restaurants offering regional dining are digging into local history to serve up meals with hyper-local roots. Reporter Justin Kramon visits one of these restaurants in Philadelphia that offers unique dishes highlighting…",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087996/philadelphia-restaurant-serves-up-traditional-pennsylvania-dutch-dishes",
-    "time": "2026-12-25T04:47:07-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "David Sedaris reads from 'Santaland Diaries'",
-    "summary": "Writer and humorist David Sedaris once worked as a Macy's department store elf. Sedaris reads from his \"Santaland Diaries,\" a Morning Edition tradition.",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6070863/david-sedaris-reads-from-santaland-diaries",
-    "time": "2026-12-25T04:47:02-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
+    "headline": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+    "time": "2026-12-26T13:50:26+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
+    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-    "time": "2026-12-26T07:32:20+00:00",
+    "time": "2026-12-26T13:05:14+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "At least 14 elderly people killed in retirement home fire in Brazil",
+    "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+    "time": "2026-12-26T12:10:29+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+    "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+    "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+    "time": "2026-12-26T08:34:20+00:00",
     "source": "BBC News"
    },
    {
@@ -379,31 +400,10 @@
     "source": "BBC News"
    },
    {
-    "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
-    "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
-    "time": "2026-12-26T05:23:39+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Japan's defence minister admits communication failures in soldier's death",
+    "headline": "Japan's defence minister admits failures over soldier's death",
     "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
     "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
     "time": "2026-12-26T05:10:00+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Rescuers search for survivors after deadly Ecuador landslides",
-    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
-    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
-    "time": "2026-12-26T03:50:18+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
-    "time": "2026-12-26T02:46:24+00:00",
     "source": "BBC News"
    }
   ]
