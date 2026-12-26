@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T21:26:35.217046+00:00",
+ "updatedAt": "2026-12-26T01:30:19.462296+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,21 +8,21 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 35.2,
-    "feels": 26.0,
-    "hum": 67,
-    "wind": 10.6,
+    "t": 32.9,
+    "feels": 22.6,
+    "hum": 70,
+    "wind": 12.8,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-25",
      "hi": 61.3,
-     "lo": 32.1,
+     "lo": 32.3,
      "code": 63,
      "rain": 100,
      "rainMm": 24.5,
-     "gustMph": 33.3
+     "gustMph": 34.2
     },
     {
      "date": "2026-12-26",
@@ -35,30 +35,30 @@
     },
     {
      "date": "2026-12-27",
-     "hi": 45.7,
+     "hi": 47.2,
      "lo": 32.7,
-     "code": 51,
+     "code": 3,
      "rain": 34,
-     "rainMm": 0.1,
-     "gustMph": 19.2
+     "rainMm": 0.0,
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-28",
-     "hi": 50.3,
-     "lo": 45.7,
+     "hi": 49.7,
+     "lo": 45.0,
      "code": 81,
      "rain": 98,
-     "rainMm": 33.9,
-     "gustMph": 63.5
+     "rainMm": 42.1,
+     "gustMph": 57.0
     },
     {
      "date": "2026-12-29",
-     "hi": 45.7,
-     "lo": 37.8,
-     "code": 55,
+     "hi": 48.6,
+     "lo": 37.2,
+     "code": 51,
      "rain": 62,
-     "rainMm": 3.2,
-     "gustMph": 24.8
+     "rainMm": 1.5,
+     "gustMph": 22.1
     }
    ],
    "alert": "Fri: rain expected, about 24 mm"
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 19.9,
-    "feels": 21.1,
-    "hum": 77,
-    "wind": 3.0,
+    "t": 18.3,
+    "feels": 19.7,
+    "hum": 88,
+    "wind": 3.5,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-26",
-     "hi": 27.8,
+     "hi": 28.1,
      "lo": 18.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.5
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-27",
-     "hi": 27.1,
+     "hi": 27.3,
      "lo": 19.5,
      "code": 3,
-     "rain": 4,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 19.9
+     "gustMph": 22.4
     },
     {
      "date": "2026-12-28",
-     "hi": 28.2,
-     "lo": 18.4,
-     "code": 1,
+     "hi": 28.3,
+     "lo": 18.5,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 17.4
     },
     {
      "date": "2026-12-29",
-     "hi": 30.2,
-     "lo": 19.4,
+     "hi": 30.1,
+     "lo": 19.7,
      "code": 1,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 18.3
     },
     {
      "date": "2026-12-30",
-     "hi": 30.2,
-     "lo": 21.3,
+     "hi": 30.1,
+     "lo": 21.0,
      "code": 3,
-     "rain": 8,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.9
+     "gustMph": 17.2
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 20.7,
-    "feels": 23.1,
-    "hum": 87,
-    "wind": 3.1,
-    "code": 0
+    "t": 21.0,
+    "feels": 23.3,
+    "hum": 89,
+    "wind": 4.5,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-26",
-     "hi": 29.5,
-     "lo": 19.9,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 18.8
-    },
-    {
-     "date": "2026-12-27",
      "hi": 29.8,
      "lo": 20.5,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 19.9
+    },
+    {
+     "date": "2026-12-27",
+     "hi": 29.5,
+     "lo": 20.3,
+     "code": 51,
+     "rain": 0,
+     "rainMm": 0.1,
+     "gustMph": 20.6
     },
     {
      "date": "2026-12-28",
-     "hi": 29.7,
-     "lo": 20.4,
+     "hi": 30.2,
+     "lo": 20.2,
      "code": 3,
-     "rain": 2,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 13.0
+     "gustMph": 15.0
     },
     {
      "date": "2026-12-29",
-     "hi": 31.1,
-     "lo": 22.9,
-     "code": 51,
-     "rain": 62,
-     "rainMm": 1.8,
-     "gustMph": 16.1
+     "hi": 30.9,
+     "lo": 23.3,
+     "code": 53,
+     "rain": 63,
+     "rainMm": 2.4,
+     "gustMph": 18.8
     },
     {
      "date": "2026-12-30",
-     "hi": 31.5,
-     "lo": 22.9,
+     "hi": 31.6,
+     "lo": 22.7,
      "code": 51,
-     "rain": 26,
-     "rainMm": 1.5,
-     "gustMph": 15.2
+     "rain": 16,
+     "rainMm": 0.6,
+     "gustMph": 16.1
     }
    ],
    "alert": null
@@ -233,17 +233,17 @@
   ],
   "telangana": [
    {
+    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+    "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital…",
+    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+    "time": "2026-12-26T06:10:44+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Centre approves 2 lakh houses for Telangana, State seeks another 9.42 lakh",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/telangana/centre-approves-2-lakh-houses-for-telangana-state-seeks-another-942-lakh/article71857185.ece",
     "time": "2026-12-25T22:25:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
-    "time": "2026-12-25T22:16:50+05:30",
     "source": "The Hindu"
    },
    {
@@ -277,10 +277,31 @@
   ],
   "india": [
    {
+    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
+    "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital…",
+    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
+    "time": "2026-12-26T06:10:44+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Congress takes organisation beyond block level in Haryana for the first time",
+    "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
+    "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
+    "time": "2026-12-26T05:41:02+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "India, Nepal committed to taking ties to new heights: Modi",
     "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
     "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
     "time": "2026-12-26T02:16:47+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+    "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
+    "time": "2026-12-26T01:21:22+05:30",
     "source": "The Hindu"
    },
    {
@@ -296,30 +317,16 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
     "time": "2026-12-26T00:52:16+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "511 new buses of Rajasthan Roadways flagged off in Jaipur",
-    "summary": "The Chief Minister said the AC sleeper buses, introduced for the first time, would make long-distance journey more comfortable",
-    "link": "https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece",
-    "time": "2026-12-26T00:50:12+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "AP DSC-2026 exams to be held at 103 centres in five States from December 26",
-    "summary": "Nearly 98,000 candidates have submited 1.24 lakh applications for 2,721 posts; candidates can download hall tickets from the official website, https://tet2dsc.apcfss.in",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece",
-    "time": "2026-12-26T00:50:04+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours",
-    "summary": "Vaikuntam Queue Complexes and Narayanadri Sheds remain full, darshan queue line stretches nearly 5 km; TTD suspends VIP break darshan from December 27 to 29; Alipiri security point-cum-checkpost closed for two hours",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece",
-    "time": "2026-12-26T00:47:03+05:30",
-    "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Faith leaders warn AI personhood would harm society",
+    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+    "time": "2026-12-25T17:23:20-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
     "summary": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
@@ -354,28 +361,21 @@
     "link": "https://www.npr.org/2026/12/25/nx-s1-6070863/david-sedaris-reads-from-santaland-diaries",
     "time": "2026-12-25T04:47:02-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "How to create a new holiday tradition",
-    "summary": "Holidays are typically marked with traditions. But how do we create new holiday rituals?",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6079960/how-to-create-a-new-holiday-tradition",
-    "time": "2026-12-25T04:46:46-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+    "time": "2026-12-26T01:15:47+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
     "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
     "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
     "time": "2026-12-25T21:15:05+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-    "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-    "time": "2026-12-25T21:14:34+00:00",
     "source": "BBC News"
    },
    {
