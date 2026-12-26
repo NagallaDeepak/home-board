@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T01:30:19.462296+00:00",
+ "updatedAt": "2026-12-26T07:45:34.939521+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,25 +8,16 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.9,
-    "feels": 22.6,
-    "hum": 70,
-    "wind": 12.8,
+    "t": 32.3,
+    "feels": 23.7,
+    "hum": 71,
+    "wind": 8.9,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-25",
-     "hi": 61.3,
-     "lo": 32.3,
-     "code": 63,
-     "rain": 100,
-     "rainMm": 24.5,
-     "gustMph": 34.2
-    },
-    {
      "date": "2026-12-26",
-     "hi": 42.2,
+     "hi": 42.7,
      "lo": 32.1,
      "code": 3,
      "rain": 4,
@@ -35,33 +26,42 @@
     },
     {
      "date": "2026-12-27",
-     "hi": 47.2,
-     "lo": 32.7,
+     "hi": 47.3,
+     "lo": 32.9,
      "code": 3,
-     "rain": 34,
+     "rain": 18,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 19.5
     },
     {
      "date": "2026-12-28",
-     "hi": 49.7,
-     "lo": 45.0,
+     "hi": 49.6,
+     "lo": 44.8,
      "code": 81,
-     "rain": 98,
-     "rainMm": 42.1,
+     "rain": 99,
+     "rainMm": 45.2,
      "gustMph": 57.0
     },
     {
      "date": "2026-12-29",
-     "hi": 48.6,
-     "lo": 37.2,
-     "code": 51,
-     "rain": 62,
-     "rainMm": 1.5,
-     "gustMph": 22.1
+     "hi": 49.3,
+     "lo": 39.3,
+     "code": 63,
+     "rain": 86,
+     "rainMm": 10.6,
+     "gustMph": 25.9
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 41.4,
+     "lo": 35.6,
+     "code": 71,
+     "rain": 8,
+     "rainMm": 0.6,
+     "gustMph": 31.3
     }
    ],
-   "alert": "Fri: rain expected, about 24 mm"
+   "alert": "Mon: wind gusts up to 57 mph · Mon: rain expected, about 45 mm"
   },
   {
    "id": "hyderabad",
@@ -69,11 +69,11 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 18.3,
-    "feels": 19.7,
-    "hum": 88,
-    "wind": 3.5,
-    "code": 3
+    "t": 28.0,
+    "feels": 27.1,
+    "hum": 31,
+    "wind": 7.2,
+    "code": 2
    },
    "days": [
     {
@@ -90,7 +90,7 @@
      "hi": 27.3,
      "lo": 19.5,
      "code": 3,
-     "rain": 2,
+     "rain": 4,
      "rainMm": 0.0,
      "gustMph": 22.4
     },
@@ -108,7 +108,7 @@
      "hi": 30.1,
      "lo": 19.7,
      "code": 1,
-     "rain": 2,
+     "rain": 6,
      "rainMm": 0.0,
      "gustMph": 18.3
     },
@@ -117,7 +117,7 @@
      "hi": 30.1,
      "lo": 21.0,
      "code": 3,
-     "rain": 0,
+     "rain": 4,
      "rainMm": 0.0,
      "gustMph": 17.2
     }
@@ -130,11 +130,11 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.0,
-    "feels": 23.3,
-    "hum": 89,
-    "wind": 4.5,
-    "code": 1
+    "t": 29.6,
+    "feels": 30.7,
+    "hum": 42,
+    "wind": 6.8,
+    "code": 0
    },
    "days": [
     {
@@ -160,7 +160,7 @@
      "hi": 30.2,
      "lo": 20.2,
      "code": 3,
-     "rain": 6,
+     "rain": 14,
      "rainMm": 0.0,
      "gustMph": 15.0
     },
@@ -169,7 +169,7 @@
      "hi": 30.9,
      "lo": 23.3,
      "code": 53,
-     "rain": 63,
+     "rain": 73,
      "rainMm": 2.4,
      "gustMph": 18.8
     },
@@ -178,7 +178,7 @@
      "hi": 31.6,
      "lo": 22.7,
      "code": 51,
-     "rain": 16,
+     "rain": 25,
      "rainMm": 0.6,
      "gustMph": 16.1
     }
@@ -188,6 +188,13 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Coastal communities turn guardians of olive ridley nests in Andhra Pradesh",
+    "summary": "A conservation programme that began in 2008 in Nellore district with the support of the local communities has since expanded across nearly 600 km from Sullurpeta to Srikakulam. The initiative, which now has 243 members…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/coastal-communities-turn-guardians-of-olive-ridley-nests-in-andhra-pradesh/article71855866.ece",
+    "time": "2026-12-26T08:02:54+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
     "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based…",
@@ -221,13 +228,6 @@
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/new-bypass-road-is-need-of-the-hour-for-parvatipuram-jsp/article71855537.ece",
     "time": "2026-12-25T21:52:41+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Stern action demanded for grabbing Dalit lands in Vizianagaram district",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/stern-action-demanded-for-grabbing-dalit-lands-in-vizianagaram-district/article71855566.ece",
-    "time": "2026-12-25T21:44:56+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,45 +277,45 @@
   ],
   "india": [
    {
-    "headline": "NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy",
-    "summary": "Irrigation Minister Uttam Kumar Reddy expressed satisfaction over the Centre’s approval for its expansion into a six-lane, access-controlled highway of the 226.30-km stretch of National Highway-65 at a total capital…",
-    "link": "https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece",
-    "time": "2026-12-26T06:10:44+05:30",
+    "headline": "President Murmu confers Pradhan Mantri Rashtriya Bal Puraskar on 22 children",
+    "summary": "The Pradhan Mantri Rashtriya Bal Puraskar is India’s annual national award for children in bravery, art and culture, environment, science and tech, social service, and sports",
+    "link": "https://www.thehindu.com/news/national/president-murmu-confers-pradhan-mantri-rashtriya-bal-puraskar-on-22-children/article71858595.ece",
+    "time": "2026-12-26T13:04:27+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Congress takes organisation beyond block level in Haryana for the first time",
-    "summary": "Explaining the new organisational arrangement, Rao Narender Singh told The Hindu that a “mandal” would comprise around 10 to 15 booths, with a “mandal” president appointed for each such unit",
-    "link": "https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece",
-    "time": "2026-12-26T05:41:02+05:30",
+    "headline": "Meghalaya mine blast: How many more before government wakes up, asks Rahul Gandhi",
+    "summary": "At least eight workers, all from Assam, were killed in the explosion at a coal mine in Meghalaya’s East Jaintia Hills district, while several other people are feared trapped",
+    "link": "https://www.thehindu.com/news/national/rahul-gandhi-slams-government-over-meghalaya-coal-mine-tragedy-and-calls-for-accountability/article71858490.ece",
+    "time": "2026-12-26T13:02:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "India, Nepal committed to taking ties to new heights: Modi",
-    "summary": "The Prime Minister holds a phone conversation with his Nepalese counterpart Balendra Shah",
-    "link": "https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
-    "time": "2026-12-26T02:16:47+05:30",
+    "headline": "Racing horses, galloping migration | From Jodhpur to Japan",
+    "summary": "Hundreds of young men from Jodhpur and its surrounding villages in Rajasthan are turning horse-training into a global economic opportunity and a passport to a better life. Pop-up communities of these legendary…",
+    "link": "https://www.thehindu.com/news/national/racing-horses-galloping-migration-from-jodhpur-to-japan/article71857220.ece",
+    "time": "2026-12-26T13:01:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
-    "summary": "The Mirwaiz referred to the recent Parliament figures that reflected a sharp decline of 33.5% in Muslim student enrolment in higher educational institutions across Jammu and Kashmir between 2019–20 and 2023–24",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece",
-    "time": "2026-12-26T01:21:22+05:30",
+    "headline": "Chandigarh Municipal poll results: BJP wins 12 wards, Congress bags eight; AAP wins one",
+    "summary": "AAP nominee Satnam Kaur won Ward 30, triumphing over BJP’s Minakshi Thakur; Independent candidate Karam Singh won Ward 14, defeating Congress nominee Kuldeep Singh.",
+    "link": "https://www.thehindu.com/news/national/chandigarh/chandigarh-municipal-corporation-poll-results-final-on-december-26-2026/article71858452.ece",
+    "time": "2026-12-26T12:56:17+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-    "summary": "The former Chief Minister criticised the Centre over what she described as the \"sacrifice\" of Jammu and Kashmir's horticulture sector for geopolitical gains",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
-    "time": "2026-12-26T01:02:15+05:30",
+    "headline": "Four Coimbatore youth drown in Bhavani river near Keralam’s Attappadi",
+    "summary": "They were among a group of eight people bathing in the river. One of them was reportedly caught in a whirlpool, and three others, who tried to save him, also drowned.",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/four-coimbatore-youth-drown-in-bhavani-river-near-keralams-attappadi/article71858564.ece",
+    "time": "2026-12-26T12:53:44+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-    "summary": "With a combined capacity of 4 MW/16 MWh, these projects aim to demonstrate practical applications of battery energy storage in improving distribution network efficiency, supporting peak demand and replacing diesel-based…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece",
-    "time": "2026-12-26T00:52:16+05:30",
+    "headline": "J.P. Nadda visits Kalighat temple ahead of Bengal BJP executive meet",
+    "summary": "Accompanied by Chief Minister Suvendu Adhikari, J.P. Nadda visited the shrine in south Kolkata",
+    "link": "https://www.thehindu.com/news/national/west-bengal/jp-nadda-visits-kalighat-temple-ahead-of-bengal-bjp-executive-meet/article71858573.ece",
+    "time": "2026-12-26T12:39:03+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-    "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+    "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
+    "summary": "One person was killed and 13 others injured in a strike that damaged a residential building and an educational institution, officials say.",
     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
-    "time": "2026-12-26T01:15:47+00:00",
+    "time": "2026-12-26T07:32:20+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-    "time": "2026-12-25T21:15:05+00:00",
+    "headline": "Al Jazeera network banned from operating in Pakistan",
+    "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+    "link": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo",
+    "time": "2026-12-26T07:05:51+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-    "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko",
-    "time": "2026-12-25T19:26:38+00:00",
+    "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
+    "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+    "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+    "time": "2026-12-26T05:23:39+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-    "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-    "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
-    "time": "2026-12-25T16:09:00+00:00",
+    "headline": "Japan's defence minister admits communication failures in soldier's death",
+    "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+    "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo",
+    "time": "2026-12-26T05:10:00+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-    "time": "2026-12-25T14:55:53+00:00",
+    "headline": "Rescuers search for survivors after deadly Ecuador landslides",
+    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+    "link": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo",
+    "time": "2026-12-26T03:50:18+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "China warns of global economic chaos over US chip law",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
-    "time": "2026-12-25T14:01:20+00:00",
+    "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
+    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+    "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
+    "time": "2026-12-26T02:46:24+00:00",
     "source": "BBC News"
    }
   ]
