@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:28:24.697435+00:00",
+ "updatedAt": "2026-12-27T20:55:25.710179+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 43.6,
-    "feels": 38.8,
-    "hum": 65,
-    "wind": 2.4,
+    "t": 45.5,
+    "feels": 40.9,
+    "hum": 59,
+    "wind": 1.7,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-27",
-     "hi": 46.3,
+     "hi": 48.8,
      "lo": 32.1,
      "code": 3,
-     "rain": 3,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 17.4
     },
     {
      "date": "2026-12-28",
-     "hi": 50.8,
-     "lo": 37.6,
+     "hi": 50.7,
+     "lo": 38.2,
      "code": 65,
      "rain": 100,
-     "rainMm": 61.53,
-     "gustMph": 59.5
+     "rainMm": 78.47,
+     "gustMph": 64.6
     },
     {
      "date": "2026-12-29",
-     "hi": 50.7,
-     "lo": 38.2,
-     "code": 55,
-     "rain": 100,
-     "rainMm": 2.53,
-     "gustMph": 35.8
+     "hi": 51.2,
+     "lo": 41.3,
+     "code": 61,
+     "rain": 95,
+     "rainMm": 3.83,
+     "gustMph": 32.9
     },
     {
      "date": "2026-12-30",
      "hi": 41.3,
-     "lo": 33.6,
-     "code": 51,
+     "lo": 32.3,
+     "code": 71,
      "rain": 3,
-     "rainMm": 0.1,
-     "gustMph": 25.9
+     "rainMm": 0.2,
+     "gustMph": 26.6
     },
     {
      "date": "2026-12-31",
-     "hi": 42.9,
-     "lo": 32.0,
+     "hi": 41.7,
+     "lo": 31.8,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 27.3
+     "gustMph": 31.3
     }
    ],
-   "alert": "Mon: wind gusts up to 60 mph · Mon: heavy rain, about 62 mm"
+   "alert": "Mon: wind gusts up to 65 mph · Mon: heavy rain, about 78 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.3,
-    "feels": 22.5,
-    "hum": 59,
-    "wind": 4.4,
-    "code": 2
+    "t": 21.2,
+    "feels": 21.6,
+    "hum": 66,
+    "wind": 4.9,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-27",
-     "hi": 24.7,
-     "lo": 20.0,
-     "code": 3,
-     "rain": 16,
-     "rainMm": 0.0,
-     "gustMph": 19.9
-    },
-    {
      "date": "2026-12-28",
      "hi": 28.2,
-     "lo": 18.6,
-     "code": 2,
+     "lo": 18.9,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-29",
-     "hi": 29.6,
-     "lo": 19.4,
-     "code": 1,
+     "hi": 29.2,
+     "lo": 19.5,
+     "code": 0,
      "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-30",
-     "hi": 29.0,
-     "lo": 21.2,
-     "code": 51,
+     "hi": 29.1,
+     "lo": 20.9,
+     "code": 3,
      "rain": 10,
-     "rainMm": 0.2,
-     "gustMph": 16.3
+     "rainMm": 0.0,
+     "gustMph": 17.0
     },
     {
      "date": "2026-12-31",
      "hi": 30.5,
-     "lo": 20.8,
-     "code": 1,
+     "lo": 20.9,
+     "code": 0,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 16.3
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 29.5,
+     "lo": 20.3,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.3,
-    "feels": 25.6,
-    "hum": 68,
-    "wind": 6.9,
-    "code": 2
+    "t": 22.2,
+    "feels": 24.1,
+    "hum": 78,
+    "wind": 4.5,
+    "code": 3
    },
    "days": [
     {
-     "date": "2026-12-27",
-     "hi": 29.9,
-     "lo": 20.7,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 21.0
-    },
-    {
      "date": "2026-12-28",
-     "hi": 31.3,
-     "lo": 20.7,
+     "hi": 31.1,
+     "lo": 21.4,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 16.6
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-29",
-     "hi": 30.8,
-     "lo": 22.8,
+     "hi": 31.1,
+     "lo": 22.5,
      "code": 53,
      "rain": 71,
-     "rainMm": 2.5,
-     "gustMph": 19.0
+     "rainMm": 3.2,
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-30",
-     "hi": 31.5,
-     "lo": 22.9,
+     "hi": 31.3,
+     "lo": 22.5,
      "code": 51,
      "rain": 12,
-     "rainMm": 0.3,
-     "gustMph": 18.3
+     "rainMm": 0.5,
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-31",
-     "hi": 31.6,
+     "hi": 31.2,
      "lo": 22.4,
      "code": 3,
      "rain": 16,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 15.4
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 31.3,
+     "lo": 22.0,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.6
     }
    ],
    "alert": null
@@ -188,6 +188,20 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/science-unites-a-divided-world-says-padma-shri-awardee-thalappil-pradeep/article71862598.ece",
+    "time": "2026-12-27T23:31:04+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+    "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+    "time": "2026-12-27T21:44:38+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Pilgrims satisfied by Vaikunta Ekadasi arrangements, claims Endowments Minister Anam Ramanarayana Reddy",
     "summary": "He accuses the YSRCP of trying to derive political mileage on sensitive issues involving people’s sentiments",
@@ -215,23 +229,30 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/high-level-panel-working-to-resolve-electricity-employees-issues-minister/article71861852.ece",
     "time": "2026-12-27T20:43:41+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Bangarupalyam police arrest four in highway robbery case",
-    "summary": "Police recover ₹2.03 lakh in cash, silver ornaments, a car and other stolen items worth ₹6.10 lakh from the accused",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bangarupalyam-police-arrest-four-in-highway-robbery-case/article71862236.ece",
-    "time": "2026-12-27T20:34:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "DCA drive exposes violations in blood centres",
-    "summary": "Many facilities are found to be running without approved medical officers and technical staff, say officials",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/dca-drive-exposes-violations-in-blood-centres/article71862103.ece",
-    "time": "2026-12-27T20:31:49+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Medipally aims to become Telangana’s first drug-free village",
+    "summary": "Nearly 500 villagers take anti-drug pledge at programme attended by Telangana High Court judge and EAGLE Force Director",
+    "link": "https://www.thehindu.com/news/national/telangana/medipally-aims-to-become-telanganas-first-drug-free-village/article71862742.ece",
+    "time": "2026-12-27T22:13:17+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Newborn dumped in drain in Karimnagar, dies en route to Warangal MGM Hospital",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/newborn-dumped-in-drain-in-karimnagar-dies-en-route-to-warangal-mgm-hospital/article71862751.ece",
+    "time": "2026-12-27T22:08:05+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "7 preferred paddy varieties fetch farmers ₹3,183 crore additional income: Tummala",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
+    "time": "2026-12-27T22:05:43+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Revanth targeting KTR’s wife in oocyte case out of political jealousy: BRS MLC",
     "summary": "",
@@ -252,70 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/cybercrime-cases-rise-47-and-ndps-cases-increase-39-drug-seizures-show-a-shift-in-the-quantities-of-substances-recovered-while-road-accident-deaths-fall-16/article71861511.ece",
     "time": "2026-12-27T20:44:45+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-    "time": "2026-12-27T20:42:41+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana records 10.7% growth, outpaces national average in 2026",
-    "summary": "Year-ender: State’s per capita income rises to ₹4.19 lakh",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-records-107-growth-outpaces-national-average-in-2026/article71862308.ece",
-    "time": "2026-12-27T20:42:04+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Medical student arrested over AI-based morphing of women’s images",
-    "summary": "Police seize laptop, tablet and mobile phone, say photographs of female students were stored in concealed folders and cloud storage",
-    "link": "https://www.thehindu.com/news/national/telangana/kamineni-medical-student-arrested-over-alleged-ai-based-morphing-of-womens-images/article71861530.ece",
-    "time": "2026-12-27T20:35:55+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-    "summary": "As many as 63 private bank accounts used to route funds, he says and demands action against District Health Officer Siddu Patil, two others",
-    "link": "https://www.thehindu.com/news/national/karnataka/jds-leader-sees-over-12-crore-funds-diversion-in-health-department-in-kalaburagi/article71862551.ece",
-    "time": "2026-12-27T21:46:58+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
-    "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
-    "time": "2026-12-27T21:44:38+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Cancelled train tickets and a last minute car journey that proved fatal",
-    "summary": "A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims",
-    "link": "https://www.thehindu.com/news/national/karnataka/cancelled-train-tickets-and-a-last-minute-car-journey-that-proved-fatal/article71862541.ece",
-    "time": "2026-12-27T21:39:56+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Cyber crime-related financial losses decline by 11.40% in Karimnagar Commissionerate limits in 2026",
+    "headline": "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/cyber-crime-related-financial-losses-decline-by-1140-in-karimnagar-commissionerate-limits-in-2026/article71862639.ece",
-    "time": "2026-12-27T21:39:52+05:30",
+    "link": "https://www.thehindu.com/news/national/kerala/police-child-protection-unit-told-to-step-up-vigil-against-children-seeking-alms-in-kozhikode/article71862303.ece",
+    "time": "2026-12-28T01:42:31+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "10 killed after Tirupati pilgrims’ SUV crashes into divider on Bengaluru–Mysuru highway",
-    "summary": "Eight-year-old Parikshit is now the sole survivor and continues to battle for his life",
-    "link": "https://www.thehindu.com/news/national/karnataka/nine-killed-as-car-with-two-families-returning-from-tirupati-crashes-on-bengalurumysuru-highway/article71861260.ece",
-    "time": "2026-12-27T21:37:15+05:30",
+    "headline": "Worsening traffic woes revive demand for four-lane road linking NH Bypass with Infopark",
+    "summary": "RACO to organise an agitation in coordination with landowners and others to apprise the agencies concerned of the need to take the two east-west road projects forward; ₹412-crore project cost likely to be revised",
+    "link": "https://www.thehindu.com/news/national/kerala/demand-for-four-lane-road-linking-nh-66-bypass-with-infopark-in-kochi-gathers-momentum/article71862367.ece",
+    "time": "2026-12-28T01:39:43+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Autorickshaw, taxi fares set to go up in Keralam",
-    "summary": "Committee headed by former DGP K. Padmakumar submits report to Transport Minister. Minimum fare for autos will rise from ₹30 to ₹40 for the first 1.5 kilometres. Last fare revision was on May 1, 2022",
-    "link": "https://www.thehindu.com/news/national/kerala/autorickshaw-taxi-fares-to-go-up-in-keralam-from-january-1/article71862547.ece",
-    "time": "2026-12-27T21:37:14+05:30",
+    "headline": "K. Jayakumar, a devotee until the last breath and a lyricist of soul-stirring melodies",
+    "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned…",
+    "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
+    "time": "2026-12-28T01:32:11+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "TDB president K. Jayakumar dies following collapse at Sabarimala",
+    "summary": "He complained of physical discomfort and fainted near Appachimedu while walking down the hill to Pampa after chairing a review meeting on the preparations for Makaravilakku",
+    "link": "https://www.thehindu.com/news/national/kerala/tdb-president-k-jayakumar-dies-update-collapsing-at-sabarimala-hills/article71862695.ece",
+    "time": "2026-12-28T01:00:46+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "K. Jayakumar wore many hats with elan",
+    "summary": "Jayakumar was familiar to the people of Keralam not just as a senior bureaucrat, but also as a gifted writer, lyricist and artist and an able institution builder",
+    "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-wore-many-hats-with-elan/article71862924.ece",
+    "time": "2026-12-28T00:23:16+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Girl dies after falling into uncovered well in Kasaragod",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/kerala/girl-dies-after-falling-into-uncovered-well-in-kasaragod/article71861899.ece",
+    "time": "2026-12-28T00:19:35+05:30",
     "source": "The Hindu"
    }
   ],
@@ -329,7 +329,7 @@
    },
    {
     "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
-    "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "summary": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
     "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
     "time": "2026-12-26T18:30:51-05:00",
     "source": "NPR"
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
+    "headline": "Serbia's student-led movement declares victory in presidential election",
+    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+    "time": "2026-12-27T20:52:19+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
+    "time": "2026-12-27T19:07:14+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
     "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-    "time": "2026-12-27T16:00:48+00:00",
+    "time": "2026-12-27T18:18:37+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-    "time": "2026-12-27T15:37:15+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
-    "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-    "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-    "time": "2026-12-27T13:34:38+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+    "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-    "time": "2026-12-27T12:53:59+00:00",
+    "time": "2026-12-27T17:51:10+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-    "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-    "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
-    "time": "2026-12-27T12:01:12+00:00",
+    "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+    "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+    "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
+    "time": "2026-12-27T16:40:24+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Beirut flights to resume after street protests stopped air travel",
-    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-    "time": "2026-12-27T09:18:03+00:00",
+    "headline": "Historic Paris BHV department store closes after 170 years",
+    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
+    "time": "2026-12-27T16:09:39+00:00",
     "source": "BBC News"
    }
   ]
