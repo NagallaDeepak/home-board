@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T22:56:17.866176+00:00",
+ "updatedAt": "2026-12-27T02:19:45.372470+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,10 +8,10 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 38.0,
-    "feels": 29.9,
-    "hum": 63,
-    "wind": 8.3,
+    "t": 36.7,
+    "feels": 29.8,
+    "hum": 67,
+    "wind": 5.4,
     "code": 3
    },
    "days": [
@@ -20,48 +20,48 @@
      "hi": 44.4,
      "lo": 32.0,
      "code": 3,
-     "rain": 2,
+     "rain": 1,
      "rainMm": 0.0,
      "gustMph": 29.3
     },
     {
      "date": "2026-12-27",
-     "hi": 48.2,
-     "lo": 32.3,
+     "hi": 48.0,
+     "lo": 32.7,
      "code": 3,
      "rain": 5,
      "rainMm": 0.0,
-     "gustMph": 14.1
+     "gustMph": 14.5
     },
     {
      "date": "2026-12-28",
-     "hi": 49.7,
-     "lo": 41.5,
-     "code": 81,
+     "hi": 52.2,
+     "lo": 42.8,
+     "code": 80,
      "rain": 100,
-     "rainMm": 56.18,
-     "gustMph": 57.9
+     "rainMm": 55.15,
+     "gustMph": 59.6
     },
     {
      "date": "2026-12-29",
-     "hi": 48.7,
+     "hi": 49.5,
      "lo": 39.1,
-     "code": 80,
+     "code": 55,
      "rain": 99,
-     "rainMm": 5.8,
-     "gustMph": 25.3
+     "rainMm": 3.8,
+     "gustMph": 23.9
     },
     {
      "date": "2026-12-30",
-     "hi": 40.6,
-     "lo": 34.1,
-     "code": 71,
+     "hi": 40.2,
+     "lo": 32.9,
+     "code": 51,
      "rain": 6,
-     "rainMm": 0.5,
-     "gustMph": 25.9
+     "rainMm": 0.2,
+     "gustMph": 25.5
     }
    ],
-   "alert": "Mon: wind gusts up to 58 mph · Mon: heavy rain, about 56 mm"
+   "alert": "Mon: wind gusts up to 60 mph · Mon: heavy rain, about 55 mm"
   },
   {
    "id": "hyderabad",
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 20.9,
-    "feels": 21.6,
-    "hum": 74,
-    "wind": 5.7,
+    "t": 20.4,
+    "feels": 21.8,
+    "hum": 84,
+    "wind": 5.8,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-27",
-     "hi": 24.8,
-     "lo": 20.0,
-     "code": 51,
-     "rain": 9,
-     "rainMm": 0.3,
-     "gustMph": 17.0
+     "hi": 24.3,
+     "lo": 20.3,
+     "code": 3,
+     "rain": 14,
+     "rainMm": 0.0,
+     "gustMph": 17.7
     },
     {
      "date": "2026-12-28",
      "hi": 28.2,
-     "lo": 18.0,
-     "code": 1,
+     "lo": 18.2,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-29",
-     "hi": 29.7,
+     "hi": 29.6,
      "lo": 19.2,
      "code": 0,
-     "rain": 4,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-30",
-     "hi": 29.7,
-     "lo": 21.6,
-     "code": 3,
-     "rain": 13,
-     "rainMm": 0.0,
-     "gustMph": 15.9
+     "hi": 29.2,
+     "lo": 21.9,
+     "code": 51,
+     "rain": 15,
+     "rainMm": 1.2,
+     "gustMph": 16.1
     },
     {
      "date": "2026-12-31",
-     "hi": 30.8,
-     "lo": 20.7,
-     "code": 2,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 16.8
+     "hi": 29.5,
+     "lo": 21.0,
+     "code": 51,
+     "rain": 2,
+     "rainMm": 0.3,
+     "gustMph": 14.5
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.1,
-    "feels": 23.5,
-    "hum": 89,
-    "wind": 4.8,
+    "t": 21.8,
+    "feels": 23.7,
+    "hum": 84,
+    "wind": 6.3,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-27",
-     "hi": 30.0,
-     "lo": 20.6,
+     "hi": 29.4,
+     "lo": 20.5,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.8
     },
     {
      "date": "2026-12-28",
-     "hi": 31.2,
-     "lo": 20.6,
+     "hi": 31.4,
+     "lo": 20.8,
      "code": 3,
-     "rain": 10,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 14.5
     },
     {
      "date": "2026-12-29",
-     "hi": 31.1,
-     "lo": 22.9,
-     "code": 53,
-     "rain": 73,
-     "rainMm": 1.6,
-     "gustMph": 17.0
+     "hi": 30.6,
+     "lo": 23.5,
+     "code": 51,
+     "rain": 79,
+     "rainMm": 1.5,
+     "gustMph": 20.4
     },
     {
      "date": "2026-12-30",
-     "hi": 31.6,
-     "lo": 22.5,
+     "hi": 31.4,
+     "lo": 23.0,
      "code": 51,
-     "rain": 18,
-     "rainMm": 0.5,
-     "gustMph": 17.7
+     "rain": 31,
+     "rainMm": 0.6,
+     "gustMph": 16.8
     },
     {
      "date": "2026-12-31",
-     "hi": 31.7,
-     "lo": 22.7,
-     "code": 1,
-     "rain": 12,
+     "hi": 31.5,
+     "lo": 22.4,
+     "code": 2,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 16.3
     }
    ],
    "alert": null
@@ -189,6 +189,13 @@
  "news": {
   "andhra": [
    {
+    "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+    "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+    "time": "2026-12-27T06:49:48+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
     "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
@@ -196,38 +203,31 @@
     "source": "The Hindu"
    },
    {
-    "headline": "Rare newspaper archives to go online by Ugadi",
-    "summary": "C. Raghavachari Media Academy signs MoU with Manasu Foundation to provide free access to digitised collection",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
-    "time": "2026-12-27T01:31:00+05:30",
+    "headline": "25 years of Vijayawada edition: Ensuring relevance in the era of reels",
+    "summary": "Unlike shorts or reels that often present one-sided narratives, The Hindu remains a go-to source for the youth preparing for competitive exams and citizens seeking credible and researched reporting",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-ensuring-relevance-in-the-era-of-reels/article71859006.ece",
+    "time": "2026-12-27T02:46:32+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "SRKREC team bags four awards at national Go-Kart Championship",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/srkrec-team-bags-four-awards-at-national-go-kart-championship/article71859850.ece",
-    "time": "2026-12-26T23:52:51+05:30",
+    "headline": "c: From a traditional learning centre to global education destination",
+    "summary": "Long cherished for its schools and colleges, Vijayawada is now a global education hub in the making, with a vibrant knowledge corridor rising across Guntur, Mangalagiri and Amaravati",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/c-from-a-traditional-learning-centre-to-global-education-destination/article71857432.ece",
+    "time": "2026-12-27T02:44:56+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Naidu asks officials to remain alert as pilgrim footfalls rise at major temples",
-    "summary": "Calling for continuous monitoring of darshan, accommodation, drinking water, sanitation and other facilities, the Chief Minister stresses the need to provide prompt darshan for ordinary devotees",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-rise-at-major-temples/article71859983.ece",
-    "time": "2026-12-26T23:40:29+05:30",
+    "headline": "25 years of Vijayawada edition: From trade hub to growth engine, Vijayawada reinvents itself time and again",
+    "summary": "Once known primarily as a bustling commercial and political nerve centre in the fertile Krishna Delta, Vijayawada has evolved into the vital urban anchor for Andhra Pradesh’s greenfield capital Amaravati",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-from-trade-hub-to-growth-engine-vijayawada-reinvents-itself-time-and-again/article71857400.ece",
+    "time": "2026-12-27T02:34:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "14-member gang arrested, 400 kg ganja seized in Polavaram district",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-district/article71859784.ece",
-    "time": "2026-12-26T23:36:56+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "‘Sanjeevani’ will help safeguard health of every citizen, asserts Andhra Pradesh Chief Minister Chandrababu Naidu",
-    "summary": "The scheme will be implemented across the State from January 23, 2027, says the Chief Minister; NDA government providing good governance by striking a balance between development and welfare, he says",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-will-help-safeguard-health-of-every-citizen-asserts-andhra-pradesh-chief-minister-chandrababu-naidu/article71859496.ece",
-    "time": "2026-12-26T21:55:08+05:30",
+    "headline": "25 years of Vijayawada edition: A newspaper, a city and generations of readers",
+    "summary": "From a family’s seven-decade association with the newspaper to its engagement with education and public life, readers and well-wishers reflect on The Hindu’s contribution to Andhra Pradesh’s journalistic landscape.",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-a-newspaper-a-city-and-generations-of-readers/article71857430.ece",
+    "time": "2026-12-27T02:31:03+05:30",
     "source": "The Hindu"
    }
   ],
@@ -277,6 +277,34 @@
   ],
   "india": [
    {
+    "headline": "Easy loans, endless debt for Odisha women",
+    "summary": "Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking,…",
+    "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece",
+    "time": "2026-12-27T07:39:10+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Shrinking scope: why hiring has slowed down on Tamil Nadu campuses",
+    "summary": "The campus hiring is under way across colleges and universities, but the number tells a story different from the hiring boom Tamil Nadu witnessed in the last two decades. Mass recruitment has more or less vanished as…",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/why-hiring-has-slowed-down-on-tamil-nadu-campuses/article71859995.ece",
+    "time": "2026-12-27T07:29:30+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Being pressured to give up ancestral village along southern coast, say Nicobar islanders",
+    "summary": "Chingenh village lies along the southern coast of the island, where the transhipment port component of the Union government’s Great Nicobar Island project is being planned",
+    "link": "https://www.thehindu.com/news/national/andaman-and-nicobar-islands/being-asked-to-give-up-ancestral-village-in-exchange-for-returning-to-others-nicobar-islanders/article71859665.ece",
+    "time": "2026-12-27T06:57:52+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+    "summary": "Injured shifted to Bhimadole and Eluru Government Hospitals, says police",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bus-carrying-51-students-from-telangana-overturns-in-aps-eluru-minor-injuries-reported/article71861210.ece",
+    "time": "2026-12-27T06:49:48+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "‘Sanjeevani’ to provide health cover to 5.3 crore people, says Minister Satya Kumar Yadav",
     "summary": "The Health Minister says that 930 health vehicles will offer 42 medical tests free of cost at the people’s doorstep; 2.45 lakh mothers to receive NTR Baby Kit annually",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanjeevani-to-provide-health-cover-to-53-crore-people-says-minister-satya-kumar-yadav/article71859231.ece",
@@ -284,42 +312,21 @@
     "source": "The Hindu"
    },
    {
-    "headline": "Man, daughter drown in Wayanad river",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/man-daughter-drown-in-wayanad-river/article71860105.ece",
-    "time": "2026-12-27T02:21:06+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Rare newspaper archives to go online by Ugadi",
-    "summary": "C. Raghavachari Media Academy signs MoU with Manasu Foundation to provide free access to digitised collection",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rare-newspaper-archives-to-go-online-by-ugadi/article71859786.ece",
-    "time": "2026-12-27T01:31:00+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Margi Madhu’s 60th birthday celebrated with day-long cultural extravaganza",
-    "summary": "Filmmaker Adoor Gopalakrishnan inaugurated the day-long celebrations named ‘Madhuparvam’",
-    "link": "https://www.thehindu.com/news/national/kerala/margi-madhus-60th-birthday-celebrated-with-day-long-cultural-extravaganza/article71859571.ece",
-    "time": "2026-12-27T01:24:10+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Several Rajasthan Govt. websites remain inoperative for third day amid ransomware threat",
-    "summary": "All relevant system logs are being shared with the Indian Computer Emergency Response Team (CERT-In) for a detailed technical analysis and implementation of necessary security measures",
-    "link": "https://www.thehindu.com/news/national/rajasthan/several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat/article71858535.ece",
-    "time": "2026-12-27T00:37:14+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "TVK’s new office-bearers list features deceased leader and an office-bearer from rival party",
-    "summary": "The party names former DMK MLA C. Shanmugam, who had passed away, and AMMK functionary R. Sundarraj as joint organisers. It issues revised list after other parties point out the errors",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tvks-new-office-bearers-list-features-deceased-leader-and-an-office-bearer-from-rival-party/article71859347.ece",
-    "time": "2026-12-27T00:36:19+05:30",
+    "headline": "25 years of Vijayawada edition: Ensuring relevance in the era of reels",
+    "summary": "Unlike shorts or reels that often present one-sided narratives, The Hindu remains a go-to source for the youth preparing for competitive exams and citizens seeking credible and researched reporting",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/25-years-of-vijayawada-edition-ensuring-relevance-in-the-era-of-reels/article71859006.ece",
+    "time": "2026-12-27T02:46:32+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "time": "2026-12-26T18:30:51-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "New documentary examines meaning of friendship and justice after wrongful conviction",
     "summary": "NPR's Juana Summers talks with Dawn Porter and Ransom Watkins about the new HBO documentary, When a Witness Recants , about how Watkins and two friends were exonerated after 36 years in prison.",
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
     "time": "2026-12-26T05:00:00-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Faith leaders warn AI personhood would harm society",
-    "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-    "time": "2026-12-25T17:23:20-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+    "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo",
+    "time": "2026-12-27T00:40:13+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
     "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-    "time": "2026-12-26T21:38:10+00:00",
+    "time": "2026-12-27T00:38:41+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-    "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
-    "time": "2026-12-26T20:45:16+00:00",
+    "headline": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo",
+    "time": "2026-12-27T00:03:03+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Watch: Landslide captured on CCTV in Indonesia",
-    "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-    "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo",
-    "time": "2026-12-26T20:33:37+00:00",
+    "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+    "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+    "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go",
+    "time": "2026-12-26T23:06:43+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo",
-    "time": "2026-12-26T19:03:59+00:00",
+    "headline": "Korean food is having a global moment - but is struggling at home",
+    "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+    "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o",
+    "time": "2026-12-26T23:05:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-    "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+    "headline": "Beirut suspends all flights as protests block roads again after Christmas pause",
+    "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
-    "time": "2026-12-26T18:27:47+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Why are tensions high between the US and Cuba right now?",
-    "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-    "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do",
-    "time": "2026-12-26T17:10:46+00:00",
+    "time": "2026-12-26T23:03:13+00:00",
     "source": "BBC News"
    }
   ]
