@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T00:38:51.542209+00:00",
+ "updatedAt": "2026-12-28T07:44:51.230593+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 38.4,
-    "feels": 33.5,
-    "hum": 79,
-    "wind": 2.7,
+    "t": 38.1,
+    "feels": 32.6,
+    "hum": 87,
+    "wind": 4.9,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-27",
-     "hi": 48.8,
-     "lo": 32.1,
-     "code": 3,
-     "rain": 1,
-     "rainMm": 0.0,
-     "gustMph": 17.4
-    },
-    {
      "date": "2026-12-28",
-     "hi": 50.7,
-     "lo": 38.1,
+     "hi": 50.2,
+     "lo": 35.4,
      "code": 65,
      "rain": 100,
-     "rainMm": 69.7,
-     "gustMph": 64.6
+     "rainMm": 57.28,
+     "gustMph": 67.0
     },
     {
      "date": "2026-12-29",
-     "hi": 51.2,
-     "lo": 37.6,
+     "hi": 50.2,
+     "lo": 39.3,
      "code": 61,
-     "rain": 89,
-     "rainMm": 3.85,
-     "gustMph": 32.9
+     "rain": 95,
+     "rainMm": 3.6,
+     "gustMph": 27.7
     },
     {
      "date": "2026-12-30",
-     "hi": 37.6,
-     "lo": 32.5,
-     "code": 71,
-     "rain": 12,
-     "rainMm": 0.5,
-     "gustMph": 26.6
+     "hi": 39.6,
+     "lo": 33.6,
+     "code": 73,
+     "rain": 16,
+     "rainMm": 1.7,
+     "gustMph": 26.4
     },
     {
      "date": "2026-12-31",
-     "hi": 42.9,
-     "lo": 32.4,
-     "code": 0,
+     "hi": 44.8,
+     "lo": 33.5,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 31.3
+     "gustMph": 30.0
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 44.5,
+     "lo": 34.4,
+     "code": 51,
+     "rain": 4,
+     "rainMm": 0.1,
+     "gustMph": 20.4
     }
    ],
-   "alert": "Mon: wind gusts up to 65 mph · Mon: heavy rain, about 70 mm"
+   "alert": "Mon: wind gusts up to 67 mph · Mon: heavy rain, about 57 mm"
   },
   {
    "id": "hyderabad",
@@ -69,52 +69,52 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 19.2,
-    "feels": 20.9,
-    "hum": 90,
+    "t": 27.7,
+    "feels": 29.2,
+    "hum": 45,
     "wind": 4.2,
-    "code": 0
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-28",
      "hi": 28.2,
-     "lo": 18.9,
+     "lo": 18.3,
      "code": 3,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 15.9
     },
     {
      "date": "2026-12-29",
-     "hi": 29.2,
+     "hi": 29.6,
      "lo": 19.5,
      "code": 0,
-     "rain": 0,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.0
     },
     {
      "date": "2026-12-30",
-     "hi": 29.1,
-     "lo": 20.9,
+     "hi": 29.6,
+     "lo": 20.4,
      "code": 3,
-     "rain": 8,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 16.6
     },
     {
      "date": "2026-12-31",
-     "hi": 30.5,
-     "lo": 20.9,
-     "code": 0,
+     "hi": 30.2,
+     "lo": 20.5,
+     "code": 1,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 16.3
+     "gustMph": 17.7
     },
     {
      "date": "2027-01-01",
-     "hi": 29.5,
+     "hi": 30.1,
      "lo": 20.3,
      "code": 3,
      "rain": 0,
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 21.4,
-    "feels": 23.3,
-    "hum": 86,
-    "wind": 6.6,
-    "code": 0
+    "t": 30.2,
+    "feels": 32.5,
+    "hum": 48,
+    "wind": 3.9,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-28",
-     "hi": 31.1,
-     "lo": 21.4,
+     "hi": 30.5,
+     "lo": 21.3,
      "code": 3,
-     "rain": 4,
+     "rain": 14,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 14.3
     },
     {
      "date": "2026-12-29",
-     "hi": 31.1,
+     "hi": 30.8,
      "lo": 22.5,
      "code": 53,
-     "rain": 76,
-     "rainMm": 3.2,
-     "gustMph": 16.1
+     "rain": 92,
+     "rainMm": 1.9,
+     "gustMph": 18.8
     },
     {
      "date": "2026-12-30",
-     "hi": 31.3,
-     "lo": 22.5,
+     "hi": 31.0,
+     "lo": 22.3,
      "code": 51,
-     "rain": 13,
-     "rainMm": 0.5,
-     "gustMph": 18.1
+     "rain": 12,
+     "rainMm": 0.8,
+     "gustMph": 16.3
     },
     {
      "date": "2026-12-31",
-     "hi": 31.2,
-     "lo": 22.4,
-     "code": 3,
-     "rain": 12,
-     "rainMm": 0.0,
-     "gustMph": 15.4
+     "hi": 31.1,
+     "lo": 22.5,
+     "code": 51,
+     "rain": 8,
+     "rainMm": 0.2,
+     "gustMph": 16.8
     },
     {
      "date": "2027-01-01",
-     "hi": 31.3,
-     "lo": 22.0,
+     "hi": 31.5,
+     "lo": 22.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.6
+     "gustMph": 17.2
     }
    ],
    "alert": null
@@ -188,6 +188,27 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Vizianagaram to spend ₹200 crore on irrigation works under Jala Dhara-Jala Harathi",
+    "summary": "Tanks will be desilted and encroachments cleared by March 31, Collector S. Ramsundar Reddy says",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-to-spend-200-crore-on-irrigation-works-under-jala-dhara-jala-harathi/article71863803.ece",
+    "time": "2026-12-28T12:29:13+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Six young cricketers returning home with trophy killed in Kurnool road accident",
+    "summary": "PM Modi and Chief Minister N. Chandrababu Naidu condole the deaths of the players from Nandikotkur, who were returning from a tournament in Karnataka",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/many-killed-scores-injured-in-road-accident-in-kurnool-district/article71863843.ece",
+    "time": "2026-12-28T12:00:56+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Boy from Palnadu district in Andhra Pradesh tests negative for Nipah virus",
+    "summary": "Tests done at National Institute of Virology confirm that the 17-year-old does not have the virus, says Health Minister Satya Kumar Yadav",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/boy-from-palnadu-district-in-andhra-pradesh-tests-negative-for-nipah-virus/article71861972.ece",
+    "time": "2026-12-28T09:58:43+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Science unites a divided world, says Padma Shri awardee Thalappil Pradeep",
     "summary": "",
@@ -208,30 +229,23 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/pilgrims-satisfied-by-vaikunta-ekadasi-arrangements-claims-endowments-minister-anam-ramanarayana-reddy/article71862258.ece",
     "time": "2026-12-27T21:19:47+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Andhra Pradesh plans Stone Policy to boost value addition",
-    "summary": "Government aims to promote processing, branding and exports of premium stone varieties; policy likely in February 2027, says official",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-plans-stone-policy-to-boost-value-addition/article71862465.ece",
-    "time": "2026-12-27T21:11:36+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Groundwork begins on Naravaripalle’s 1MW solar plant",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/groundwork-begins-on-naravaripalles-1mw-solar-plant/article71862340.ece",
-    "time": "2026-12-27T20:49:01+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "High-level panel working to resolve electricity employees’ issues: Minister",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/high-level-panel-working-to-resolve-electricity-employees-issues-minister/article71861852.ece",
-    "time": "2026-12-27T20:43:41+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m.",
+    "summary": "Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-cyberabad-book-271-drunk-driving-cases-47-caught-between-6-am-and-6-pm/article71862489.ece",
+    "time": "2026-12-28T12:18:04+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Three municipal corporations in Telangana’s CURE seek fresh loans for H-CITI projects",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/three-municipal-corporations-in-telanganas-cure-seek-fresh-loans-for-h-citi-projects/article71835774.ece",
+    "time": "2026-12-28T11:41:29+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Nature enthusiasts explore biodiversity at Narsingi",
     "summary": "",
@@ -259,63 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/newborn-dumped-in-drain-in-karimnagar-dies-en-route-to-warangal-mgm-hospital/article71862751.ece",
     "time": "2026-12-27T22:08:05+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "7 preferred paddy varieties fetch farmers ₹3,183 crore additional income: Tummala",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/7-preferred-paddy-varieties-fetch-farmers-3183-crore-additional-income-tummala/article71862721.ece",
-    "time": "2026-12-27T22:05:43+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Revanth targeting KTR’s wife in oocyte case out of political jealousy: BRS MLC",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/revanth-targeting-ktrs-wife-in-oocyte-case-out-of-political-jealousy-brs-mlc/article71862517.ece",
-    "time": "2026-12-27T21:54:42+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Nature enthusiasts explore biodiversity at Narsingi",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/nature-enthusiasts-explore-biodiversity-at-narsingi/article71862046.ece",
-    "time": "2026-12-28T05:57:50+05:30",
+    "headline": "Youth Congress, DYFI file complaints against BJP leader over defamatory post ‘celebrating’ death of TDB chief K. Jayakumar",
+    "summary": "BJP suspends Sooraj Elanthoor, a Pathanamthitta district leader, from its membership following controversy",
+    "link": "https://www.thehindu.com/news/national/kerala/youth-congress-dyfi-file-complaints-against-bjp-leader-over-defamatory-post-allegedly-celebrating-death-of-tdb-chief-k-jayakumar/article71864167.ece",
+    "time": "2026-12-28T13:11:55+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "K. Jayakumar (1952-2026) — a devotee until the last breath and a lyricist of soul-stirring melodies",
-    "summary": "K. Jayakumar was handpicked to salvage the Travancore Devaswom Board’s reputation at a time when the administration of the Sabarimala temple had come under a cloud; for most Keralites, he remains the lyricist who penned…",
-    "link": "https://www.thehindu.com/news/national/kerala/k-jayakumar-a-devotee-until-the-last-breath-and-a-lyricist-of-soul-stirring-melodies/article71862987.ece",
-    "time": "2026-12-28T05:44:48+05:30",
+    "headline": "Mata Vaishno Devi pilgrimage resumes after remaining suspended for 3 days due to inclement weather",
+    "summary": "The resumption of the yatra brought much-needed relief to thousands of pilgrims who had been stranded in Katra, the base camp for devotees visiting the shrine",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/mata-vaishno-devi-pilgrimage-resumes-after-remaining-suspended-for-3-days-due-to-inclement-weather/article71863921.ece",
+    "time": "2026-12-28T13:09:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Kavitha seeks ₹200 crore for Kondagattu temple development; hill shrine witnesses heavy influx of devotees on penultimate day of Nijaroopa Darshan",
-    "summary": "Kavitha criticised Chief Minister A. Revanth Reddy for not announcing any funds for the temple’s development during his visit",
-    "link": "https://www.thehindu.com/news/national/telangana/kavitha-seeks-200-crore-for-kondagattu-temple-development-hill-shrine-witnesses-heavy-influx-of-devotees-on-penultimate-day-of-nijaroopa-darshan/article71862290.ece",
-    "time": "2026-12-28T03:09:28+05:30",
+    "headline": "Police evacuate family of six after landslip, restore road connectivity in Jammu and Kashmir's Banihal",
+    "summary": "The landslip occurred on the Banihal-Doligam road at Nai Basti amid prevailing adverse weather conditions, blocking the road and causing cracks in a residential house, posing a potential threat to the occupants, says…",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/police-evacuate-family-of-six-after-landslip-restore-road-connectivity-in-jammu-and-kashmirs-banihal/article71864316.ece",
+    "time": "2026-12-28T13:09:09+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BJP says it will defy Minister’s directive on Vande Mataram",
-    "summary": "“We will sing Vande Mataram in its entirety. Let’s see how many people will Mr. Tangadagi be able to arrest for violation,” Chief Whip of the Opposition in Legislative Council N. Ravi Kumar said",
-    "link": "https://www.thehindu.com/news/national/karnataka/bjp-says-it-will-defy-ministers-directive-on-vande-mataram/article71862550.ece",
-    "time": "2026-12-28T03:05:38+05:30",
+    "headline": "Winter Session of Parliament Day 5 LIVE: Discussion on tribal issues underway in Lok Sabha",
+    "summary": "Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+    "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
+    "time": "2026-12-28T13:05:50+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
-    "summary": "AAP candidate Lalit Mohan defeated Congress nominee Sonia Chanderwal by a margin of 277 votes",
-    "link": "https://www.thehindu.com/news/national/chandigarh-mc-poll-aap-wins-another-ward-after-repolling-at-booth-tally-rises-to-3/article71862926.ece",
-    "time": "2026-12-28T02:43:08+05:30",
+    "headline": "CPI(M) blames Keralam govt for TDB president’s death; Congress terms charges ‘political bankruptcy’",
+    "summary": "CPI(M) leaders Kadakampally Surendran and V.N. Vasavan, both former Devaswom Ministers, allege that K. Jayakumar was under a lot of pressure from State govt which blamed him for the problems during Sabarimala…",
+    "link": "https://www.thehindu.com/news/national/kerala/cpim-blames-keralam-govt-for-tdb-presidents-death-congress-terms-charges-political-bankruptcy/article71864267.ece",
+    "time": "2026-12-28T12:58:19+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "U.P. sends proposals to Centre for strengthening regulation and tracking of codeine-based cough syrups, NDPS drugs",
-    "summary": "The government has suggested risk-based inspections (RBIs) of codeine-containing cough syrup manufacturing units",
-    "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-sends-proposals-to-centre-for-strengthening-regulation-and-tracking-of-codeine-based-cough-syrups-ndps-drugs/article71862486.ece",
-    "time": "2026-12-28T02:39:29+05:30",
+    "headline": "Rajya Sabha clears Appropriation Bill; Finance Minister defends corporate tax cut",
+    "summary": "The government sought Parliament’s approval for an additional expenditure of ₹1,10,426.60 crore for 2026-27, including ₹ 21,700 crore for fertilizer subsidies",
+    "link": "https://www.thehindu.com/news/national/rajya-sabha-clears-appropriation-bill-finance-minister-defends-corporate-tax-cut/article71849645.ece",
+    "time": "2026-12-28T12:58:19+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-    "time": "2026-12-27T22:37:54+00:00",
+    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+    "time": "2026-12-28T07:07:03+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
-    "time": "2026-12-27T21:55:31+00:00",
+    "headline": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+    "time": "2026-12-28T03:37:58+00:00",
     "source": "BBC News"
    },
    {
     "headline": "Serbia's student-led movement declares victory in presidential election",
     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
     "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
-    "time": "2026-12-27T21:08:48+00:00",
+    "time": "2026-12-28T03:10:33+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo",
-    "time": "2026-12-27T19:07:14+00:00",
+    "headline": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+    "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+    "time": "2026-12-28T01:13:42+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
-    "time": "2026-12-27T17:51:10+00:00",
+    "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+    "time": "2026-12-27T23:05:52+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
-    "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
-    "link": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo",
-    "time": "2026-12-27T16:40:24+00:00",
+    "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+    "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+    "time": "2026-12-27T22:37:54+00:00",
     "source": "BBC News"
    }
   ]
