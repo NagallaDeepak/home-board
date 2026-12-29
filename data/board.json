@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T09:52:22.171980+00:00",
+ "updatedAt": "2026-12-29T17:43:46.654889+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 43.8,
-    "feels": 37.8,
-    "hum": 94,
-    "wind": 9.5,
+    "t": 41.2,
+    "feels": 33.3,
+    "hum": 84,
+    "wind": 11.6,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-29",
      "hi": 50.7,
-     "lo": 34.7,
+     "lo": 32.0,
      "code": 61,
      "rain": 83,
-     "rainMm": 4.4,
+     "rainMm": 2.7,
      "gustMph": 28.9
     },
     {
      "date": "2026-12-30",
-     "hi": 36.8,
-     "lo": 32.4,
+     "hi": 36.3,
+     "lo": 31.2,
      "code": 73,
-     "rain": 24,
-     "rainMm": 1.1,
-     "gustMph": 29.1
+     "rain": 14,
+     "rainMm": 1.2,
+     "gustMph": 29.8
     },
     {
      "date": "2026-12-31",
-     "hi": 40.4,
-     "lo": 32.8,
+     "hi": 41.3,
+     "lo": 31.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 27.1
+     "gustMph": 25.9
     },
     {
      "date": "2027-01-01",
-     "hi": 41.8,
-     "lo": 33.0,
+     "hi": 44.5,
+     "lo": 33.9,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 9.2
+     "gustMph": 10.1
     },
     {
      "date": "2027-01-02",
-     "hi": 41.0,
-     "lo": 34.2,
-     "code": 3,
-     "rain": 22,
-     "rainMm": 0.0,
-     "gustMph": 15.7
+     "hi": 36.7,
+     "lo": 33.7,
+     "code": 75,
+     "rain": 24,
+     "rainMm": 14.1,
+     "gustMph": 9.6
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 29.5,
-    "feels": 30.4,
-    "hum": 43,
-    "wind": 4.4,
+    "t": 23.7,
+    "feels": 25.2,
+    "hum": 65,
+    "wind": 3.8,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-29",
-     "hi": 29.6,
+     "hi": 29.4,
      "lo": 19.5,
      "code": 1,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 14.1
     },
     {
      "date": "2026-12-30",
-     "hi": 29.6,
-     "lo": 20.6,
-     "code": 3,
-     "rain": 4,
+     "hi": 29.7,
+     "lo": 20.5,
+     "code": 0,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 18.1
     },
     {
      "date": "2026-12-31",
-     "hi": 30.5,
-     "lo": 21.0,
-     "code": 2,
+     "hi": 30.6,
+     "lo": 20.8,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 17.0
     },
     {
      "date": "2027-01-01",
-     "hi": 30.1,
-     "lo": 20.5,
-     "code": 2,
+     "hi": 29.9,
+     "lo": 20.4,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 16.8
     },
     {
      "date": "2027-01-02",
-     "hi": 29.5,
-     "lo": 20.5,
+     "hi": 30.1,
+     "lo": 20.4,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 17.2
     }
    ],
    "alert": null
@@ -130,44 +130,44 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 30.0,
-    "feels": 33.2,
-    "hum": 60,
-    "wind": 5.8,
-    "code": 51
+    "t": 24.8,
+    "feels": 29.1,
+    "hum": 88,
+    "wind": 4.3,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-29",
-     "hi": 30.8,
-     "lo": 22.6,
-     "code": 53,
-     "rain": 77,
-     "rainMm": 3.0,
-     "gustMph": 16.6
-    },
-    {
-     "date": "2026-12-30",
-     "hi": 31.2,
-     "lo": 22.7,
-     "code": 51,
-     "rain": 8,
-     "rainMm": 0.3,
-     "gustMph": 16.1
-    },
-    {
-     "date": "2026-12-31",
      "hi": 31.1,
      "lo": 22.6,
      "code": 51,
-     "rain": 20,
-     "rainMm": 0.5,
-     "gustMph": 17.0
+     "rain": 85,
+     "rainMm": 1.3,
+     "gustMph": 15.9
+    },
+    {
+     "date": "2026-12-30",
+     "hi": 31.4,
+     "lo": 23.0,
+     "code": 51,
+     "rain": 6,
+     "rainMm": 0.1,
+     "gustMph": 17.2
+    },
+    {
+     "date": "2026-12-31",
+     "hi": 32.1,
+     "lo": 22.5,
+     "code": 51,
+     "rain": 10,
+     "rainMm": 0.1,
+     "gustMph": 19.9
     },
     {
      "date": "2027-01-01",
-     "hi": 31.4,
-     "lo": 22.4,
+     "hi": 31.6,
+     "lo": 22.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -175,12 +175,12 @@
     },
     {
      "date": "2027-01-02",
-     "hi": 31.4,
-     "lo": 21.9,
+     "hi": 31.2,
+     "lo": 21.5,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 18.1
     }
    ],
    "alert": null
@@ -189,141 +189,155 @@
  "news": {
   "andhra": [
    {
-    "headline": "Kurnool school students build CubeSat DyuViksha-1 launched by Chandrababu Naidu",
-    "summary": "The CubeSat was among six built by schools across India and launched at Vignan University",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/kurnool-school-students-build-cubesat-dyuviksha-1-launched-by-chandrababu-naidu/article71867636.ece",
-    "time": "2026-12-29T13:13:27+05:30",
+    "headline": "Three workers killed as granite block falls on them in Prakasam quarry",
+    "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal; Joint Collector inspects the accident site and orders probe",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-workers-killed-as-granite-block-falls-on-them-in-prakasam-quarry/article71869681.ece",
+    "time": "2026-12-29T22:39:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Granite block kills three workers on night shift at quarry in Andhra Pradesh",
-    "summary": "Three others are seriously injured in the accident during the night shift at a quarry in Chimakurthy",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/granite-block-kills-three-workers-on-night-shift-at-quarry-in-andhra-pradesh/article71867358.ece",
-    "time": "2026-12-29T12:08:01+05:30",
+    "headline": "Drone policing helps Eluru police detect 935 cases in 2026",
+    "summary": "District records a 33.4% decline in crime; police conduct over 300 raids against gambling and illicit liquor activities, says SP",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/drone-policing-helps-eluru-police-detect-935-cases-in-2026/article71869635.ece",
+    "time": "2026-12-29T22:07:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Turpu Kapu seek to regain political clout in Srikakulam",
-    "summary": "375 newly elected representatives attend unprecedented gathering; community hopes delimitation will open up more electoral opportunities",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/turpu-kapu-seek-to-regain-political-clout-in-srikakulam/article71866684.ece",
-    "time": "2026-12-29T11:16:51+05:30",
+    "headline": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
+    "summary": "The critically endangered bird endemic to the scrub forest of the Eastern Ghats in A.z, more particularly to Lankamalleswara wildlife sanctuary in Kadapa district; though photographic confirmation is awaited, the IISER,…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
+    "time": "2026-12-29T20:42:18+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Six private bus drivers found driving vehicle in inebriated condition",
-    "summary": "Chagalamarri police conducted continuous checks over the past week starting from December 22 at the toll plaza within the jurisdiction of the Police Station",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-private-bus-drivers-found-driving-vehicle-in-inebriated-condition/article71867352.ece",
-    "time": "2026-12-29T10:46:35+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
-    "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
-    "time": "2026-12-29T04:47:11+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
+    "headline": "ANU signs MoU with Takshasila for MA programme with UPSC coaching",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-    "time": "2026-12-29T00:46:42+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/anu-signs-mou-with-takshasila-for-ma-programme-with-upsc-coaching/article71869536.ece",
+    "time": "2026-12-29T20:41:38+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Three-day VVITU Balotsav concludes on a grand note",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-day-vvitu-balotsav-concludes-on-a-grand-note/article71869505.ece",
+    "time": "2026-12-29T20:35:37+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Atchannaidu seeks Centre’s support to shield horticulture from El Nino impact",
+    "summary": "In his meeting with Union Agriculture Minister Shivraj Singh Chouhan, he also seeks establishment of National Cocoa Research Centre in Andhra Pradesh; he urges GST relief for aquaculture during his meeting with Union…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/atchannaidu-seeks-centres-support-to-shield-horticulture-from-el-nino-impact/article71869024.ece",
+    "time": "2026-12-29T20:31:43+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Telangana makes it through 14 days without any Nipah cases",
-    "summary": "The seventh & last positive test result was reported on December 12. Contacts will be allowed to step out only after 21-day quarantine as the incubation period in a few cases can be up to 21 days, said Telangana Health…",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-makes-it-through-14-days-without-any-nipah-cases-seventh-last-positive-test-result-on-december-12/article71867954.ece",
-    "time": "2026-12-29T14:08:51+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana 2026 | State records end of Left-wing extremism; 3.14% rise in crime, conviction rate touches four-year high",
-    "summary": "Murders decline by 8.1%, but rape, kidnapping, crimes against women and NDPS cases increase; cyber fraud losses fall as Telangana Police report higher recoveries and refunds",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-2026-state-records-end-of-left-wing-extremism-314-rise-in-crime-conviction-rate-touches-four-year-high/article71867864.ece",
-    "time": "2026-12-29T13:44:12+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Quality sports medicine is key to meet challenges of injuries: PV Sindhu",
+    "headline": "Telangana government to restore State museum with ₹27 crore",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/quality-sports-medicine-is-key-to-meet-challenges-of-injuries-pv-sindhu/article71835232.ece",
-    "time": "2026-12-29T13:36:17+05:30",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-government-to-restore-state-museum-with-27-crore/article71869954.ece",
+    "time": "2026-12-29T22:32:13+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana RTC announces 7,308 special buses for Sankranti 2027 rush from January 8-14, 17-18",
-    "summary": "People can reserve seats through www.tgsrtcbus.in. For information on the special buses, one can dial the RTC’s call centre numbers 040-69440000 or 040-23450033",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-rtc-announces-7308-special-buses-in-view-of-sankranti-rush/article71865981.ece",
-    "time": "2026-12-29T12:12:10+05:30",
+    "headline": "AICC constitutes eight-member coordination committee for Telangana",
+    "summary": "B.M. Sandeep named convener; Revanth Reddy, Bhatti Vikramarka among members",
+    "link": "https://www.thehindu.com/news/national/telangana/aicc-constitutes-eight-member-coordination-committee-for-telangana/article71869935.ece",
+    "time": "2026-12-29T21:40:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana oocyte case | KTR challenges CM Revanth to lie detector test",
+    "headline": "Telangana to establish separate commissions for SCs and STs",
+    "summary": "Welfare Minister Adluri Lakshman Kumar introduces two key Bills in Assembly to strengthen protection of rights and welfare measures",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-to-establish-separate-commissions-for-scs-and-sts/article71869862.ece",
+    "time": "2026-12-29T21:31:17+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Singur water reserves may last only till January 15: Ponguleti",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-oocyte-case-ktr-challenges-cm-revanth-to-lie-detector-test/article71867613.ece",
-    "time": "2026-12-29T11:43:16+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/singur-water-reserves-may-last-only-till-january-15-ponguleti/article71869776.ece",
+    "time": "2026-12-29T21:16:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
-    "summary": "Four arrested, including nursing home managing director and his brother, while doctor named in the case remains absconding",
-    "link": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
-    "time": "2026-12-29T09:40:43+05:30",
+    "headline": "Structural transformation key to India achieving developed-nation status: economist Pulin Nayak",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/structural-transformation-key-to-india-achieving-developed-nation-status-economist-pulin-nayak/article71869598.ece",
+    "time": "2026-12-29T21:15:44+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Telangana’s three-year energy snapshot: El Nino triggers record consumption in 2026, DISCOMs plan infra expansion",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/telanganas-three-year-energy-snapshot-el-nino-triggers-record-consumption-in-2026-discoms-plan-infra-expansion/article71869073.ece",
+    "time": "2026-12-29T21:11:33+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Winter Session of Parliament Day 6 LIVE updates: Calling tribals Dimagi Naxal is an insult, says Kharge",
-    "summary": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+    "headline": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
+    "summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
     "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-    "time": "2026-12-29T15:20:38+05:30",
+    "time": "2026-12-29T23:08:28+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Actor Swasika: ‘My priority has been doing performance-oriented movies’",
-    "summary": "Malayalam actor Swasika on finding her footing in the Tamil and Telugu film industries with her stand-out roles",
-    "link": "https://www.thehindu.com/entertainment/movies/actor-swasika-interview-nooru-saami-karuppu-aakasamlo-oka-tara-irumudi-nikitha-makaali/article71867503.ece",
-    "time": "2026-12-29T15:18:13+05:30",
+    "headline": "Opposition flags ‘privatisation’ during debate on Railways (Amendment) Bill",
+    "summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
+    "link": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+    "time": "2026-12-29T23:06:37+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Belagavi district receives third prize for excellence in Implementing ‘Jal Jeevan Mission’",
-    "summary": "ZP CEO Rahul Shinde Receives Award from Union Minister",
-    "link": "https://www.thehindu.com/news/national/karnataka/belagavi-district-receives-third-prize-for-excellence-in-implementing-jal-jeevan-mission/article71865299.ece",
-    "time": "2026-12-29T15:13:20+05:30",
+    "headline": "Congress neglected tribals and their leaders, says Minister Jual Oram",
+    "summary": "Opposition walks out protesting Minister’s ‘unparliamentary’ words in Rajya Sabha",
+    "link": "https://www.thehindu.com/news/national/congress-neglected-tribals-and-their-leaders-says-minister-jual-oram/article71870054.ece",
+    "time": "2026-12-29T22:57:04+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "India has never been Islamic or Christian country, follows ‘Sanatani’ culture: Ramdev",
-    "summary": "The yoga guru said West Bengal \"gained cultural and religious freedom only in May this year\", referring to the BJP’s State election victory",
-    "link": "https://www.thehindu.com/news/national/west-bengal/india-has-never-been-islamic-or-christian-country-follows-sanatani-culture-ramdev/article71868104.ece",
-    "time": "2026-12-29T15:08:25+05:30",
+    "headline": "Keralam govt. approves new Compressed Biogas policy",
+    "summary": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complementary component to existing biodegradable waste management measures",
+    "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
+    "time": "2026-12-29T22:50:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Nearly 18,000 vehicles scrapped in Karnataka in three years",
-    "summary": "The State’s three operational Registered Vehicle Scrapping Facilities handled 13,111 private and 4,821 government vehicles since 2023-24",
-    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-scraps-nearly-18000-vehicles-over-13000-privately-owned-and-4821-government-vehicles/article71865810.ece",
-    "time": "2026-12-29T15:07:05+05:30",
+    "headline": "Ladakh L-G nominates eight hill council members; first meetings on January 2",
+    "summary": "The L-G administration said January 2, 2027, was the common date for holding the first meetings of the hill councils of Kargil, Nubra, and Drass",
+    "link": "https://www.thehindu.com/news/national/ladakh/ladakh-l-g-nominates-eight-hill-council-members-first-meetings-on-january-2/article71869540.ece",
+    "time": "2026-12-29T22:49:59+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "‘How will whistleblowers be protected?’ Hooda asks in debate on anti-doping bill",
-    "summary": "Participating in the debate on the Bill, which was passed by the Rajya Sabha last week, Deepender Hooda said while his party backs the push to protect athletes from suppliers of banned substances, some issues need more…",
-    "link": "https://www.thehindu.com/news/national/how-will-whistleblowers-be-protected-hooda-asks-in-debate-on-anti-doping-bill/article71868182.ece",
-    "time": "2026-12-29T15:03:11+05:30",
+    "headline": "Three workers killed as granite block falls on them in Prakasam quarry",
+    "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal; Joint Collector inspects the accident site and orders probe",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-workers-killed-as-granite-block-falls-on-them-in-prakasam-quarry/article71869681.ece",
+    "time": "2026-12-29T22:39:41+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
    {
-    "headline": "With 'Rebirth,' former NFL player Steve Gleason celebrates life in the face of ALS",
-    "summary": "Former New Orleans Saint and ALS advocate Steve Gleason has written new music about how he's forged a life despite the toll of the disease. His songs are performed by famous New Orleans musicians and other rock stars.",
-    "link": "https://www.npr.org/2026/12/29/nx-s1-6022274/with-rebirth-former-nfl-player-steve-gleason-celebrates-life-in-the-face-of-als",
+    "headline": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
+    "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6094020/bigger-than-barack-obamas-election-scholars-reflect-on-mississippi-senate-race",
+    "time": "2026-12-29T10:52:49-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
+    "summary": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
+    "time": "2026-12-29T05:00:00-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "With Rebirth, former New Orleans Saint Steve Gleason celebrates life in the face of ALS",
+    "summary": "Former New Orleans Saint player Steve Gleason is defying the odds of ALS, collaborating with leading musicians on a new album celebrating life and the city he loves.",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6022274/new-orleans-steve-gleason-rebirth-album",
     "time": "2026-12-29T04:44:50-05:00",
     "source": "NPR"
    },
@@ -347,63 +361,49 @@
     "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
     "time": "2026-12-28T14:34:09-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Crime keeps falling. Researchers are studying ways to keep it that way",
-    "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-    "time": "2026-12-28T05:00:00-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "As many set their New Year's resolution, why Jan. 1 is such a catalyst for change",
-    "summary": "NPR's Leila Fadel speaks with Katy Milkman, a behavioral scientist at University of Pennsylvania's Wharton School of Business, about the fresh-start effect.",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6085435/as-many-set-their-new-years-resolution-why-jan-1-is-such-a-catalyst-for-change",
-    "time": "2026-12-28T04:49:28-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+    "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+    "time": "2026-12-29T17:09:57+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+    "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
+    "time": "2026-12-29T16:44:33+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "How the rivalry between the US and Cuba began",
+    "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
+    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
+    "time": "2026-12-29T15:02:48+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "One dead and five injured after California Sikh temple shooting",
+    "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
+    "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+    "time": "2026-12-29T14:27:41+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
     "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
     "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-    "time": "2026-12-29T09:13:04+00:00",
+    "time": "2026-12-29T13:52:30+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Why has the US struck Cuba and what do we know so far?",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-    "time": "2026-12-29T05:18:53+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-    "summary": "UN humanitarian chief raises alarm over casualties and thousands of people fleeing fighting near Ethiopia border.",
-    "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
-    "time": "2026-12-29T05:11:42+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o",
-    "time": "2026-12-29T02:49:28+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-    "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
-    "time": "2026-12-29T01:41:10+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Bombs and severed ties: What's next after US strikes on Cuba?",
-    "summary": "The BBC's Tom Bateman explains what happens next after the US hit a Cuban military base in the early hours of Monday morning.",
-    "link": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o",
-    "time": "2026-12-29T01:01:47+00:00",
+    "headline": "US strike on Havana in maps and images",
+    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+    "time": "2026-12-29T13:34:52+00:00",
     "source": "BBC News"
    }
   ]
