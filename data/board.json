@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T18:36:43.926525+00:00",
+ "updatedAt": "2026-12-29T02:10:29.688125+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,60 +8,60 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 47.9,
-    "feels": 38.7,
+    "t": 49.0,
+    "feels": 42.7,
     "hum": 96,
-    "wind": 19.8,
-    "code": 63
+    "wind": 13.5,
+    "code": 3
    },
    "days": [
     {
      "date": "2026-12-28",
-     "hi": 51.1,
+     "hi": 50.3,
      "lo": 35.4,
      "code": 65,
      "rain": 100,
-     "rainMm": 73.4,
-     "gustMph": 67.1
+     "rainMm": 46.1,
+     "gustMph": 63.8
     },
     {
      "date": "2026-12-29",
-     "hi": 49.7,
-     "lo": 35.8,
-     "code": 63,
-     "rain": 83,
-     "rainMm": 6.45,
-     "gustMph": 29.8
+     "hi": 49.2,
+     "lo": 34.7,
+     "code": 61,
+     "rain": 95,
+     "rainMm": 2.7,
+     "gustMph": 27.3
     },
     {
      "date": "2026-12-30",
-     "hi": 39.5,
-     "lo": 33.6,
-     "code": 51,
-     "rain": 100,
-     "rainMm": 0.1,
-     "gustMph": 29.1
+     "hi": 36.8,
+     "lo": 32.4,
+     "code": 73,
+     "rain": 96,
+     "rainMm": 1.1,
+     "gustMph": 28.9
     },
     {
      "date": "2026-12-31",
-     "hi": 42.4,
+     "hi": 42.0,
      "lo": 32.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 31.8
+     "gustMph": 26.4
     },
     {
      "date": "2027-01-01",
-     "hi": 43.3,
-     "lo": 33.7,
+     "hi": 42.4,
+     "lo": 33.4,
      "code": 3,
-     "rain": 3,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 21.5
+     "gustMph": 10.7
     }
    ],
-   "alert": "Mon: wind gusts up to 67 mph · Mon: heavy rain, about 73 mm"
+   "alert": "Mon: wind gusts up to 64 mph · Mon: rain expected, about 46 mm"
   },
   {
    "id": "hyderabad",
@@ -69,44 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.9,
-    "feels": 23.1,
-    "hum": 69,
-    "wind": 3.9,
+    "t": 20.0,
+    "feels": 21.9,
+    "hum": 86,
+    "wind": 3.7,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-28",
-     "hi": 28.1,
-     "lo": 18.3,
-     "code": 3,
+     "date": "2026-12-29",
+     "hi": 29.5,
+     "lo": 19.7,
+     "code": 0,
      "rain": 2,
      "rainMm": 0.0,
      "gustMph": 15.9
     },
     {
-     "date": "2026-12-29",
-     "hi": 29.4,
-     "lo": 19.5,
-     "code": 0,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 15.4
-    },
-    {
      "date": "2026-12-30",
-     "hi": 29.5,
-     "lo": 19.8,
+     "hi": 29.7,
+     "lo": 20.4,
      "code": 3,
-     "rain": 0,
+     "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 17.2
     },
     {
      "date": "2026-12-31",
-     "hi": 30.8,
-     "lo": 20.4,
+     "hi": 30.4,
+     "lo": 20.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -114,12 +105,21 @@
     },
     {
      "date": "2027-01-01",
-     "hi": 29.9,
-     "lo": 20.3,
-     "code": 3,
+     "hi": 29.8,
+     "lo": 20.6,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.2
+     "gustMph": 17.7
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 29.9,
+     "lo": 20.4,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.4
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.5,
-    "feels": 27.4,
-    "hum": 93,
-    "wind": 4.9,
-    "code": 0
+    "t": 23.8,
+    "feels": 27.3,
+    "hum": 89,
+    "wind": 6.1,
+    "code": 1
    },
    "days": [
     {
-     "date": "2026-12-28",
-     "hi": 30.9,
-     "lo": 21.3,
-     "code": 3,
-     "rain": 2,
-     "rainMm": 0.0,
-     "gustMph": 15.9
-    },
-    {
      "date": "2026-12-29",
-     "hi": 30.3,
-     "lo": 22.7,
-     "code": 80,
-     "rain": 71,
-     "rainMm": 4.0,
-     "gustMph": 16.8
+     "hi": 31.5,
+     "lo": 22.9,
+     "code": 51,
+     "rain": 84,
+     "rainMm": 1.0,
+     "gustMph": 19.9
     },
     {
      "date": "2026-12-30",
-     "hi": 31.0,
-     "lo": 22.6,
+     "hi": 32.0,
+     "lo": 23.0,
      "code": 51,
-     "rain": 6,
-     "rainMm": 0.5,
+     "rain": 12,
+     "rainMm": 0.1,
      "gustMph": 16.8
     },
     {
      "date": "2026-12-31",
-     "hi": 31.3,
-     "lo": 22.1,
-     "code": 3,
-     "rain": 10,
-     "rainMm": 0.0,
-     "gustMph": 14.8
+     "hi": 31.7,
+     "lo": 22.6,
+     "code": 51,
+     "rain": 18,
+     "rainMm": 0.6,
+     "gustMph": 17.7
     },
     {
      "date": "2027-01-01",
-     "hi": 31.1,
-     "lo": 22.0,
+     "hi": 31.6,
+     "lo": 22.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.8
+     "gustMph": 19.2
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 31.4,
+     "lo": 21.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -189,10 +189,17 @@
  "news": {
   "andhra": [
    {
+    "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+    "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+    "time": "2026-12-29T04:47:11+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
     "summary": "",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-    "time": "2026-12-28T23:38:42+05:30",
+    "time": "2026-12-29T00:46:42+05:30",
     "source": "The Hindu"
    },
    {
@@ -222,16 +229,16 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-seeks-curbs-on-fish-meal-exports-to-ease-aqua-sector-woes/article71866037.ece",
     "time": "2026-12-28T21:26:57+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Rajamahendravaram MP seeks ASI approval to renovate temple in East Godavari",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/rajamahendravaram-mp-seeks-asi-approval-to-renovate-temple-in-east-godavari/article71865374.ece",
-    "time": "2026-12-28T21:02:36+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Telangana CM Revanth Reddy assures journalists on house sites, Press Club land lease",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/telangana-cm-revanth-reddy-assures-journalists-on-house-sites-press-club-land-lease/article71866304.ece",
+    "time": "2026-12-29T00:55:03+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Hyderabad’s Numaish 2027 to begin on January 1, run for 46 days",
     "summary": "86th edition of Hyderabad exhibition to continue till February 15 at Nampally, with extended timings on weekends and public holidays",
@@ -266,60 +273,67 @@
     "link": "https://www.thehindu.com/news/national/telangana/mallannasagar-kondapochammasagar-too-have-structural-defects-chief-minister-tells-assembly/article71866160.ece",
     "time": "2026-12-28T23:20:00+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "NCW seeks wider probe into oocyte racket in Telangana",
-    "summary": "Fact-finding committee questions police and health officials; calls for action against hospitals, fertility centres and intermediaries involved",
-    "link": "https://www.thehindu.com/news/national/telangana/ncw-seeks-wider-probe-into-oocyte-racket-in-telangana/article71866362.ece",
-    "time": "2026-12-28T22:53:46+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "IIT-Madras gets ₹50 crore as donation from 1986 batch alumni",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni/article71866103.ece",
-    "time": "2026-12-29T00:03:13+05:30",
+    "headline": "Year of layoffs, stagnant pay for Keralam’s salaried class",
+    "summary": "Retaining job was the biggest challenge in the IT sector; 2027 is unlikely to be any different, say techies",
+    "link": "https://www.thehindu.com/news/national/kerala/year-of-layoffs-stagnant-pay-for-keralams-salaried-class/article71865905.ece",
+    "time": "2026-12-29T06:00:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "TVK, Congress MLAs submit petition to Speaker against Udhayanidhi Stalin",
-    "summary": "The petition alleges breach of privilege by Udhayanidhi Stalin over his remarks against Tharahai Cuthbert",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/tvk-congress-mlas-submit-petition-to-speaker-against-udhayanidhi-stalin/article71866455.ece",
-    "time": "2026-12-29T00:01:57+05:30",
+    "headline": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages",
+    "summary": "Naidu instructs officials to prepare an action plan to handle increasing rush during holiday seasons and festivals",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-bats-for-expansion-of-apsrtc-cargo-services-to-villages/article71865045.ece",
+    "time": "2026-12-29T04:47:11+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Winter Session of Parliament Day 5 LIVE: Rahul Gandhi accuses Modi government of attacking Adivasi rights; Rajya Sabha passes Railways (Amendment) Bill",
-    "summary": "Speaking during the Lok Sabha discussion on tribal rights, Rahul Gandhi said the term 'Adivasi' recognised them as the original inhabitants of the country, while the use of 'Vanvasi' diminished that identity",
-    "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece",
-    "time": "2026-12-28T23:41:09+05:30",
+    "headline": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+    "summary": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend…",
+    "link": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+    "time": "2026-12-29T04:29:00+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Adivasis are angry throughout the country, say JMM and Bharat Adivasi Party in Lok Sabha",
-    "summary": "No matter which government is in power, Scheduled Tribe communities across the country face one injustice after another, they say",
-    "link": "https://www.thehindu.com/news/national/adivasis-are-angry-throughout-the-country-say-jmm-and-bharat-adivasi-party-in-lok-sabha/article71866309.ece",
-    "time": "2026-12-28T23:40:30+05:30",
+    "headline": "Maharashtra government approves hiring of head chef for Vidhan Sabha, CJP slams move",
+    "summary": "Cockroach Janta Party (CJP), which recently initiated outreach programme for the farmers affected due to drought, slammed State government for hiring a chef for MLAs, “while the farmers are dying”",
+    "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-government-approves-hiring-of-head-chef-for-vidhan-sabha-cjp-slamsmove/article71865658.ece",
+    "time": "2026-12-29T03:32:55+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Eight Anganwadi students hospitalised after ‘consuming milk’ in Guntur district",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/eight-anganwadi-students-hospitalised-after-consuming-milk-in-guntur-district/article71865975.ece",
-    "time": "2026-12-28T23:38:42+05:30",
+    "headline": "Lok Sabha debate on tribal issues turns into war of words between Treasury, Opposition benches",
+    "summary": "Parliamentary Affairs Minister Kiren Rijiju accuses Congress of neglecting tribals during its 60 years in power; Opposition amplifies concerns of Chhattisgarh protesters, such as displacement, land rights",
+    "link": "https://www.thehindu.com/news/national/opposition-raises-tribal-rights-land-acquisition-and-reservation-issues-in-lok-sabha/article71864910.ece",
+    "time": "2026-12-29T03:16:39+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Toofan play to combat drug abuse",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/kerala/toofan-play-to-combat-drug-abuse/article71866429.ece",
-    "time": "2026-12-28T23:34:49+05:30",
+    "headline": "Four soldiers feared dead in Kashmir avalanches",
+    "summary": "Lieutenant Governor reviews situation and orders all possible assistance in Kupwara",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/soldiers-feared-dead-in-kashmir-avalanches/article71866177.ece",
+    "time": "2026-12-29T03:13:15+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Cuban-Americans react to U.S. airstrikes on Cuba",
+    "summary": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+    "time": "2026-12-28T17:18:05-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+    "time": "2026-12-28T14:34:09-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Crime keeps falling. Researchers are studying ways to keep it that way",
     "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
@@ -340,21 +354,28 @@
     "link": "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
     "time": "2026-12-27T17:01:19-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "A police officer, ER nurse, and water production specialist on working the holidays",
-    "summary": "Illinois police officer Martin Webster, former Indiana emergency room nurse Sarah Gray, and Iowa water utility specialist Robert Wright speak about working the winter holidays.",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
-    "time": "2026-12-27T08:09:50-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
+    "headline": "How Canada is turning its cultural hits into a soft power play",
+    "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+    "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+    "time": "2026-12-29T00:08:40+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+    "time": "2026-12-29T00:02:30+00:00",
+    "source": "BBC News"
+   },
+   {
     "headline": "Why has the US struck Cuba and what do we know so far?",
     "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-    "time": "2026-12-28T16:36:02+00:00",
+    "time": "2026-12-28T20:28:25+00:00",
     "source": "BBC News"
    },
    {
@@ -376,20 +397,6 @@
     "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
     "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro",
     "time": "2026-12-28T12:07:00+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
-    "time": "2026-12-28T10:58:53+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-    "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-    "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo",
-    "time": "2026-12-28T09:35:35+00:00",
     "source": "BBC News"
    }
   ]
