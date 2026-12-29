@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T17:43:46.654889+00:00",
+ "updatedAt": "2026-12-29T23:08:39.494150+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,17 +8,17 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 41.2,
-    "feels": 33.3,
-    "hum": 84,
-    "wind": 11.6,
+    "t": 36.1,
+    "feels": 28.5,
+    "hum": 79,
+    "wind": 8.4,
     "code": 3
    },
    "days": [
     {
      "date": "2026-12-29",
      "hi": 50.7,
-     "lo": 32.0,
+     "lo": 32.1,
      "code": 61,
      "rain": 83,
      "rainMm": 2.7,
@@ -26,21 +26,21 @@
     },
     {
      "date": "2026-12-30",
-     "hi": 36.3,
-     "lo": 31.2,
+     "hi": 35.7,
+     "lo": 31.1,
      "code": 73,
-     "rain": 14,
-     "rainMm": 1.2,
-     "gustMph": 29.8
+     "rain": 35,
+     "rainMm": 1.8,
+     "gustMph": 27.7
     },
     {
      "date": "2026-12-31",
      "hi": 41.3,
-     "lo": 31.2,
+     "lo": 30.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 25.9
+     "gustMph": 27.7
     },
     {
      "date": "2027-01-01",
@@ -56,9 +56,9 @@
      "hi": 36.7,
      "lo": 33.7,
      "code": 75,
-     "rain": 24,
+     "rain": 27,
      "rainMm": 14.1,
-     "gustMph": 9.6
+     "gustMph": 39.1
     }
    ],
    "alert": null
@@ -69,26 +69,17 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 23.7,
-    "feels": 25.2,
-    "hum": 65,
-    "wind": 3.8,
+    "t": 21.7,
+    "feels": 23.5,
+    "hum": 75,
+    "wind": 3.1,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-29",
-     "hi": 29.4,
-     "lo": 19.5,
-     "code": 1,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 14.1
-    },
-    {
      "date": "2026-12-30",
      "hi": 29.7,
-     "lo": 20.5,
+     "lo": 20.8,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
@@ -96,30 +87,39 @@
     },
     {
      "date": "2026-12-31",
-     "hi": 30.6,
-     "lo": 20.8,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 17.0
-    },
-    {
-     "date": "2027-01-01",
-     "hi": 29.9,
-     "lo": 20.4,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.8
-    },
-    {
-     "date": "2027-01-02",
-     "hi": 30.1,
-     "lo": 20.4,
-     "code": 0,
+     "hi": 30.8,
+     "lo": 21.1,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 17.2
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 29.7,
+     "lo": 20.6,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.4
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 30.3,
+     "lo": 20.1,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.3
+    },
+    {
+     "date": "2027-01-03",
+     "hi": 29.4,
+     "lo": 20.0,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.9
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.8,
-    "feels": 29.1,
-    "hum": 88,
-    "wind": 4.3,
-    "code": 0
+    "t": 23.5,
+    "feels": 28.4,
+    "hum": 96,
+    "wind": 1.9,
+    "code": 1
    },
    "days": [
     {
-     "date": "2026-12-29",
-     "hi": 31.1,
-     "lo": 22.6,
-     "code": 51,
-     "rain": 85,
-     "rainMm": 1.3,
-     "gustMph": 15.9
-    },
-    {
      "date": "2026-12-30",
-     "hi": 31.4,
-     "lo": 23.0,
-     "code": 51,
+     "hi": 31.6,
+     "lo": 23.1,
+     "code": 2,
      "rain": 6,
-     "rainMm": 0.1,
-     "gustMph": 17.2
+     "rainMm": 0.0,
+     "gustMph": 16.3
     },
     {
      "date": "2026-12-31",
-     "hi": 32.1,
-     "lo": 22.5,
-     "code": 51,
+     "hi": 31.9,
+     "lo": 22.6,
+     "code": 2,
      "rain": 10,
-     "rainMm": 0.1,
-     "gustMph": 19.9
+     "rainMm": 0.0,
+     "gustMph": 16.8
     },
     {
      "date": "2027-01-01",
-     "hi": 31.6,
-     "lo": 22.2,
+     "hi": 31.4,
+     "lo": 22.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.6
+     "gustMph": 17.9
     },
     {
      "date": "2027-01-02",
-     "hi": 31.2,
-     "lo": 21.5,
-     "code": 1,
+     "hi": 31.3,
+     "lo": 21.6,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.1
+    },
+    {
+     "date": "2027-01-03",
+     "hi": 31.3,
+     "lo": 21.2,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.4
     }
    ],
    "alert": null
@@ -188,6 +188,20 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+    "summary": "The sector-specific industrial parks have a combined area of 3,485 acres, the Union Minister tells Lok Sabha",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
+    "time": "2026-12-30T04:10:55+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
+    "summary": "Government’s priority is to ensure 24x7 quality supply to domestic consumers, farmers, and industries at no extra cost, says Additional Chief Secretary (Energy) Vijayanand",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
+    "time": "2026-12-30T04:09:41+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Three workers killed as granite block falls on them in Prakasam quarry",
     "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal; Joint Collector inspects the accident site and orders probe",
@@ -215,23 +229,30 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/anu-signs-mou-with-takshasila-for-ma-programme-with-upsc-coaching/article71869536.ece",
     "time": "2026-12-29T20:41:38+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Three-day VVITU Balotsav concludes on a grand note",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-day-vvitu-balotsav-concludes-on-a-grand-note/article71869505.ece",
-    "time": "2026-12-29T20:35:37+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Atchannaidu seeks Centre’s support to shield horticulture from El Nino impact",
-    "summary": "In his meeting with Union Agriculture Minister Shivraj Singh Chouhan, he also seeks establishment of National Cocoa Research Centre in Andhra Pradesh; he urges GST relief for aquaculture during his meeting with Union…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/atchannaidu-seeks-centres-support-to-shield-horticulture-from-el-nino-impact/article71869024.ece",
-    "time": "2026-12-29T20:31:43+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+    "summary": "The resolutions called for implementing women’s reservation irrespective of delimitation, equal pay for equal work, and improved healthcare facilities and availability of medicines in government hospitals",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
+    "time": "2026-12-30T04:05:59+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "2027-28 Telangana Budget preparation exercise kicks off",
+    "summary": "Mr. Vikramarka reviewed the implementation and expenditures so far from the current year’s Budget for Agriculture and Textile departments, and the proposals put forward by the two departments for the next year’s Budget",
+    "link": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
+    "time": "2026-12-30T04:05:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Hoardings blocking footpaths draw citizen ire and action in Tellapur and Panjagutta",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/hoardings-blocking-footpaths-draw-citizen-ire-and-action-in-tellapur-and-panjagutta/article71869271.ece",
+    "time": "2026-12-29T23:47:56+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Telangana government to restore State museum with ₹27 crore",
     "summary": "",
@@ -252,70 +273,49 @@
     "link": "https://www.thehindu.com/news/national/telangana/telangana-to-establish-separate-commissions-for-scs-and-sts/article71869862.ece",
     "time": "2026-12-29T21:31:17+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Singur water reserves may last only till January 15: Ponguleti",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/singur-water-reserves-may-last-only-till-january-15-ponguleti/article71869776.ece",
-    "time": "2026-12-29T21:16:22+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Structural transformation key to India achieving developed-nation status: economist Pulin Nayak",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/structural-transformation-key-to-india-achieving-developed-nation-status-economist-pulin-nayak/article71869598.ece",
-    "time": "2026-12-29T21:15:44+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana’s three-year energy snapshot: El Nino triggers record consumption in 2026, DISCOMs plan infra expansion",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/telanganas-three-year-energy-snapshot-el-nino-triggers-record-consumption-in-2026-discoms-plan-infra-expansion/article71869073.ece",
-    "time": "2026-12-29T21:11:33+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Winter Session of Parliament Day 6 updates: Railway (Amendment) Bill passed in Parliament",
-    "summary": "Wheat, mustard and lentil crops may be hit this Rabi season with very strong El Niño conditions likely to persist till March-May 2027, the government informed Parliament",
-    "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-    "time": "2026-12-29T23:08:28+05:30",
+    "headline": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
+    "summary": "The sector-specific industrial parks have a combined area of 3,485 acres, the Union Minister tells Lok Sabha",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
+    "time": "2026-12-30T04:10:55+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Opposition flags ‘privatisation’ during debate on Railways (Amendment) Bill",
-    "summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
-    "link": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
-    "time": "2026-12-29T23:06:37+05:30",
+    "headline": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
+    "summary": "Government’s priority is to ensure 24x7 quality supply to domestic consumers, farmers, and industries at no extra cost, says Additional Chief Secretary (Energy) Vijayanand",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
+    "time": "2026-12-30T04:09:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Congress neglected tribals and their leaders, says Minister Jual Oram",
-    "summary": "Opposition walks out protesting Minister’s ‘unparliamentary’ words in Rajya Sabha",
-    "link": "https://www.thehindu.com/news/national/congress-neglected-tribals-and-their-leaders-says-minister-jual-oram/article71870054.ece",
-    "time": "2026-12-29T22:57:04+05:30",
+    "headline": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
+    "summary": "The resolutions called for implementing women’s reservation irrespective of delimitation, equal pay for equal work, and improved healthcare facilities and availability of medicines in government hospitals",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
+    "time": "2026-12-30T04:05:59+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Keralam govt. approves new Compressed Biogas policy",
-    "summary": "The policy aims to enable local bodies, either individually or through regional clusters, to establish CBG plants on a voluntary basis as a complementary component to existing biodegradable waste management measures",
-    "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-approves-new-compressed-biogas-policy/article71869079.ece",
-    "time": "2026-12-29T22:50:38+05:30",
+    "headline": "2027-28 Telangana Budget preparation exercise kicks off",
+    "summary": "Mr. Vikramarka reviewed the implementation and expenditures so far from the current year’s Budget for Agriculture and Textile departments, and the proposals put forward by the two departments for the next year’s Budget",
+    "link": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
+    "time": "2026-12-30T04:05:03+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Ladakh L-G nominates eight hill council members; first meetings on January 2",
-    "summary": "The L-G administration said January 2, 2027, was the common date for holding the first meetings of the hill councils of Kargil, Nubra, and Drass",
-    "link": "https://www.thehindu.com/news/national/ladakh/ladakh-l-g-nominates-eight-hill-council-members-first-meetings-on-january-2/article71869540.ece",
-    "time": "2026-12-29T22:49:59+05:30",
+    "headline": "510 Singur landowners consent to give 150 acres for JSW project, says CM Suvendu",
+    "summary": "Earlier this month JSW Group chairman Sajjan Jindal had communicated the proposal to Chief Minister Suvendu Adhikari to invest Rs 45,000 crore for an integrated EV plant in the State and related projects. The initial…",
+    "link": "https://www.thehindu.com/news/national/singur-farmers-given-consent-forms-for-land-purchase-signing-doesnt-bind-them-to-sell-official/article71867791.ece",
+    "time": "2026-12-30T03:06:41+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Three workers killed as granite block falls on them in Prakasam quarry",
-    "summary": "Three others sustain serious injuries in the accident which happened during night shift at A.P. Mid West quarry in Chimakurthy mandal; Joint Collector inspects the accident site and orders probe",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/three-workers-killed-as-granite-block-falls-on-them-in-prakasam-quarry/article71869681.ece",
-    "time": "2026-12-29T22:39:41+05:30",
+    "headline": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
+    "summary": "Maulana Rehmatullah Qasim appealed to locals of Sonamarg, where over 800 tourists were stranded, to come forward and provide necessary help to tourists and “ensure their safe stay”",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
+    "time": "2026-12-30T03:01:05+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "headline": "Four dead after storms in US northeast as West Coast braces for more severe weather",
     "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-    "time": "2026-12-29T17:09:57+00:00",
+    "time": "2026-12-29T22:06:58+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Finland's president tells BBC how Putin apologised for downed Russian missile",
-    "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
-    "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o",
-    "time": "2026-12-29T16:44:33+00:00",
+    "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+    "time": "2026-12-29T21:34:32+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "How the rivalry between the US and Cuba began",
-    "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
-    "time": "2026-12-29T15:02:48+00:00",
+    "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+    "time": "2026-12-29T20:40:58+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "One dead and five injured after California Sikh temple shooting",
-    "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-    "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
-    "time": "2026-12-29T14:27:41+00:00",
+    "headline": "Why has the US struck Cuba and what do we know so far?",
+    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
+    "time": "2026-12-29T19:26:38+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-    "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
-    "time": "2026-12-29T13:52:30+00:00",
+    "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+    "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+    "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+    "time": "2026-12-29T17:54:00+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "US strike on Havana in maps and images",
-    "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
-    "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
-    "time": "2026-12-29T13:34:52+00:00",
+    "headline": "Hawaii volcano breaks record with 59th eruption since 2024",
+    "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
+    "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
+    "time": "2026-12-29T17:48:33+00:00",
     "source": "BBC News"
    }
   ]
