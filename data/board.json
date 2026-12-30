@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T23:08:39.494150+00:00",
+ "updatedAt": "2026-12-30T03:38:53.034494+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,11 +8,11 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 36.1,
-    "feels": 28.5,
-    "hum": 79,
-    "wind": 8.4,
-    "code": 3
+    "t": 32.7,
+    "feels": 25.7,
+    "hum": 83,
+    "wind": 6.1,
+    "code": 0
    },
    "days": [
     {
@@ -26,39 +26,39 @@
     },
     {
      "date": "2026-12-30",
-     "hi": 35.7,
-     "lo": 31.1,
-     "code": 73,
-     "rain": 35,
-     "rainMm": 1.8,
+     "hi": 36.0,
+     "lo": 31.3,
+     "code": 3,
+     "rain": 37,
+     "rainMm": 0.0,
      "gustMph": 27.7
     },
     {
      "date": "2026-12-31",
-     "hi": 41.3,
-     "lo": 30.9,
+     "hi": 38.7,
+     "lo": 31.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 27.7
+     "gustMph": 28.4
     },
     {
      "date": "2027-01-01",
-     "hi": 44.5,
-     "lo": 33.9,
-     "code": 3,
+     "hi": 43.2,
+     "lo": 33.6,
+     "code": 2,
      "rain": 2,
      "rainMm": 0.0,
-     "gustMph": 10.1
+     "gustMph": 11.0
     },
     {
      "date": "2027-01-02",
-     "hi": 36.7,
-     "lo": 33.7,
-     "code": 75,
-     "rain": 27,
+     "hi": 39.6,
+     "lo": 34.9,
+     "code": 73,
+     "rain": 20,
      "rainMm": 14.1,
-     "gustMph": 39.1
+     "gustMph": 31.8
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.7,
-    "feels": 23.5,
-    "hum": 75,
-    "wind": 3.1,
-    "code": 0
+    "t": 23.4,
+    "feels": 25.8,
+    "hum": 78,
+    "wind": 4.8,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-30",
-     "hi": 29.7,
-     "lo": 20.8,
-     "code": 0,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 18.1
-    },
-    {
-     "date": "2026-12-31",
-     "hi": 30.8,
-     "lo": 21.1,
-     "code": 2,
-     "rain": 0,
+     "hi": 30.1,
+     "lo": 20.3,
+     "code": 1,
+     "rain": 2,
      "rainMm": 0.0,
      "gustMph": 17.2
     },
     {
-     "date": "2027-01-01",
-     "hi": 29.7,
-     "lo": 20.6,
-     "code": 0,
+     "date": "2026-12-31",
+     "hi": 30.7,
+     "lo": 20.9,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 17.7
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 29.6,
+     "lo": 20.3,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.3
     },
     {
      "date": "2027-01-02",
-     "hi": 30.3,
+     "hi": 29.8,
      "lo": 20.1,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.3
+     "gustMph": 16.1
     },
     {
      "date": "2027-01-03",
-     "hi": 29.4,
-     "lo": 20.0,
+     "hi": 29.2,
+     "lo": 19.8,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.8
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.5,
-    "feels": 28.4,
-    "hum": 96,
-    "wind": 1.9,
-    "code": 1
+    "t": 26.6,
+    "feels": 29.8,
+    "hum": 76,
+    "wind": 7.2,
+    "code": 2
    },
    "days": [
     {
      "date": "2026-12-30",
-     "hi": 31.6,
+     "hi": 31.3,
      "lo": 23.1,
-     "code": 2,
-     "rain": 6,
-     "rainMm": 0.0,
-     "gustMph": 16.3
-    },
-    {
-     "date": "2026-12-31",
-     "hi": 31.9,
-     "lo": 22.6,
-     "code": 2,
-     "rain": 10,
-     "rainMm": 0.0,
+     "code": 51,
+     "rain": 12,
+     "rainMm": 0.1,
      "gustMph": 16.8
     },
     {
-     "date": "2027-01-01",
-     "hi": 31.4,
-     "lo": 22.1,
+     "date": "2026-12-31",
+     "hi": 31.7,
+     "lo": 22.5,
      "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 17.9
-    },
-    {
-     "date": "2027-01-02",
-     "hi": 31.3,
-     "lo": 21.6,
-     "code": 0,
-     "rain": 0,
+     "rain": 10,
      "rainMm": 0.0,
      "gustMph": 18.1
     },
     {
+     "date": "2027-01-01",
+     "hi": 31.4,
+     "lo": 21.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.0
+    },
+    {
+     "date": "2027-01-02",
+     "hi": 31.2,
+     "lo": 21.5,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 17.2
+    },
+    {
      "date": "2027-01-03",
-     "hi": 31.3,
-     "lo": 21.2,
+     "hi": 31.1,
+     "lo": 20.9,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.4
+     "gustMph": 17.0
     }
    ],
    "alert": null
@@ -277,49 +277,56 @@
   ],
   "india": [
    {
-    "headline": "Six industrial parks in A.P. under BHAVYA scheme, says Union Minister Jitin Prasada",
-    "summary": "The sector-specific industrial parks have a combined area of 3,485 acres, the Union Minister tells Lok Sabha",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-industrial-parks-in-ap-under-bhavya-scheme-says-union-minister-jitin-prasada/article71869394.ece",
-    "time": "2026-12-30T04:10:55+05:30",
+    "headline": "Will the amended anti-doping law change India’s fight against doping? | Explained",
+    "summary": "The legislation marks a shift in India’s anti-doping strategy, which has so far relied primarily on sporting sanctions against athletes found guilty of doping violations",
+    "link": "https://www.thehindu.com/news/national/will-the-amended-anti-doping-law-change-indias-fight-against-doping-explained/article71871202.ece",
+    "time": "2026-12-30T09:00:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Roadmap to provide uninterrupted power during summer in Andhra Pradesh",
-    "summary": "Government’s priority is to ensure 24x7 quality supply to domestic consumers, farmers, and industries at no extra cost, says Additional Chief Secretary (Energy) Vijayanand",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/roadmap-to-provide-uninterrupted-power-during-summer-in-andhra-pradesh/article71869451.ece",
-    "time": "2026-12-30T04:09:41+05:30",
+    "headline": "Priest shot outside Goa rehab centre, out of danger",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/karnataka/priest-shot-outside-goa-rehab-centre-out-of-danger/article71871162.ece",
+    "time": "2026-12-30T08:20:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana Mahila Samakhya State conference adopts 19 resolutions, seeks drought relief for women farm workers",
-    "summary": "The resolutions called for implementing women’s reservation irrespective of delimitation, equal pay for equal work, and improved healthcare facilities and availability of medicines in government hospitals",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-mahila-samakhya-state-conference-adopts-19-resolutions-seeks-drought-relief-for-women-farm-workers/article71869679.ece",
-    "time": "2026-12-30T04:05:59+05:30",
+    "headline": "Bird flu confirmed in Kozhikode; officials begin containment steps",
+    "summary": "The officials said that the containment steps were in line with the national action plan of the Union government",
+    "link": "https://www.thehindu.com/news/national/kerala/bird-flu-keralam-kozhikode-containment-steps-on-december-30-2026/article71871170.ece",
+    "time": "2026-12-30T08:15:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "2027-28 Telangana Budget preparation exercise kicks off",
-    "summary": "Mr. Vikramarka reviewed the implementation and expenditures so far from the current year’s Budget for Agriculture and Textile departments, and the proposals put forward by the two departments for the next year’s Budget",
-    "link": "https://www.thehindu.com/news/national/telangana/2027-28-telangana-budget-preparation-exercise-kicks-off/article71868999.ece",
-    "time": "2026-12-30T04:05:03+05:30",
+    "headline": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades",
+    "summary": "The critically endangered bird endemic to the scrub forest of the Eastern Ghats in A.P, more particularly to Lankamalleswara wildlife sanctuary in Kadapa district; though photographic confirmation is awaited, the IISER,…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/technology-helps-detect-possible-jerdons-courser-call-after-nearly-two-decades/article71868955.ece",
+    "time": "2026-12-30T08:02:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "510 Singur landowners consent to give 150 acres for JSW project, says CM Suvendu",
-    "summary": "Earlier this month JSW Group chairman Sajjan Jindal had communicated the proposal to Chief Minister Suvendu Adhikari to invest Rs 45,000 crore for an integrated EV plant in the State and related projects. The initial…",
-    "link": "https://www.thehindu.com/news/national/singur-farmers-given-consent-forms-for-land-purchase-signing-doesnt-bind-them-to-sell-official/article71867791.ece",
-    "time": "2026-12-30T03:06:41+05:30",
+    "headline": "Why has urban India declared a war on illegal hoardings? | Explained",
+    "summary": "With an increasing number of accidents caused by illegal hoardings, urban India is trying newer methods to tackle the issue",
+    "link": "https://www.thehindu.com/news/national/why-has-urban-india-declared-a-war-on-illegal-hoardings-explained/article71869355.ece",
+    "time": "2026-12-30T07:28:01+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Open maqtabs, madrasas of mosques for stranded tourists: Kashmir clergy amid winter fury",
-    "summary": "Maulana Rehmatullah Qasim appealed to locals of Sonamarg, where over 800 tourists were stranded, to come forward and provide necessary help to tourists and “ensure their safe stay”",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/open-maqtabs-madrasas-of-mosques-for-stranded-tourists-kashmir-clergy-amid-winter-fury/article71869915.ece",
-    "time": "2026-12-30T03:01:05+05:30",
+    "headline": "J&K High Court quashes Pulwama youth detention under PSA as CM Omar Abdullah’s lawyer sons plea ‘violation of liberty’",
+    "summary": "The Court, while quashing the preventive detention under the PSA, directed the release of the accused, Showkat Ahmad Dar, a resident of Pulwama’s Murran",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jk-high-court-quashes-pulwama-youth-detention-under-psa-as-cm-omar-abdullahs-lawyer-sons-plea-violation-of-liberty/article71869676.ece",
+    "time": "2026-12-30T07:19:33+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Texas Landowners push back against the Trump administration's border wall plans",
+    "summary": "The Trump administration wants to build border wall through these landowners' property in south Texas.",
+    "link": "https://www.npr.org/2026/12/29/nx-s1-6073039/border-wall-rio-grande-texas-trump",
+    "time": "2026-12-29T16:46:38-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
     "summary": "Scholars and Mississippi natives Eddie Glaude Jr. and Kiese Laymon weigh in on the election of Scott Colom, the state's first Black U.S. senator in nearly 150 years. Originally broadcast Nov. 2026.",
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
     "time": "2026-12-28T17:18:05-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-    "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-    "time": "2026-12-28T14:34:09-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+    "headline": "'Rig and die': Nigeria's controversial campaign against voter fraud",
+    "summary": "A slogan aimed at warning about possible vote-rigging could instead be interpreted as a threat.",
+    "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo",
+    "time": "2026-12-30T03:31:51+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+    "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+    "time": "2026-12-30T03:24:29+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
     "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
     "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
-    "time": "2026-12-29T22:06:58+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
-    "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-    "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-    "time": "2026-12-29T21:34:32+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-    "time": "2026-12-29T20:40:58+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Why has the US struck Cuba and what do we know so far?",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo",
-    "time": "2026-12-29T19:26:38+00:00",
+    "time": "2026-12-30T02:28:36+00:00",
     "source": "BBC News"
    },
    {
     "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
     "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-    "time": "2026-12-29T17:54:00+00:00",
+    "time": "2026-12-30T02:07:07+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Hawaii volcano breaks record with 59th eruption since 2024",
-    "summary": "Kilauea volcano on Hawaii’s Big Island erupted for the 59th time since 2024 on 28 December. The lava fountains lasted around two hours.",
-    "link": "https://www.bbc.co.uk/news/videos/cjy55nglq72vo",
-    "time": "2026-12-29T17:48:33+00:00",
+    "headline": "Cuba backlash puts distance between US and European allies",
+    "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+    "link": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+    "time": "2026-12-30T01:33:11+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+    "time": "2026-12-30T01:21:28+00:00",
     "source": "BBC News"
    }
   ]
