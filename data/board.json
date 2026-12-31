@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T19:04:42.837891+00:00",
+ "updatedAt": "2026-12-31T00:34:48.088881+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,55 +8,55 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 35.8,
-    "feels": 26.6,
-    "hum": 70,
-    "wind": 10.9,
-    "code": 3
+    "t": 32.3,
+    "feels": 24.8,
+    "hum": 79,
+    "wind": 7.0,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-30",
-     "hi": 35.9,
-     "lo": 31.1,
+     "hi": 36.4,
+     "lo": 31.4,
      "code": 73,
      "rain": 13,
      "rainMm": 1.4,
-     "gustMph": 29.1
+     "gustMph": 26.4
     },
     {
      "date": "2026-12-31",
-     "hi": 38.1,
-     "lo": 30.7,
+     "hi": 38.6,
+     "lo": 30.9,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 27.7
+     "gustMph": 27.2
     },
     {
      "date": "2027-01-01",
-     "hi": 44.1,
+     "hi": 44.3,
      "lo": 31.3,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 19.2
     },
     {
      "date": "2027-01-02",
-     "hi": 39.1,
-     "lo": 35.0,
+     "hi": 39.3,
+     "lo": 35.5,
      "code": 85,
-     "rain": 30,
-     "rainMm": 1.6,
+     "rain": 47,
+     "rainMm": 1.0,
      "gustMph": 24.6
     },
     {
      "date": "2027-01-03",
-     "hi": 39.8,
-     "lo": 31.0,
-     "code": 3,
-     "rain": 23,
+     "hi": 41.0,
+     "lo": 31.8,
+     "code": 2,
+     "rain": 22,
      "rainMm": 0.0,
      "gustMph": 28.0
     }
@@ -69,10 +69,10 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 24.0,
-    "feels": 26.0,
-    "hum": 69,
-    "wind": 3.6,
+    "t": 21.4,
+    "feels": 23.7,
+    "hum": 81,
+    "wind": 2.8,
     "code": 0
    },
    "days": [
@@ -130,10 +130,10 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 24.6,
-    "feels": 29.3,
-    "hum": 91,
-    "wind": 3.2,
+    "t": 22.9,
+    "feels": 27.3,
+    "hum": 98,
+    "wind": 3.3,
     "code": 0
    },
    "days": [
@@ -142,7 +142,7 @@
      "hi": 32.3,
      "lo": 22.9,
      "code": 3,
-     "rain": 4,
+     "rain": 8,
      "rainMm": 0.0,
      "gustMph": 18.1
     },
@@ -233,6 +233,20 @@
   ],
   "telangana": [
    {
+    "headline": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+    "summary": "The petitioner held a meagre 2.41% of shares in the M/s Sadguru Healthcare Services Private Limited accused of being behind the human egg donation racket",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece",
+    "time": "2026-12-31T04:20:37+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
+    "time": "2026-12-31T00:17:09+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Traffic restrictions on New Year’s eve",
     "summary": "",
     "link": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece",
@@ -259,67 +273,67 @@
     "link": "https://www.thehindu.com/news/national/telangana/ktr-denies-involvement-in-illegal-egg-trade-demands-probe-into-all-fertility-centres/article71873882.ece",
     "time": "2026-12-30T22:09:03+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Kothagudem student dies two weeks after being allegedly attacked by classmate",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/kothagudem-student-dies-two-weeks-after-being-allegedly-attacked-by-classmate/article71873846.ece",
-    "time": "2026-12-30T22:08:16+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Process begins for release of last installment for Indiramma Houses beneficiaries",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/process-begins-for-release-of-last-installment-for-indiramma-houses-beneficiaries/article71873831.ece",
-    "time": "2026-12-30T21:52:33+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
-    "summary": "Police are monitoring the rush through drones and CCTVs as Bhavanis make a beeline for Indrakeeladri to relinquish their vows",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
-    "time": "2026-12-31T00:22:37+05:30",
+    "headline": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
+    "summary": "The issue came to the fore when the association refused to provide four vehicles for the Governor’s December 27-28 visit, citing outstanding payments",
+    "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece",
+    "time": "2026-12-31T04:32:14+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Centre forms Delimitation Commission; former SC judge ‌Satish Chandra Sharma to chair, CEC Gyanesh is Kumar ex-officio member",
-    "summary": "The government appointed retired Supreme ​Court judge ‌Satish Chandra Sharma as chairperson, with Chief Election ‌Commissioner Gyanesh Kumar serving ​as an ex officio ⁠member",
-    "link": "https://www.thehindu.com/news/national/centre-forms-delimitation-commission-former-sc-judge-satish-chandra-sharma-to-chair-cec-gyanesh-is-kumar-ex-officio-member/article71874093.ece",
-    "time": "2026-12-31T00:22:35+05:30",
+    "headline": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+    "summary": "The petitioner held a meagre 2.41% of shares in the M/s Sadguru Healthcare Services Private Limited accused of being behind the human egg donation racket",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece",
+    "time": "2026-12-31T04:20:37+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
-    "time": "2026-12-31T00:17:09+05:30",
+    "headline": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
+    "summary": "Congress forms a five-member Karnataka coordination panel to institutionalise decision-making, bridge party-government gaps, and sharpen 2028 electoral preparation",
+    "link": "https://www.thehindu.com/news/national/karnataka/congress-coordination-panel-managing-power-equations-preparing-for-2028-polls/article71872474.ece",
+    "time": "2026-12-31T04:15:02+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "296 food establishments inspected, notices issued to 78 in Karnataka",
-    "summary": "Special food safety drive ahead of New Year celebrations to continue till January 2; expired food and unhygienic storage found at one hotel",
-    "link": "https://www.thehindu.com/news/national/karnataka/296-food-establishments-inspected-notices-issued-to-78-in-karnataka/article71873193.ece",
-    "time": "2026-12-31T00:00:41+05:30",
+    "headline": "Modi writes to Jayakumar’s wife offering condolence",
+    "summary": "In his letter, Mr. Modi said Jayakumar had a distinguished career in public service and made valuable contributions to the administration of Keralam",
+    "link": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece",
+    "time": "2026-12-31T04:12:37+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Nellore district records 32.21% drop in crime in 2026",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-district-records-3221-drop-in-crime-in-2026/article71873317.ece",
-    "time": "2026-12-30T23:49:20+05:30",
+    "headline": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
+    "summary": "Odisha Chief Secretary Anu Garg has been authorised to file an affidavit before Mahanadi Water Dispute Tribunal (MWDT) by December 31, 2026 (Thursday)",
+    "link": "https://www.thehindu.com/news/national/odisha/odisha-cabinet-approves-agreement-reached-between-odisha-chhattisgarh-cms-on-mahanadi-water-sharing/article71873993.ece",
+    "time": "2026-12-31T03:48:48+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Call to strengthen monitoring system to prevent granite quarry accidents",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/call-to-strengthen-monitoring-system-to-prevent-granite-quarry-accidents/article71873744.ece",
-    "time": "2026-12-30T23:47:21+05:30",
+    "headline": "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
+    "summary": "He emphasises on two non-negotiable points of 1.74 MAF non-monsoon flow and immediate stoppage of the barrages ‘illegally’ undertaken by Chhattisgarh on Mahanadi River",
+    "link": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-again-warns-against-compromising-odisha-interest-in-mahanadi-water-sharing/article71873631.ece",
+    "time": "2026-12-31T03:41:44+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
+    "time": "2026-12-30T17:44:09-05:00",
+    "source": "NPR"
+   },
+   {
+    "headline": "California will ring in the New Year with heavy rain and snow",
+    "summary": "A massive winter storm is pounding California with high winds and powerful coastal surf. The forecast is for more to come in the days ahead.",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather",
+    "time": "2026-12-30T14:57:31-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Greetings from Iraq's central marshes, where water is returning after drought",
     "summary": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
@@ -347,23 +361,37 @@
     "link": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
     "time": "2026-12-30T05:00:00-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "How to set achievable New Years' resolutions",
-    "summary": "NPR's A Martinez speaks with Monique Major, an expert in personality psychology at Howard University, about creating successful New Years' resolutions.",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6085437/how-to-set-achievable-new-years-resolutions",
-    "time": "2026-12-30T04:42:55-05:00",
-    "source": "NPR"
-   },
-   {
-    "headline": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-    "summary": "A massive winter storm that began moving through California late Tuesday threatens to disrupt New Year's plans with several days of soaking rains, powerful winds and high surf along the coast.",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-    "time": "2026-12-30T01:06:05-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
+   {
+    "headline": "The 'quiet' Indian films that made a mark in 2026",
+    "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
+    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
+    "time": "2026-12-30T23:17:53+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
+    "time": "2026-12-30T21:03:27+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Watch: On the ground in Cuba after US strikes",
+    "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+    "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
+    "time": "2026-12-30T19:59:03+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+    "time": "2026-12-30T19:17:46+00:00",
+    "source": "BBC News"
+   },
    {
     "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
     "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
@@ -372,38 +400,10 @@
     "source": "BBC News"
    },
    {
-    "headline": "Ukrainians hope for respite ahead of new year ceasefire",
-    "summary": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-    "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo",
-    "time": "2026-12-30T18:33:47+00:00",
-    "source": "BBC News"
-   },
-   {
     "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
     "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
     "time": "2026-12-30T18:09:22+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
-    "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
-    "time": "2026-12-30T18:02:06+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-    "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
-    "time": "2026-12-30T17:50:01+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-    "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
-    "time": "2026-12-30T17:46:28+00:00",
     "source": "BBC News"
    }
   ]
