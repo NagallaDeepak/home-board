@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T16:00:10.142861+00:00",
+ "updatedAt": "2026-12-31T21:48:56.354725+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,16 +8,16 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.8,
-    "feels": 23.7,
-    "hum": 68,
-    "wind": 9.8,
-    "code": 3
+    "t": 34.3,
+    "feels": 27.2,
+    "hum": 70,
+    "wind": 5.6,
+    "code": 0
    },
    "days": [
     {
      "date": "2026-12-31",
-     "hi": 37.8,
+     "hi": 40.2,
      "lo": 25.5,
      "code": 3,
      "rain": 0,
@@ -26,39 +26,39 @@
     },
     {
      "date": "2027-01-01",
-     "hi": 41.0,
-     "lo": 31.3,
+     "hi": 41.3,
+     "lo": 26.6,
      "code": 3,
-     "rain": 2,
+     "rain": 5,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 20.4
     },
     {
      "date": "2027-01-02",
-     "hi": 40.0,
-     "lo": 32.1,
-     "code": 3,
-     "rain": 14,
-     "rainMm": 0.0,
-     "gustMph": 19.5
+     "hi": 40.3,
+     "lo": 32.0,
+     "code": 51,
+     "rain": 8,
+     "rainMm": 0.7,
+     "gustMph": 18.6
     },
     {
      "date": "2027-01-03",
-     "hi": 39.9,
-     "lo": 30.6,
-     "code": 0,
-     "rain": 4,
-     "rainMm": 0.0,
-     "gustMph": 26.2
-    },
-    {
-     "date": "2027-01-04",
-     "hi": 38.3,
-     "lo": 33.3,
+     "hi": 39.5,
+     "lo": 30.9,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 25.3
+    },
+    {
+     "date": "2027-01-04",
+     "hi": 39.4,
+     "lo": 34.3,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 23.9
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 25.0,
-    "feels": 25.5,
-    "hum": 54,
-    "wind": 4.9,
+    "t": 22.2,
+    "feels": 23.8,
+    "hum": 69,
+    "wind": 2.2,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "hi": 29.8,
+     "date": "2027-01-01",
+     "hi": 29.5,
      "lo": 20.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
-    },
-    {
-     "date": "2027-01-01",
-     "hi": 29.3,
-     "lo": 20.1,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 18.3
     },
     {
      "date": "2027-01-02",
-     "hi": 29.5,
-     "lo": 20.2,
+     "hi": 29.7,
+     "lo": 20.4,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 17.4
     },
     {
      "date": "2027-01-03",
-     "hi": 29.4,
-     "lo": 19.5,
+     "hi": 29.2,
+     "lo": 19.6,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.5
+     "gustMph": 15.9
     },
     {
      "date": "2027-01-04",
-     "hi": 29.5,
-     "lo": 19.4,
+     "hi": 29.4,
+     "lo": 19.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.4
+    },
+    {
+     "date": "2027-01-05",
+     "hi": 30.5,
+     "lo": 19.4,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.3
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 25.5,
-    "feels": 28.1,
-    "hum": 76,
-    "wind": 7.3,
+    "t": 23.0,
+    "feels": 26.5,
+    "hum": 88,
+    "wind": 3.5,
     "code": 3
    },
    "days": [
     {
-     "date": "2026-12-31",
-     "hi": 32.2,
-     "lo": 22.9,
-     "code": 3,
-     "rain": 20,
-     "rainMm": 0.0,
-     "gustMph": 18.1
-    },
-    {
      "date": "2027-01-01",
-     "hi": 31.4,
+     "hi": 31.3,
      "lo": 22.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.2
     },
     {
      "date": "2027-01-02",
      "hi": 31.4,
-     "lo": 21.3,
+     "lo": 21.5,
      "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 20.1
     },
     {
      "date": "2027-01-03",
-     "hi": 31.2,
+     "hi": 31.1,
      "lo": 21.9,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 17.2
     },
     {
      "date": "2027-01-04",
-     "hi": 30.4,
-     "lo": 20.6,
+     "hi": 30.8,
+     "lo": 20.7,
      "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 15.0
+    },
+    {
+     "date": "2027-01-05",
+     "hi": 30.8,
+     "lo": 20.5,
+     "code": 1,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 16.8
     }
    ],
    "alert": null
@@ -189,49 +189,77 @@
  "news": {
   "andhra": [
    {
-    "headline": "Crime in Kadapa district drops 19.08% in 2026",
+    "headline": "SVIMS to expand surgical, ICU and OP wings in 2027",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-in-kadapa-district-drops-1908-in-2026/article71876819.ece",
-    "time": "2026-12-31T21:24:14+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "NALCO proposes new aluminium plant in Vizianagaram district, seeks 2,000-acre land from government",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nalco-proposes-new-aluminium-plant-in-vizianagaram-district-seeks-2000-acre-land-from-government/article71875207.ece",
-    "time": "2026-12-31T21:09:23+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Six district hospitals in A.P. to get MRI, digital mammography equipment worth ₹52 crore",
-    "summary": "Digital mammography machines to be installed at district hospitals in Proddatur, Tenali, Anakapalli, Parvathipuram-Manyam, Atmakur and Hindupur, while Proddatur, Parvathipuram-Manyam, Hindupur, Atmakur and Tanuku…",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/six-district-hospitals-in-ap-to-get-mri-digital-mammography-equipment-worth-52-crore/article71877019.ece",
-    "time": "2026-12-31T21:06:48+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
+    "time": "2027-01-01T00:00:11+05:30",
     "source": "The Hindu"
    },
    {
     "headline": "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
     "summary": "Forest department says veterinary examination confirmed that the cub was healthy and stable; deploy beat officer and an assistant in the surroundings of the farmland anticipating the arrival of its mother",
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-cub-rescued-from-stray-dog-attack-in-sri-sathya-sai-district/article71876720.ece",
-    "time": "2026-12-31T21:05:15+05:30",
+    "time": "2026-12-31T23:58:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "SVIMS to expand surgical, ICU and OP wings in 2027",
+    "headline": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/svims-to-expand-surgical-icu-and-op-wings-in-2027/article71877042.ece",
-    "time": "2026-12-31T20:55:46+05:30",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-files-complaint-against-dalit-activist-for-blasphemous-comments-on-lord-venkateswara/article71877182.ece",
+    "time": "2026-12-31T23:56:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Cotton traders, ginning mills gear up for four-day nationwide strike from January 1",
-    "summary": "They are opposing the proposed self e-invoicing system under the new GST Reverse Charge Mechanism regulations, arguing that it will increase compliance requirements and operational difficulties",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/cotton-traders-ginning-mills-gear-up-for-four-day-nationwide-strike-from-january-1/article71877187.ece",
-    "time": "2026-12-31T20:54:05+05:30",
+    "headline": "Nellore Collector prefers books over bouquets for New Year",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-collector-prefers-books-over-bouquets-for-new-year/article71876885.ece",
+    "time": "2026-12-31T23:50:29+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Crime in Kadapa district drops 19.08% in 2026",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-in-kadapa-district-drops-1908-in-2026/article71876819.ece",
+    "time": "2026-12-31T23:48:39+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Reliance Industries donates ₹3 crore to TTD’s Sri Venkateswara Annaprasadam Trust",
+    "summary": "Donations from devotees and organisations are instrumental in sustaining the service uninterruptedly, says TTD official",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/reliance-industries-donates-3-crore-to-ttds-sri-venkateswara-annaprasadam-trust/article71877210.ece",
+    "time": "2026-12-31T21:54:48+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Hyderabad rings in 2027 with parties at every turn",
+    "summary": "Social media invitations, private gigs and community celebrations add to the festive buzz, while Necklace Road, ITC Kohenur and other popular stretches drew large crowds",
+    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-rings-in-2027-with-parties-at-every-turn/article71877728.ece",
+    "time": "2027-01-01T00:10:37+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "2026, a year of supersized Hyderabad and super-bureaucrats",
+    "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialised enforcement agencies like TG SAFE,…",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+    "time": "2026-12-31T22:14:43+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "SECI proposes ₹5,000-crore renewable energy project in Bhadradri Kothagudem district",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
+    "time": "2026-12-31T21:31:26+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
+    "time": "2026-12-31T21:27:53+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
     "summary": "",
@@ -245,77 +273,49 @@
     "link": "https://www.thehindu.com/news/cities/Hyderabad/carbon-credits-issued-from-gasification-project-at-cement-plant-in-tg/article71876563.ece",
     "time": "2026-12-31T21:04:18+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "NIUM, HYDRAA sign deal to protect heritage water structures",
-    "summary": "NIUM and HYDRAA sign MoU",
-    "link": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece",
-    "time": "2026-12-31T20:53:29+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "South Central Railway earned ₹5,065 crore in passenger revenue, carried 21.9 crore passengers in 2026",
-    "summary": "New projects sanctioned during 2026 included third and fourth lines on the Secunderabad–Kazipet and Wadi–Guntakal sections and a new line between Adilabad and Gadchandur",
-    "link": "https://www.thehindu.com/news/national/telangana/year-ender-scr-carries-219-cr-passengers-earns-a-record-5065-cr-revenue/article71876208.ece",
-    "time": "2026-12-31T20:43:18+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "New apartments may need provision for piped gas connections",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/new-apartments-may-need-provision-for-piped-gas-connections/article71876441.ece",
-    "time": "2026-12-31T20:37:42+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Telangana Discoms sign PPA to procure power to be generated by 800 MW STPP",
-    "summary": "Commercial operation of the project expected to commence by April 2029",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-discoms-sign-ppa-to-procure-power-to-be-generated-by-800-mw-stpp/article71876665.ece",
-    "time": "2026-12-31T20:33:14+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+    "headline": "New Year celebrations LIVE: India rings in 2027",
+    "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+    "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
+    "time": "2027-01-01T02:05:16+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
+    "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
+    "time": "2027-01-01T01:13:44+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
+    "summary": "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
+    "link": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
+    "time": "2027-01-01T01:11:11+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
+    "summary": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
+    "link": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
+    "time": "2027-01-01T01:03:34+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+    "summary": "With five labourers from Jammu and Kashmir feared buried in snow after an avalanche struck the forest at Khajua panchayat in Chamba district, efforts are underway to trace them",
+    "link": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
+    "time": "2027-01-01T00:58:33+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Chennai rings in 2027 with celebrations; elaborate police security in place",
     "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
-    "time": "2026-12-31T21:27:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "4.19 crore women are now Lakhpati Didis: Shivraj Singh Chouhan",
-    "summary": "The Minister said the government had, in August 2023, set a target of two crore women enrolled with the SHGs who will earn at least ₹1 lakh per annum; this target was increased to three crore in 2024 and subsequently to…",
-    "link": "https://www.thehindu.com/news/national/419-crore-women-are-now-lakhpati-didis-shivraj-singh-chouhan/article71876841.ece",
-    "time": "2026-12-31T21:26:27+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "AICC-appointed government-party coordination committee faces strong headwinds in Keralam",
-    "summary": "K. Muraleedharan appears to echo Satheesan’s line that the committee will limit itself to broad policy, while daily governance would remain the top political executive’s sole preserve",
-    "link": "https://www.thehindu.com/news/national/kerala/aicc-appointed-government-party-coordination-committee-faces-strong-headwinds-in-keralam/article71876254.ece",
-    "time": "2026-12-31T21:25:55+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Crime in Kadapa district drops 19.08% in 2026",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-in-kadapa-district-drops-1908-in-2026/article71876819.ece",
-    "time": "2026-12-31T21:24:14+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Pencil Kore’s death: Inquiry finds severe injury led to death, says tusker should have been ‘stabilised before transport’",
-    "summary": "The post-mortem attributed the death to trauma-related shock, followed by damage to multiple organs and, finally, failure of the heart and lungs",
-    "link": "https://www.thehindu.com/news/national/karnataka/pencil-kores-death-inquiry-finds-severe-injury-led-to-death-says-tusker-should-have-been-stabilised-before-transport/article71877277.ece",
-    "time": "2026-12-31T21:21:27+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
-    "summary": "Prisoners attack policemen with stones, bricks injuring four police personnel",
-    "link": "https://www.thehindu.com/news/national/tamil-nadu/fresh-rioting-inside-madurai-central-prison-two-prisoners-injured-as-police-open-fire/article71876362.ece",
-    "time": "2026-12-31T21:17:41+05:30",
+    "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
+    "time": "2027-01-01T00:57:34+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Why has the US banned Chinese cars?",
-    "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-    "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-    "time": "2026-12-31T15:16:36+00:00",
+    "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
+    "time": "2026-12-31T21:12:28+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
-    "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+    "headline": "'The toughest year for Cubans' - BBC reports from Havana",
+    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
+    "time": "2026-12-31T21:09:02+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-    "time": "2026-12-31T14:55:56+00:00",
+    "time": "2026-12-31T20:15:31+00:00",
     "source": "BBC News"
    },
    {
     "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-    "summary": "More than 25,000 customers statewide were without electricity and hundreds of flights were delayed Thursday morning.",
+    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-    "time": "2026-12-31T14:48:18+00:00",
+    "time": "2026-12-31T18:59:27+00:00",
     "source": "BBC News"
    },
    {
     "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
     "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
     "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-    "time": "2026-12-31T13:29:33+00:00",
+    "time": "2026-12-31T17:53:40+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-    "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-    "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
-    "time": "2026-12-31T12:33:17+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-    "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
-    "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
-    "time": "2026-12-31T11:08:35+00:00",
+    "headline": "'This is no way to live': Cubans call for change after US strikes",
+    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
+    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
+    "time": "2026-12-31T17:51:20+00:00",
     "source": "BBC News"
    }
   ]
