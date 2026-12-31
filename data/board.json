@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T00:34:48.088881+00:00",
+ "updatedAt": "2026-12-31T07:42:54.342040+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,57 +8,57 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 32.3,
-    "feels": 24.8,
-    "hum": 79,
-    "wind": 7.0,
+    "t": 30.0,
+    "feels": 20.5,
+    "hum": 70,
+    "wind": 10.3,
     "code": 0
    },
    "days": [
     {
-     "date": "2026-12-30",
-     "hi": 36.4,
-     "lo": 31.4,
-     "code": 73,
-     "rain": 13,
-     "rainMm": 1.4,
-     "gustMph": 26.4
-    },
-    {
      "date": "2026-12-31",
-     "hi": 38.6,
-     "lo": 30.9,
+     "hi": 38.4,
+     "lo": 29.8,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 27.2
+     "gustMph": 27.7
     },
     {
      "date": "2027-01-01",
-     "hi": 44.3,
-     "lo": 31.3,
+     "hi": 40.4,
+     "lo": 31.8,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 20.6
     },
     {
      "date": "2027-01-02",
-     "hi": 39.3,
-     "lo": 35.5,
-     "code": 85,
-     "rain": 47,
-     "rainMm": 1.0,
-     "gustMph": 24.6
+     "hi": 41.5,
+     "lo": 33.4,
+     "code": 51,
+     "rain": 27,
+     "rainMm": 0.2,
+     "gustMph": 20.1
     },
     {
      "date": "2027-01-03",
-     "hi": 41.0,
-     "lo": 31.8,
-     "code": 2,
-     "rain": 22,
+     "hi": 39.1,
+     "lo": 30.7,
+     "code": 0,
+     "rain": 15,
      "rainMm": 0.0,
-     "gustMph": 28.0
+     "gustMph": 25.5
+    },
+    {
+     "date": "2027-01-04",
+     "hi": 35.9,
+     "lo": 32.3,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 24.6
     }
    ],
    "alert": null
@@ -69,35 +69,35 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 21.4,
-    "feels": 23.7,
-    "hum": 81,
-    "wind": 2.8,
+    "t": 29.4,
+    "feels": 30.7,
+    "hum": 40,
+    "wind": 5.5,
     "code": 0
    },
    "days": [
     {
      "date": "2026-12-31",
-     "hi": 30.9,
-     "lo": 21.2,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 17.2
-    },
-    {
-     "date": "2027-01-01",
      "hi": 29.9,
-     "lo": 20.2,
+     "lo": 20.6,
      "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 17.9
+    },
+    {
+     "date": "2027-01-01",
+     "hi": 29.4,
+     "lo": 19.9,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.8
     },
     {
      "date": "2027-01-02",
-     "hi": 29.8,
-     "lo": 20.7,
+     "hi": 30.0,
+     "lo": 20.2,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
@@ -105,21 +105,21 @@
     },
     {
      "date": "2027-01-03",
-     "hi": 29.7,
-     "lo": 19.6,
-     "code": 3,
+     "hi": 29.4,
+     "lo": 19.5,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 15.4
     },
     {
      "date": "2027-01-04",
-     "hi": 29.1,
-     "lo": 19.3,
+     "hi": 29.0,
+     "lo": 19.2,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.1
+     "gustMph": 15.4
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 22.9,
-    "feels": 27.3,
-    "hum": 98,
-    "wind": 3.3,
-    "code": 0
+    "t": 31.4,
+    "feels": 34.0,
+    "hum": 47,
+    "wind": 5.9,
+    "code": 1
    },
    "days": [
     {
      "date": "2026-12-31",
-     "hi": 32.3,
+     "hi": 32.1,
      "lo": 22.9,
      "code": 3,
-     "rain": 8,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 19.2
     },
     {
      "date": "2027-01-01",
-     "hi": 31.9,
+     "hi": 31.3,
      "lo": 22.1,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.6
+     "gustMph": 15.4
     },
     {
      "date": "2027-01-02",
-     "hi": 31.7,
-     "lo": 21.3,
-     "code": 2,
+     "hi": 31.5,
+     "lo": 21.2,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.9
+     "gustMph": 19.5
     },
     {
      "date": "2027-01-03",
-     "hi": 31.0,
-     "lo": 21.6,
+     "hi": 31.1,
+     "lo": 21.8,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 16.8
     },
     {
      "date": "2027-01-04",
-     "hi": 30.4,
-     "lo": 20.7,
+     "hi": 30.5,
+     "lo": 20.8,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.8
+     "gustMph": 17.2
     }
    ],
    "alert": null
@@ -189,133 +189,133 @@
  "news": {
   "andhra": [
    {
-    "headline": "35,000 devotees relinquish Bhavani Deeksha at Kanaka Durga temple in Vijayawada",
-    "summary": "Police are monitoring the rush through drones and CCTVs as Bhavanis make a beeline for Indrakeeladri to relinquish their vows",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/35000-devotees-relinquish-bhavani-deeksha-at-kanaka-durga-temple-in-vijayawada/article71871641.ece",
-    "time": "2026-12-31T00:22:37+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Nellore district records 32.21% drop in crime in 2026",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-district-records-3221-drop-in-crime-in-2026/article71873317.ece",
-    "time": "2026-12-30T23:49:20+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Call to strengthen monitoring system to prevent granite quarry accidents",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/call-to-strengthen-monitoring-system-to-prevent-granite-quarry-accidents/article71873744.ece",
-    "time": "2026-12-30T23:47:21+05:30",
+    "headline": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+    "summary": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece",
+    "time": "2026-12-31T13:02:16+05:30",
     "source": "The Hindu"
    },
    {
     "headline": "Andhra student found murdered in JNU hostel room; no weapon recovered, police probe circumstances",
     "summary": "Third-year B.Tech student Ravi was found dead with a head injury in Barak Hostel; students living in the same corridor say they heard no noise or disturbance, while ABVP protests and seeks a time-bound inquiry.",
     "link": "https://www.thehindu.com/news/cities/Delhi/jnu-student-found-dead-with-head-injury-at-barak-hostel-police-probe-under-way/article71872087.ece",
-    "time": "2026-12-30T23:04:43+05:30",
+    "time": "2026-12-31T12:33:08+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Police arrest Kakani ahead of Nellore barrage march",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/police-arrest-kakani-ahead-of-nellore-barrage-march/article71873085.ece",
-    "time": "2026-12-30T21:28:59+05:30",
+    "headline": "Kanchi seer Vijayendra Saraswati calls for spiritually enriching Godavari Pushkarams",
+    "summary": "Kanchi Kamakoti Peetham seer Sri Vijayendra Saraswati asks for drinking water, shade and facilities for elderly pilgrims, and less plastic along the river",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/kanchi-seer-vijayendra-saraswati-calls-for-spiritually-enriching-godavari-pushkarams/article71875369.ece",
+    "time": "2026-12-31T12:29:58+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "West Godavari Collector submits ₹4,882-crore plan for irrigation upgrades",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/west-godavari-collector-submits-4882-crore-dpr-for-irrigation-upgrades/article71872822.ece",
-    "time": "2026-12-30T21:16:58+05:30",
+    "headline": "Karnataka bioenergy board proposes co-ordinated development with Andhra Pradesh",
+    "summary": "Board Chairperson S. E. Sudheendra meets AP Deputy Chief Minister Pawan Kalyan in Mangaluru for an elaborate discussion",
+    "link": "https://www.thehindu.com/news/cities/Mangalore/karnataka-bioenergy-board-proposes-co-ordinated-development-with-andhra-pradesh/article71875520.ece",
+    "time": "2026-12-31T12:28:43+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Crime rate declined in Guntur district by 5.34% in 2026",
+    "summary": "Property offences dropped by 14.44%, crimes against women by 20.20% and cheating cases by 20.28%, says SP, attributing it to preventive policing, public awareness programmes and strict enforcement measures",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-rate-declined-in-guntur-district-by-534-in-2026/article71872314.ece",
+    "time": "2026-12-31T11:13:52+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Vizag’s Kailasagiri set for new 1.25-km ropeway by 2028",
+    "summary": "The upcoming facility will deploy a modern Mono Detachable Gondola (MDG) system spanning approximately 1.25 km across three terminals",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/vizags-kailasagiri-set-for-new-125-km-ropeway-by-2028/article71875133.ece",
+    "time": "2026-12-31T10:22:53+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
+    "headline": "Jagga Reddy threatens to choose independent path if Congress ignores his contribution",
+    "summary": "He recalls Telangana CM Revanth Reddy’s help despite differences in some political views",
+    "link": "https://www.thehindu.com/news/national/telangana/jagga-reddy-threatens-to-choose-independent-path-if-congress-ignores-his-contribution/article71875643.ece",
+    "time": "2026-12-31T12:35:41+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Year-ender: 2026, a year of supersized Hyderabad and super-bureaucrats",
+    "summary": "The city lost its democratic voice in the process of spatial rezoning. It was also the year when civic enforcement appeared to become more vigorous with newly-created specialised enforcement agencies like TG SAFE,…",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/year-ender-2026-a-year-of-supersized-hyderabad-and-super-bureaucrats/article71875466.ece",
+    "time": "2026-12-31T12:12:14+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "All Nipah contacts in Jagtial released from quarantine",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/all-nipah-contacts-in-jagtial-released-from-quarantine/article71873490.ece",
+    "time": "2026-12-31T10:27:16+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Academia must reinvent itself to harness AI revolution, says Cyient chief",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/telangana/academia-must-reinvent-itself-to-harness-ai-revolution-says-cyient-chief/article71869375.ece",
+    "time": "2026-12-31T09:06:40+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Infra push, conservation and early summer preparedness in focus for Hyderabad water board",
+    "summary": "The Godavari Phase II and III project, launched in September 2025 at a cost of ₹7,360 crore, aims to bring 20 tmc ft of water from Mallannasagar, of which 17.5 tmc or about 300 mgd water has been earmarked for drinking…",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/infra-push-conservation-and-early-summer-preparedness-in-focus-for-hyderabad-water-board/article71872834.ece",
+    "time": "2026-12-31T06:42:38+05:30",
+    "source": "The Hindu"
+   },
+   {
     "headline": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
     "summary": "The petitioner held a meagre 2.41% of shares in the M/s Sadguru Healthcare Services Private Limited accused of being behind the human egg donation racket",
     "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece",
     "time": "2026-12-31T04:20:37+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "TIFR researchers’ study opens door to affordable treatment for rare immune disorder",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/tifr-researchers-study-opens-door-to-affordable-treatment-for-rare-immune-disorder/article71872550.ece",
-    "time": "2026-12-31T00:17:09+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Traffic restrictions on New Year’s eve",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/traffic-restrictions-on-new-years-eve/article71873810.ece",
-    "time": "2026-12-30T23:40:11+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "CM offers probe by sitting High Court judge into everyone’s role in oocyte controversy",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/cm-offers-probe-by-sitting-high-court-judge-into-role-of-ktrs-and-his-family-in-oocyte-controversy/article71873913.ece",
-    "time": "2026-12-30T23:16:40+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "‘Govt. will not remain silent if women’s health and dignity are exploited’",
-    "summary": "CM urges BRS leader to ensure surrender of Gadde Suryakiran",
-    "link": "https://www.thehindu.com/news/national/telangana/govt-will-not-remain-silent-if-womens-health-and-dignity-are-exploited-cm/article71874031.ece",
-    "time": "2026-12-30T23:11:18+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "KTR denies involvement in illegal egg trade, demands probe into all fertility centres",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/ktr-denies-involvement-in-illegal-egg-trade-demands-probe-into-all-fertility-centres/article71873882.ece",
-    "time": "2026-12-30T22:09:03+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
-    "summary": "The issue came to the fore when the association refused to provide four vehicles for the Governor’s December 27-28 visit, citing outstanding payments",
-    "link": "https://www.thehindu.com/news/national/uttarakhand/uttarakhand-governors-intervention-clears-long-pending-dues-of-corbett-safari-operators/article71873884.ece",
-    "time": "2026-12-31T04:32:14+05:30",
+    "headline": "Maharashtra FDA suspends licences of 39 food establishments; Burger King, Zepto, Blinkit outlets among those facing action in Mumbai",
+    "summary": "The FDA conducted 115 inspections across Maharashtra, cancelled three licences or registrations, and seized food stock worth ₹16.59 lakh; 24 people were arrested in a crackdown on prohibited food products",
+    "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-fda-suspends-licences-of-39-food-establishments-burger-king-zepto-blinkit-outlets-among-those-facing-action-in-mumbai/article71875560.ece",
+    "time": "2026-12-31T13:02:40+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
-    "summary": "The petitioner held a meagre 2.41% of shares in the M/s Sadguru Healthcare Services Private Limited accused of being behind the human egg donation racket",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-hc-to-pronounce-orders-in-shailimas-plea-for-protection-from-arrest-in-human-oocyte-racket-cases/article71873604.ece",
-    "time": "2026-12-31T04:20:37+05:30",
+    "headline": "Villupuram police shoot murder accused in leg after attack on sub-inspector",
+    "summary": "The incident occurred when Bharath, the sixth accused in the murder of Kaviarasan, was taken by a special team to Vettappur to recover a machete allegedly used in the murder.",
+    "link": "https://www.thehindu.com/news/national/tamil-nadu/villupuram-police-shoot-murder-accused-in-leg-after-attack-on-sub-inspector/article71875495.ece",
+    "time": "2026-12-31T13:02:25+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Congress coordination panel: Managing power equations, preparing for 2028 polls",
-    "summary": "Congress forms a five-member Karnataka coordination panel to institutionalise decision-making, bridge party-government gaps, and sharpen 2028 electoral preparation",
-    "link": "https://www.thehindu.com/news/national/karnataka/congress-coordination-panel-managing-power-equations-preparing-for-2028-polls/article71872474.ece",
-    "time": "2026-12-31T04:15:02+05:30",
+    "headline": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38%",
+    "summary": "Cybercrime cases also go up, says SP Vikrant Patil, but crimes against women and road accidents fall",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-falls-12-in-kurnool-district-in-2026-murders-rise-by-nearly-38/article71875666.ece",
+    "time": "2026-12-31T13:02:16+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Modi writes to Jayakumar’s wife offering condolence",
-    "summary": "In his letter, Mr. Modi said Jayakumar had a distinguished career in public service and made valuable contributions to the administration of Keralam",
-    "link": "https://www.thehindu.com/news/national/kerala/modi-writes-to-jayakumars-wife-offering-condolence/article71873475.ece",
-    "time": "2026-12-31T04:12:37+05:30",
+    "headline": "K. Thomas Oommen, veteran journalist and educator, dies",
+    "summary": "Popularly known as KTO among generations of journalism students, he served as Dean of Asian College of Journalism and Dean of Indian Institute of Mass Communication, among several other key positions",
+    "link": "https://www.thehindu.com/news/national/kerala/k-thomas-oommen-veteran-journalist-and-educator-dies/article71871781.ece",
+    "time": "2026-12-31T12:56:42+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
-    "summary": "Odisha Chief Secretary Anu Garg has been authorised to file an affidavit before Mahanadi Water Dispute Tribunal (MWDT) by December 31, 2026 (Thursday)",
-    "link": "https://www.thehindu.com/news/national/odisha/odisha-cabinet-approves-agreement-reached-between-odisha-chhattisgarh-cms-on-mahanadi-water-sharing/article71873993.ece",
-    "time": "2026-12-31T03:48:48+05:30",
+    "headline": "Justice Satish Chandra Sharma: A short walk from the Supreme Court to the Delimitation Commission",
+    "summary": "Justice Sharma, who was born on November 30,1961 at Bhopal in Madhya Pradesh, brings wide experience on the Bench to the Delimitation Commission",
+    "link": "https://www.thehindu.com/news/national/justice-satish-chandra-sharma-a-short-walk-from-the-supreme-court-to-the-delimitation-commission/article71875689.ece",
+    "time": "2026-12-31T12:54:21+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
-    "summary": "He emphasises on two non-negotiable points of 1.74 MAF non-monsoon flow and immediate stoppage of the barrages ‘illegally’ undertaken by Chhattisgarh on Mahanadi River",
-    "link": "https://www.thehindu.com/news/national/odisha/naveen-patnaik-again-warns-against-compromising-odisha-interest-in-mahanadi-water-sharing/article71873631.ece",
-    "time": "2026-12-31T03:41:44+05:30",
+    "headline": "2.5 crore books, AI-recreated Chief Ministers to feature in Keralam Assembly literary fest",
+    "summary": "LiL Fest 2027, formerly known as Kerala Legislative International Book Festival (KLIBF), to held from January 7 to January 13",
+    "link": "https://www.thehindu.com/news/national/kerala/25-crore-books-ai-recreated-chief-ministers-to-feature-in-keralam-assembly-literary-fest/article71875706.ece",
+    "time": "2026-12-31T12:51:27+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "The 'quiet' Indian films that made a mark in 2026",
-    "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-    "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o",
-    "time": "2026-12-30T23:17:53+00:00",
+    "headline": "Trump signs legislation to ban Chinese cars from US market",
+    "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+    "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o",
+    "time": "2026-12-31T07:20:23+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-    "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+    "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
+    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-    "time": "2026-12-30T21:03:27+00:00",
+    "time": "2026-12-31T06:49:42+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Watch: On the ground in Cuba after US strikes",
-    "summary": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
-    "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro",
-    "time": "2026-12-30T19:59:03+00:00",
+    "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+    "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+    "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o",
+    "time": "2026-12-31T06:32:41+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-    "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-    "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
-    "time": "2026-12-30T19:17:46+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-    "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-    "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
-    "time": "2026-12-30T18:49:24+00:00",
-    "source": "BBC News"
-   },
-   {
-    "headline": "California reels from another winter storm as New Year's parade faces uncertainty",
-    "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+    "headline": "California's Rose Parade postponed for first time ever over relentless storm",
+    "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
     "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-    "time": "2026-12-30T18:09:22+00:00",
+    "time": "2026-12-31T02:19:56+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+    "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+    "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+    "time": "2026-12-31T01:52:39+00:00",
+    "source": "BBC News"
+   },
+   {
+    "headline": "Bishop says more than 30 Christians beheaded in Mozambique",
+    "summary": "The latest attacks have drawn condemnation from countries around the world.",
+    "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+    "time": "2026-12-31T01:16:09+00:00",
     "source": "BBC News"
    }
   ]
