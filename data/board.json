@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T21:48:56.354725+00:00",
+ "updatedAt": "2027-01-01T02:28:24.948412+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,10 +8,10 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 34.3,
-    "feels": 27.2,
-    "hum": 70,
-    "wind": 5.6,
+    "t": 31.8,
+    "feels": 25.3,
+    "hum": 74,
+    "wind": 3.9,
     "code": 0
    },
    "days": [
@@ -26,39 +26,39 @@
     },
     {
      "date": "2027-01-01",
-     "hi": 41.3,
-     "lo": 26.6,
+     "hi": 41.2,
+     "lo": 27.8,
      "code": 3,
-     "rain": 5,
+     "rain": 4,
      "rainMm": 0.0,
-     "gustMph": 20.4
+     "gustMph": 20.1
     },
     {
      "date": "2027-01-02",
-     "hi": 40.3,
-     "lo": 32.0,
-     "code": 51,
-     "rain": 8,
-     "rainMm": 0.7,
-     "gustMph": 18.6
-    },
-    {
-     "date": "2027-01-03",
-     "hi": 39.5,
-     "lo": 30.9,
-     "code": 0,
-     "rain": 0,
-     "rainMm": 0.0,
+     "hi": 40.0,
+     "lo": 31.9,
+     "code": 73,
+     "rain": 36,
+     "rainMm": 2.2,
      "gustMph": 25.3
     },
     {
-     "date": "2027-01-04",
-     "hi": 39.4,
-     "lo": 34.3,
-     "code": 2,
+     "date": "2027-01-03",
+     "hi": 39.9,
+     "lo": 31.0,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 23.9
+     "gustMph": 22.8
+    },
+    {
+     "date": "2027-01-04",
+     "hi": 40.6,
+     "lo": 33.5,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 22.1
     }
    ],
    "alert": null
@@ -69,44 +69,44 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 22.2,
-    "feels": 23.8,
-    "hum": 69,
-    "wind": 2.2,
+    "t": 20.7,
+    "feels": 22.9,
+    "hum": 85,
+    "wind": 3.6,
     "code": 3
    },
    "days": [
     {
      "date": "2027-01-01",
-     "hi": 29.5,
-     "lo": 20.6,
+     "hi": 29.3,
+     "lo": 20.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.3
+     "gustMph": 18.6
     },
     {
      "date": "2027-01-02",
-     "hi": 29.7,
-     "lo": 20.4,
+     "hi": 29.2,
+     "lo": 20.1,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.4
+     "gustMph": 17.7
     },
     {
      "date": "2027-01-03",
-     "hi": 29.2,
-     "lo": 19.6,
+     "hi": 29.0,
+     "lo": 19.3,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.9
+     "gustMph": 16.3
     },
     {
      "date": "2027-01-04",
      "hi": 29.4,
-     "lo": 19.1,
+     "lo": 19.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
@@ -114,12 +114,12 @@
     },
     {
      "date": "2027-01-05",
-     "hi": 30.5,
-     "lo": 19.4,
+     "hi": 30.6,
+     "lo": 19.3,
      "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.3
+     "gustMph": 16.6
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 23.0,
-    "feels": 26.5,
-    "hum": 88,
-    "wind": 3.5,
-    "code": 3
+    "t": 23.5,
+    "feels": 26.6,
+    "hum": 87,
+    "wind": 5.7,
+    "code": 2
    },
    "days": [
     {
      "date": "2027-01-01",
-     "hi": 31.3,
-     "lo": 22.2,
+     "hi": 31.0,
+     "lo": 22.1,
      "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 15.2
-    },
-    {
-     "date": "2027-01-02",
-     "hi": 31.4,
-     "lo": 21.5,
-     "code": 2,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 20.1
-    },
-    {
-     "date": "2027-01-03",
-     "hi": 31.1,
-     "lo": 21.9,
-     "code": 1,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 17.2
-    },
-    {
-     "date": "2027-01-04",
-     "hi": 30.8,
-     "lo": 20.7,
-     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.0
     },
     {
-     "date": "2027-01-05",
-     "hi": 30.8,
-     "lo": 20.5,
+     "date": "2027-01-02",
+     "hi": 31.1,
+     "lo": 21.5,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 19.0
+    },
+    {
+     "date": "2027-01-03",
+     "hi": 31.0,
+     "lo": 21.8,
      "code": 1,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 16.8
+     "gustMph": 18.1
+    },
+    {
+     "date": "2027-01-04",
+     "hi": 30.3,
+     "lo": 20.7,
+     "code": 0,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 14.8
+    },
+    {
+     "date": "2027-01-05",
+     "hi": 31.0,
+     "lo": 19.8,
+     "code": 2,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 15.4
     }
    ],
    "alert": null
@@ -188,6 +188,34 @@
  ],
  "news": {
   "andhra": [
+   {
+    "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
+    "summary": "NTR District stands fourth in State Domestic Product, with a per capita income of ₹3,50,987 crore, while it occupies third place in Gross District Domestic Product, says Collector Lakshmisha",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece",
+    "time": "2027-01-01T07:02:54+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
+    "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday…",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece",
+    "time": "2027-01-01T06:44:27+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "JNTUA V-C conferred with National Technological University Promotion Award",
+    "summary": "The recognition acknowledges H. Sudarsana Rao’s valuable contributions, visionary academic leadership and dedicated efforts towards promoting green initiatives, environmental protection, sustainable development and…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/jntua-v-c-conferred-with-national-technological-university-promotion-award/article71876436.ece",
+    "time": "2027-01-01T00:05:31+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Inquiry ordered into ‘sexual abuse’ of inmates at Observation Home in Vijayawada",
+    "summary": "SHRC serves notice on police authorities after its Chairperson Justice M. Satyanarayana Murthy, during an inspection on December 22, found other irregularities at the facility manned by the Department of Juvenile…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-shrc-serves-notices-on-police-over-child-rights-violations-at-observation-home/article71876381.ece",
+    "time": "2027-01-01T00:03:47+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "SVIMS to expand surgical, ICU and OP wings in 2027",
     "summary": "",
@@ -201,37 +229,30 @@
     "link": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-cub-rescued-from-stray-dog-attack-in-sri-sathya-sai-district/article71876720.ece",
     "time": "2026-12-31T23:58:16+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "BJP files complaint against Dalit activist for ‘blasphemous’ comments on Lord Venkateswara",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-files-complaint-against-dalit-activist-for-blasphemous-comments-on-lord-venkateswara/article71877182.ece",
-    "time": "2026-12-31T23:56:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Nellore Collector prefers books over bouquets for New Year",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/nellore-collector-prefers-books-over-bouquets-for-new-year/article71876885.ece",
-    "time": "2026-12-31T23:50:29+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Crime in Kadapa district drops 19.08% in 2026",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/crime-in-kadapa-district-drops-1908-in-2026/article71876819.ece",
-    "time": "2026-12-31T23:48:39+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Reliance Industries donates ₹3 crore to TTD’s Sri Venkateswara Annaprasadam Trust",
-    "summary": "Donations from devotees and organisations are instrumental in sustaining the service uninterruptedly, says TTD official",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/reliance-industries-donates-3-crore-to-ttds-sri-venkateswara-annaprasadam-trust/article71877210.ece",
-    "time": "2026-12-31T21:54:48+05:30",
-    "source": "The Hindu"
    }
   ],
   "telangana": [
+   {
+    "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
+    "summary": "The acquisition involved the purchase of L&T’s entire equity stake for ₹1,461.47 crore and the proposed refinancing of outstanding debt amounting to ₹13,538.53 crore — details yet to be made public",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
+    "time": "2027-01-01T06:36:57+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
+    "summary": "From brick kilns and construction sites to makeshift labour camps, bonded workers in Telangana are being rescued from years of exploitation. But the numbers tell a complicated story: of the 357 workers rescued between…",
+    "link": "https://www.thehindu.com/news/national/telangana/the-crisis-of-bonded-labour-in-telangana-breaking-free-falling-through-the-cracks/article71877826.ece",
+    "time": "2027-01-01T06:35:03+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Oocyte racket: lookout circular issued against Kalvakuntla Shailima",
+    "summary": "Ms. Shailima had approached the Telangana High Court seeking protection from coercive action and challenging multiple FIRs registered in connection with the alleged racket",
+    "link": "https://www.thehindu.com/news/national/telangana/oocyte-racket-lookout-circular-issued-against-kalvakuntla-shailima/article71877607.ece",
+    "time": "2027-01-01T04:04:20+05:30",
+    "source": "The Hindu"
+   },
    {
     "headline": "Hyderabad rings in 2027 with parties at every turn",
     "summary": "Social media invitations, private gigs and community celebrations add to the festive buzz, while Necklace Road, ITC Kohenur and other popular stretches drew large crowds",
@@ -252,74 +273,60 @@
     "link": "https://www.thehindu.com/news/national/telangana/seci-proposes-5000-crore-renewable-energy-project-in-bhadradri-kothagudem-district/article71877347.ece",
     "time": "2026-12-31T21:31:26+05:30",
     "source": "The Hindu"
-   },
-   {
-    "headline": "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/telangana/justice-tapabrata-chakraborty-appointed-as-chief-justice-of-telangana-high-court/article71877281.ece",
-    "time": "2026-12-31T21:27:53+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/big-decisions-ahead-in-2027-for-hyderabad-metro-rail-expansion/article71875588.ece",
-    "time": "2026-12-31T21:07:03+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Carbon credits issued from gasification project at cement plant in TG",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/carbon-credits-issued-from-gasification-project-at-cement-plant-in-tg/article71876563.ece",
-    "time": "2026-12-31T21:04:18+05:30",
-    "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "New Year celebrations LIVE: India rings in 2027",
-    "summary": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-    "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece",
-    "time": "2027-01-01T02:05:16+05:30",
+    "headline": "J&K avalanche LIVE updates: Avalanche warning sounded for 12 districts of Jammu and Kashmir",
+    "summary": "At least 31 people were killed and 25 others were reported missing after avalanches buried the snowbound, high-altitude Gund Gul Sheikh village in north Kashmir’s Bandipora",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece",
+    "time": "2027-01-01T07:44:57+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "J&K avalanche updates on December 31, 2026: 31 people dead, 25 missing; rescue efforts continue in Gurez",
-    "summary": "PM Modi announces ₹2 lakh ex-gratia for the families of those dead and ₹50,000 for those injured; J&K CM Omar Abdullah meets Amit Shah, seeks additional NDRF teams, helicopters for avalanche rescue operations",
-    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-avalanche-weather-today-live-updates-december-31-2026/article71875826.ece",
-    "time": "2027-01-01T01:13:44+05:30",
+    "headline": "Firing incidents, extortion and death threats put Bollywood’s security under spotlight in 2026",
+    "summary": "From attacks targeting Rohit Shetty, Tiger Shroff and Ekta Kapoor’s Balaji Telefilms to extortion demands against prominent actors, the year saw several incidents allegedly linked to the Lawrence Bishnoi syndicate",
+    "link": "https://www.thehindu.com/news/national/maharashtra/firing-incidents-extortion-and-death-threats-put-bollywoods-security-under-spotlight-in-2026/article71877713.ece",
+    "time": "2027-01-01T07:43:51+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt",
-    "summary": "Women and Child Development department Secretary Mrinalini Darswal stressed the need to adopt a zero-tolerance approach towards child marriage",
-    "link": "https://www.thehindu.com/news/national/odisha/women-from-families-where-child-marriage-is-detected-wont-be-considered-for-subhadra-scheme-odisha-govt/article71877365.ece",
-    "time": "2027-01-01T01:11:11+05:30",
+    "headline": "Maharashtra Census 2027: self-registration from January 10, enumerator visits from January 25",
+    "summary": "For families that do not use self-enumeration, enumerators will collect information during visits at homes, Dr. Nirupama Dange, Director of Census Operations for Maharashtra, said",
+    "link": "https://www.thehindu.com/news/national/maharashtra/maharashtra-census-2027-self-registration-from-january-10-enumerator-visits-from-january-25/article71875943.ece",
+    "time": "2027-01-01T07:30:44+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "P.C. Mody relinquishes charge as Rajya Sabha Secretary General",
-    "summary": "The former Indian Revenue Service officer held the post of Secretary General from November 2021",
-    "link": "https://www.thehindu.com/news/national/pc-mody-relinquishes-charge-as-rajya-sabha-secretary-general/article71877860.ece",
-    "time": "2027-01-01T01:03:34+05:30",
+    "headline": "December avalanches unusual for Gurez with 65% incidents reported in Feb.-March in past: Prof. Romshoo",
+    "summary": "He said Gurez and adjoining areas have historically been vulnerable to snow avalanches owing to their peculiar topography, steep slopes and heavy winter snow",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/december-avalanches-unusual-for-gurez-with-65incidents-reported-in-feb-march-in-past-prof-romshoo/article71877589.ece",
+    "time": "2027-01-01T07:22:34+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
-    "summary": "With five labourers from Jammu and Kashmir feared buried in snow after an avalanche struck the forest at Khajua panchayat in Chamba district, efforts are underway to trace them",
-    "link": "https://www.thehindu.com/news/national/himachal-pradesh/snowfall-forces-closure-of-240-roads-in-himachal-no-trace-of-missing-labourers-in-chamba/article71877759.ece",
-    "time": "2027-01-01T00:58:33+05:30",
+    "headline": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+    "summary": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for…",
+    "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece",
+    "time": "2027-01-01T07:12:33+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Chennai rings in 2027 with celebrations; elaborate police security in place",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/cities/chennai/chennai-rings-in-2027-with-celebrations-elaborate-police-security-in-place/article71877811.ece",
-    "time": "2027-01-01T00:57:34+05:30",
+    "headline": "Over 7,000 youths provided jobs in NTR District in 2026",
+    "summary": "NTR District stands fourth in State Domestic Product, with a per capita income of ₹3,50,987 crore, while it occupies third place in Gross District Domestic Product, says Collector Lakshmisha",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/over-7000-youths-provided-jobs-in-ntr-district-in-2026/article71877132.ece",
+    "time": "2027-01-01T07:02:54+05:30",
     "source": "The Hindu"
    }
   ],
   "usa": [
+   {
+    "headline": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "time": "2026-12-31T18:16:36-05:00",
+    "source": "NPR"
+   },
    {
     "headline": "Georgia's Ocmulgee Mounds is the country's newest national park",
     "summary": "The Ocmulgee Mounds in central Georgia is the state's first National Park.",
@@ -354,56 +361,49 @@
     "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
     "time": "2026-12-30T12:16:54-05:00",
     "source": "NPR"
-   },
-   {
-    "headline": "How the social safety net has shrunk under Trump",
-    "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
-    "time": "2026-12-30T05:00:00-05:00",
-    "source": "NPR"
    }
   ],
   "world": [
    {
-    "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo",
-    "time": "2026-12-31T21:12:28+00:00",
+    "headline": "At least 60 dead after avalanche buries Kashmir village",
+    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o",
+    "time": "2027-01-01T01:43:18+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "'The toughest year for Cubans' - BBC reports from Havana",
-    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo",
-    "time": "2026-12-31T21:09:02+00:00",
+    "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+    "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+    "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
+    "time": "2027-01-01T01:08:55+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-    "time": "2026-12-31T20:15:31+00:00",
+    "headline": "South Africans turn to drones to help tackle sky-high crime rate",
+    "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+    "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo",
+    "time": "2027-01-01T00:38:44+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-    "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-    "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
-    "time": "2026-12-31T18:59:27+00:00",
+    "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
+    "time": "2026-12-31T23:49:15+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
-    "time": "2026-12-31T17:53:40+00:00",
+    "headline": "Fireworks, drones and bell tolling at new year celebrations across the world",
+    "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo",
+    "time": "2026-12-31T22:01:34+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "'This is no way to live': Cubans call for change after US strikes",
-    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo",
-    "time": "2026-12-31T17:51:20+00:00",
+    "headline": "Trump says US working to get stranded Americans out of Cuba",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o",
+    "time": "2026-12-31T21:46:27+00:00",
     "source": "BBC News"
    }
   ]
