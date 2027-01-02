@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T05:43:02.010124+00:00",
+ "updatedAt": "2027-01-02T13:05:17.235509+00:00",
  "sources": "Open-Meteo · The Hindu · NPR · BBC",
  "weather": [
   {
@@ -8,26 +8,26 @@
    "region": "Massachusetts, USA",
    "unit": "F",
    "now": {
-    "t": 28.2,
-    "feels": 21.7,
-    "hum": 85,
-    "wind": 3.8,
-    "code": 2
+    "t": 28.7,
+    "feels": 20.9,
+    "hum": 80,
+    "wind": 6.7,
+    "code": 3
    },
    "days": [
     {
      "date": "2027-01-02",
-     "hi": 37.2,
-     "lo": 27.5,
+     "hi": 36.1,
+     "lo": 27.9,
      "code": 3,
-     "rain": 3,
+     "rain": 6,
      "rainMm": 0.0,
-     "gustMph": 23.0
+     "gustMph": 19.9
     },
     {
      "date": "2027-01-03",
-     "hi": 37.6,
-     "lo": 29.6,
+     "hi": 33.6,
+     "lo": 29.3,
      "code": 3,
      "rain": 1,
      "rainMm": 0.0,
@@ -35,30 +35,30 @@
     },
     {
      "date": "2027-01-04",
-     "hi": 40.5,
-     "lo": 34.6,
-     "code": 0,
+     "hi": 40.2,
+     "lo": 34.3,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 23.0
+     "gustMph": 23.1
     },
     {
      "date": "2027-01-05",
      "hi": 41.0,
-     "lo": 33.8,
-     "code": 1,
+     "lo": 33.2,
+     "code": 2,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 18.6
     },
     {
      "date": "2027-01-06",
-     "hi": 47.9,
-     "lo": 34.8,
-     "code": 3,
-     "rain": 2,
+     "hi": 46.5,
+     "lo": 35.0,
+     "code": 2,
+     "rain": 1,
      "rainMm": 0.0,
-     "gustMph": 10.1
+     "gustMph": 4.5
     }
    ],
    "alert": null
@@ -69,57 +69,57 @@
    "region": "Telangana, India",
    "unit": "C",
    "now": {
-    "t": 26.8,
-    "feels": 27.6,
-    "hum": 44,
-    "wind": 5.4,
+    "t": 26.3,
+    "feels": 26.5,
+    "hum": 50,
+    "wind": 6.3,
     "code": 0
    },
    "days": [
     {
      "date": "2027-01-02",
-     "hi": 29.3,
-     "lo": 20.3,
+     "hi": 28.7,
+     "lo": 19.9,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.1
+     "gustMph": 17.4
     },
     {
      "date": "2027-01-03",
      "hi": 28.9,
-     "lo": 19.5,
+     "lo": 19.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 15.7
+     "gustMph": 15.4
     },
     {
      "date": "2027-01-04",
-     "hi": 29.3,
-     "lo": 19.0,
-     "code": 3,
-     "rain": 0,
-     "rainMm": 0.0,
-     "gustMph": 16.1
-    },
-    {
-     "date": "2027-01-05",
-     "hi": 30.3,
-     "lo": 18.7,
-     "code": 3,
+     "hi": 29.4,
+     "lo": 18.8,
+     "code": 0,
      "rain": 0,
      "rainMm": 0.0,
      "gustMph": 15.9
     },
     {
+     "date": "2027-01-05",
+     "hi": 30.3,
+     "lo": 18.8,
+     "code": 3,
+     "rain": 0,
+     "rainMm": 0.0,
+     "gustMph": 18.1
+    },
+    {
      "date": "2027-01-06",
-     "hi": 29.9,
-     "lo": 19.0,
+     "hi": 29.8,
+     "lo": 18.7,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 18.8
+     "gustMph": 16.8
     }
    ],
    "alert": null
@@ -130,57 +130,57 @@
    "region": "Andhra Pradesh, India",
    "unit": "C",
    "now": {
-    "t": 28.8,
-    "feels": 31.4,
-    "hum": 55,
-    "wind": 5.7,
+    "t": 27.2,
+    "feels": 29.3,
+    "hum": 64,
+    "wind": 7.2,
     "code": 0
    },
    "days": [
     {
      "date": "2027-01-02",
-     "hi": 30.6,
+     "hi": 30.8,
      "lo": 21.4,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.7
+     "gustMph": 16.1
     },
     {
      "date": "2027-01-03",
-     "hi": 30.6,
+     "hi": 30.5,
      "lo": 21.8,
-     "code": 1,
+     "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 17.0
+     "gustMph": 19.5
     },
     {
      "date": "2027-01-04",
-     "hi": 30.3,
+     "hi": 30.0,
      "lo": 20.6,
      "code": 0,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 14.3
+     "gustMph": 14.5
     },
     {
      "date": "2027-01-05",
-     "hi": 30.8,
-     "lo": 20.0,
+     "hi": 31.1,
+     "lo": 19.9,
      "code": 3,
      "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 12.5
+     "gustMph": 14.5
     },
     {
      "date": "2027-01-06",
-     "hi": 30.8,
-     "lo": 20.8,
+     "hi": 30.7,
+     "lo": 20.5,
      "code": 3,
-     "rain": 2,
+     "rain": 0,
      "rainMm": 0.0,
-     "gustMph": 19.2
+     "gustMph": 17.9
     }
    ],
    "alert": null
@@ -189,133 +189,133 @@
  "news": {
   "andhra": [
    {
-    "headline": "ACB to use AI to track assets held by benamis of corrupt officials: DG",
-    "summary": "Conviction rate rose to 51.6% in 2026; assets worth ₹54.10 crore unearthed in 17 DA cases, says Atul Singh",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/acb-to-use-ai-to-track-assets-held-by-benamis-of-corrupt-officials-dg/article71880360.ece",
-    "time": "2027-01-02T03:37:16+05:30",
+    "headline": "Marks alone cannot measure students’ talent: Ministers",
+    "summary": "Addressing the inaugural of ‘Nara Lokesh Yuvatharangam 2027’ at the Police Parade Ground in Guntur, they described the initiative as an opportunity for government school students to showcase their abilities beyond…",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/marks-alone-cannot-measure-students-talent-ministers/article71883139.ece",
+    "time": "2027-01-02T16:56:13+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Lights, music and colour mark opening of ‘Visakha Utsav 2027’",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/lights-music-and-colour-mark-opening-of-visakha-utsav-2027/article71881283.ece",
-    "time": "2027-01-01T23:40:31+05:30",
+    "headline": "Good performance on health indicators makes Andhra Pradesh eligible for Central funds",
+    "summary": "As of January 2, ₹95 crore has been allocated to the State, the remaining may be allocated gradually",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/good-performance-on-health-indicators-makes-andhra-pradesh-eligible-for-central-funds/article71882934.ece",
+    "time": "2027-01-02T16:06:15+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "DGP stresses need to embrace AI to meet future challenges",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/dgp-stresses-need-to-embrace-ai-to-meet-future-challenges/article71881259.ece",
-    "time": "2027-01-01T22:22:23+05:30",
+    "headline": "Railways Amendment Act 2026 aimed at privatisation of railways: CITU",
+    "summary": "Mr. Narasinga Rao claimed that the new legislation empowers the Union government to establish private companies within the Railways without seeking parliamentary approval.",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/railways-amendment-act-2026-aimed-at-privatisation-of-railways-citu/article71882910.ece",
+    "time": "2027-01-02T15:52:25+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
-    "summary": "The container lorry reportedly entered the highway from the wrong direction before ramming the cars and a bike; the victims were returning after Sabarimala pilgrimage; five of them belonged to Karimnagar in Telangana",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/seven-people-burnt-alive-as-container-lorry-crushes-two-cars-in-sri-sathya-sai-district-of-andhra-pradesh/article71880250.ece",
-    "time": "2027-01-01T22:08:42+05:30",
+    "headline": "In Visakhapatnam, unchecked effluents and plastic waste threatening the food chain",
+    "summary": "From municipal sewage outlets at Varun Beach to the gills and livers of locally caught sardines and mackerel, “synthetic chemicals” and microplastics are turning up in Visakhapatnam’s seawater, beach sand, and everyday…",
+    "link": "https://www.thehindu.com/news/cities/Visakhapatnam/in-visakhapatnam-unchecked-effluents-and-plastic-waste-threatening-the-food-chain/article71877820.ece",
+    "time": "2027-01-02T15:52:24+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "New Year celebrations push up liquor sales in Andhra Pradesh by 58% on Zero Night",
-    "summary": "State records single-day sales of ₹272.20 crore on December 31, 2026, taking the total annual sales to ₹33,983 crore; Visakhapatnam tops the district chart, while ASR and Polavaram districts report the lowest sales",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/new-year-celebrations-push-up-liquor-sales-in-andhra-pradesh-by-58-per-cent-on-zero-night/article71880010.ece",
-    "time": "2027-01-01T21:28:04+05:30",
+    "headline": "Vizianagaram Corporation secures first place in State in Swachh Survekshan",
+    "summary": "NOTE: PHOTOS WILL FOLLOW THE REPORT",
+    "link": "https://www.thehindu.com/news/national/andhra-pradesh/vizianagaram-corporation-secures-first-place-in-state-in-swachh-survekshan/article71882537.ece",
+    "time": "2027-01-02T15:33:38+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "MLA opens ₹8 crore sports complex in Kadapa",
-    "summary": "",
-    "link": "https://www.thehindu.com/news/national/andhra-pradesh/mla-opens-8-crore-sports-complex-in-kadapa/article71880869.ece",
-    "time": "2027-01-01T21:24:51+05:30",
+    "headline": "Aparna pushes boundaries of Telugu avadhanam",
+    "summary": "Sahasravadhanam showcases her command of classical metres and spontaneous poetry",
+    "link": "https://www.thehindu.com/news/cities/Vijayawada/aparna-pushes-boundaries-of-telugu-avadhanam/article71882758.ece",
+    "time": "2027-01-02T15:26:55+05:30",
     "source": "The Hindu"
    }
   ],
   "telangana": [
    {
-    "headline": "Telangana High Court sets norms for AI usage in administration",
-    "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be…",
-    "link": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
-    "time": "2027-01-02T00:52:55+05:30",
+    "headline": "Police seek 500-metre extension of flyover on NH-65, underpasses at two locations",
+    "summary": "Maheshwaram DCP inspects Hyderabad-Vijayawada Highway, directs officials to take up immediate road repairs and remove encroachments",
+    "link": "https://www.thehindu.com/news/national/telangana/police-seek-500-metre-extension-of-flyover-on-nh-65-underpasses-at-two-locations/article71883373.ece",
+    "time": "2027-01-02T18:16:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "New bus routes in Cyberabad promise services every 12 to 30 minutes",
-    "summary": "New routes will connect Patancheru to RGIA via Lingampally, Nallagandla, Kokapet and Narsingi, while circular buses link Miyapur, Hitec City and Gachibowli, and electric AC buses connect Bachupally with Waverock",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/new-bus-routes-in-cyberabad-promise-services-every-12-to-30-minutes/article71880397.ece",
-    "time": "2027-01-02T00:27:32+05:30",
+    "headline": "Telangana NH-65: 3 lakh - 4 lakh vehicles likely on Hyderabad-Vijayawada highway during festive season",
+    "summary": "Traffic congestion likely at 17 black spots on NH-65. Roads and Buildings Minister directs officials to publicise route diversion plan. Officials plan alternative routes.",
+    "link": "https://www.thehindu.com/news/national/telangana/telangana-nh-65-3-lakh-4-lakh-vehicles-likely-on-hyderabad-vijayawada-highway-during-festive-period/article71883413.ece",
+    "time": "2027-01-02T17:55:53+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Malkajgiri Police step up drive against child labour, trafficking",
-    "summary": "Commissioner B. Sumathi calls for coordinated rescue and rehabilitation, warns establishments of prosecution for employing children illegally",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/malkajgiri-police-step-up-drive-against-child-labour-trafficking/article71876482.ece",
-    "time": "2027-01-02T00:24:11+05:30",
-    "source": "The Hindu"
-   },
-   {
-    "headline": "Land transfer to Exhibition Society soon, say ministers at Numaish inauguration",
+    "headline": "Hyderabad origin man drowns in Australian beach",
     "summary": "",
-    "link": "https://www.thehindu.com/news/cities/Hyderabad/land-transfer-to-exhibition-society-soon-say-ministers-at-numaish-inauguration/article71881157.ece",
-    "time": "2027-01-02T00:22:23+05:30",
+    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-origin-man-drowns-in-australian-beach/article71879850.ece",
+    "time": "2027-01-02T17:45:52+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Hyderabad rings in 2027 with parties at every turn",
-    "summary": "Social media invitations, private gigs and community celebrations add to the festive buzz, while Necklace Road, ITC Kohenur and other popular stretches drew large crowds",
-    "link": "https://www.thehindu.com/news/national/telangana/hyderabad-rings-in-2027-with-parties-at-every-turn/article71877728.ece",
-    "time": "2027-01-02T00:03:44+05:30",
+    "headline": "NH-65 in Telangana | Daily traffic of 50,000 passenger car units surges 2 lakh-3 lakh during festive period",
+    "summary": "Telangana Roads and Buildings Minister Komatireddy seeks toll waiver on NH-65 during Sankranti",
+    "link": "https://www.thehindu.com/news/national/telangana/komatireddy-seeks-toll-waiver-on-nh-65-during-sankranti/article71881047.ece",
+    "time": "2027-01-02T17:25:56+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Telangana police recruitment board releases preliminary key for constable examination",
-    "summary": "3.89 lakh candidates appeared for the December 20 test, with objections invited from January 2 to 4 at ₹500 per question",
-    "link": "https://www.thehindu.com/news/national/telangana/telangana-police-recruitment-board-releases-preliminary-key-for-constable-examination/article71881338.ece",
-    "time": "2027-01-01T23:59:28+05:30",
+    "headline": "Owaisi urges restraint on all sides following US-Israel attacks on Iran",
+    "summary": "The AIMIM president reiterates that the conflict in West Asia is likely to have economic consequences for Indian households",
+    "link": "https://www.thehindu.com/news/cities/Hyderabad/owaisi-urges-restraint-on-all-sides-following-us-israel-attacks-on-iran/article71883149.ece",
+    "time": "2027-01-02T16:19:36+05:30",
+    "source": "The Hindu"
+   },
+   {
+    "headline": "Gas leak suspected at underground coal mine in Telangana’s Mancherial, workers evacuated",
+    "summary": "Mining operations are expected to resume only after the affected area is declared safe",
+    "link": "https://www.thehindu.com/news/national/telangana/gas-leak-suspected-at-underground-coal-mine-in-telanganas-mancherial-workers-evacuated/article71883093.ece",
+    "time": "2027-01-02T16:15:17+05:30",
     "source": "The Hindu"
    }
   ],
   "india": [
    {
-    "headline": "Air India, AI Express, IndiGo international flights face disruptions due to West Asia situation",
-    "summary": "Air India Express, which has significant operations to Gulf countries, said in a post on X that some of its flights to and from the region may be delayed, rerouted or cancelled",
-    "link": "https://www.thehindu.com/news/national/air-india-ai-express-indigo-international-flights-face-disruptions-due-to-west-asia-situation/article71882677.ece",
-    "time": "2027-01-02T10:51:54+05:30",
+    "headline": "Two young men murdered in separate incidents on New Year’s night in Kolkata",
+    "summary": "In the Dum Dum incident, CCTV footage shows two individuals fleeing the murder scene after the shots were fired",
+    "link": "https://www.thehindu.com/news/national/west-bengal/two-young-men-murdered-in-separate-incidents-on-new-years-night-in-kolkata/article71883433.ece",
+    "time": "2027-01-02T18:32:26+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Keralam government sparks controversy by marking Ayodhya temple consecration day on State calendar",
-    "summary": "Critics say the move signals a shift toward Hindutva alignment under Chief Minister V. D. Satheesan, prompting calls for an explanation from national Congress leadership and a possible reissue of the calendar",
-    "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-sparks-controversy-by-marking-ayodhya-temple-consecration-day-on-state-calendar/article71881122.ece",
-    "time": "2027-01-02T10:43:31+05:30",
+    "headline": "Expedite drought relief tenders before the Model Code of Conduct kicks in: Minister Sharan Prakash Patil",
+    "summary": "Zilla and Taluk Panchayat elections are expected to be announced in March",
+    "link": "https://www.thehindu.com/news/national/karnataka/expedite-drought-relief-tenders-before-the-model-code-of-conduct-kicks-in-minister-sharan-prakash-patil/article71883463.ece",
+    "time": "2027-01-02T18:31:22+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Why is the GI amendment Bill in focus amid EU trade talks | Explained",
-    "summary": "What does a Geographical Indication protect? What are the major changes proposed to the 1999 Act? Why does the Bill matter to the India–EU GI negotiations? How will India recognise and protect European GIs? How can…",
-    "link": "https://www.thehindu.com/business/why-is-the-gi-amendment-bill-in-focus-amid-eu-trade-talks/article71882646.ece",
-    "time": "2027-01-02T10:37:30+05:30",
+    "headline": "Keralam Forest Minister urges ban on pilgrim movement on traditional Sathram forest path ahead of Makaravilakku day",
+    "summary": "The recommendation follows the killing of a pilgrim in a wild elephant attack and an increase in the presence of wild animals along the path in search of water",
+    "link": "https://www.thehindu.com/news/national/kerala/keralam-forest-minister-urges-ban-on-pilgrim-movement-on-traditional-sathram-forest-path-ahead-of-makaravilakku-day/article71883274.ece",
+    "time": "2027-01-02T18:25:43+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "BMRDA launches app to verify approved layouts, plots before purchase",
-    "summary": "The app enables citizens to access layout approval details, approved layout plans, plot dimensions, developer information and available details of roads, parks and areas reserved for civic amenities",
-    "link": "https://www.thehindu.com/news/national/karnataka/bmrda-launches-app-to-verify-approved-layouts-plots-before-purchase/article71880599.ece",
-    "time": "2027-01-02T09:49:06+05:30",
+    "headline": "Awareness workshop on census and caste enumeration in Shivamogga on January 5",
+    "summary": "",
+    "link": "https://www.thehindu.com/news/national/karnataka/awareness-workshop-on-census-and-caste-enumeration-in-shivamogga-on-january-5/article71883425.ece",
+    "time": "2027-01-02T18:24:40+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Karnataka caps cab surge pricing at 20%, revises minimum fares across vehicle categories",
-    "summary": "The new rates, which take immediate effect, cover taxis operating across Bengaluru, including areas within 40 km of the Greater Bengaluru Authority (GBA) limits, and introduce revised provisions for cab services across…",
-    "link": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece",
-    "time": "2027-01-02T09:45:40+05:30",
+    "headline": "More families join Delhi protest over young Indian men missing in Russia; demand meeting with PM Modi, Jaishankar",
+    "summary": "Protest grows from 43 to 50 families on Day 2 at Ramlila Maidan; further, the protesters plan march to the Russian Embassy on January 3 if they did not receive a response from the authorities",
+    "link": "https://www.thehindu.com/news/national/more-families-join-delhi-protest-over-young-indian-men-missing-in-russia-demand-meeting-with-pm-modi-jaishankar/article71883323.ece",
+    "time": "2027-01-02T18:22:55+05:30",
     "source": "The Hindu"
    },
    {
-    "headline": "Sabarimala pilgrim from Andhra Pradesh dies of cardiac arrest at Pampa",
-    "summary": "The deceased was identified as Polisetti Giri Babu of Krishna district",
-    "link": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrim-from-andhra-pradesh-dies-of-cardiac-arrest-at-pampa/article71882596.ece",
-    "time": "2027-01-02T09:43:54+05:30",
+    "headline": "Karan Singh resigns from Congress primary membership",
+    "summary": "Clarifying that his decision was not driven by any personal grievance or political ambition, Mr. Singh said it was \"simply a call of the times and the voice of my inner conscience\"",
+    "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/karan-singh-resigns-from-congress-primary-membership/article71883034.ece",
+    "time": "2027-01-02T18:21:51+05:30",
     "source": "The Hindu"
    }
   ],
@@ -365,45 +365,45 @@
   ],
   "world": [
    {
-    "headline": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-    "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-    "time": "2027-01-01T23:42:46+00:00",
+    "headline": "What we know about US and Israel's latest strikes on Iran",
+    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+    "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+    "time": "2027-01-02T12:31:31+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-    "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-    "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
-    "time": "2027-01-01T22:20:53+00:00",
+    "headline": "How fresh attacks on Iran by US and Israel have unfolded",
+    "summary": "The attacks have sparked a new wave of hostilities across the Gulf, as explosions are heard in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait say they are responding to missile threats.",
+    "link": "https://www.bbc.co.uk/news/videos/c699915z3329o",
+    "time": "2027-01-02T11:15:04+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-    "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-    "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-    "time": "2027-01-01T21:48:47+00:00",
+    "headline": "Smokejumping and other unusual career paths to new US Congress",
+    "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
+    "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o",
+    "time": "2027-01-02T08:45:58+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Truck explosion in New York City injures eight people",
-    "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-    "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
-    "time": "2027-01-01T20:38:39+00:00",
+    "headline": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+    "summary": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+    "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o",
+    "time": "2027-01-02T06:53:12+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
-    "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
-    "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
-    "time": "2027-01-01T19:52:32+00:00",
+    "headline": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+    "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+    "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
+    "time": "2027-01-02T06:01:22+00:00",
     "source": "BBC News"
    },
    {
-    "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
-    "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
-    "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo",
-    "time": "2027-01-01T18:18:02+00:00",
+    "headline": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+    "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+    "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+    "time": "2027-01-02T03:28:53+00:00",
     "source": "BBC News"
    }
   ]
